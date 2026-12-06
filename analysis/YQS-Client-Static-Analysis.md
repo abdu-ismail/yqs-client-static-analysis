@@ -110,6 +110,6 @@ Every feature in this table is an **inference** from labels, symbols, or resourc
 
 - [File inventory](YQS-file-inventory.csv) · one row per source file, with original metadata, SHA-256, and a name-and-location inference.
 - [Archive manifest](YQS-archive-manifest.csv) · entries, CRC32, SHA-256, and comparison to the folder.
-- [Static evidence bundle](local/YQS-static-evidence.zip) · PE tables and versions, signer records, decoded menu and dialog text, XML structure, selected strings with offsets, and outside-search results. It contains machine-specific inspection records and stays local to the workspace.
+- [Static evidence bundle](evidence/YQS-static-evidence.zip) · PE tables and versions, signer records, decoded menu and dialog text, XML structure, selected strings with offsets, and outside-search results. The publication copy masks personal paths and query values.
 
 

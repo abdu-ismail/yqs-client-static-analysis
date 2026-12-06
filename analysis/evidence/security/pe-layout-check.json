@@ -1,0 +1,46 @@
+[
+  {
+    "file": "main",
+    "flat_exclusion_sha256": "6f577b89dbe3c8e3eb43adfb6457c04dfcd98748b422e948a5edd2ab5e1fe217",
+    "raw_section_ranges": [
+      [
+        "UPX1",
+        1024,
+        2178048
+      ],
+      [
+        ".rsrc",
+        2179072,
+        13824
+      ]
+    ],
+    "size_of_headers": 1024,
+    "raw_size_sum": 2192896,
+    "last_section_end": 2192896,
+    "certificate_offset": 2192896,
+    "certificate_end": 2206912,
+    "total_file_size": 2206912
+  },
+  {
+    "file": "nested",
+    "flat_exclusion_sha256": "5f30fe6465cabbc541f2050e5278496660b3074c2939d280f74d73f8e480beb9",
+    "raw_section_ranges": [
+      [
+        "UPX1",
+        1024,
+        1396224
+      ],
+      [
+        ".rsrc",
+        1397248,
+        411648
+      ]
+    ],
+    "size_of_headers": 4096,
+    "raw_size_sum": 1811968,
+    "last_section_end": 1808896,
+    "certificate_offset": 1808896,
+    "certificate_end": 1822912,
+    "total_file_size": 1822912
+  }
+]

@@ -1,0 +1,7006 @@
+{
+  "FormatVersion": 1,
+  "Phase": "after-exit",
+  "StartedUtc": "2026-12-06T10:09:41.0944373Z",
+  "Captured64Bit": true,
+  "WindowsBuild": "Microsoft Windows NT 10.0.26300.0",
+  "ClientFolder": "C:\\YQSLab\\client",
+  "Processes": [
+    {
+      "Name": "System Idle Process",
+      "ProcessId": 0,
+      "ParentProcessId": 0,
+      "Executable": ""
+    },
+    {
+      "Name": "System",
+      "ProcessId": 4,
+      "ParentProcessId": 0,
+      "Executable": ""
+    },
+    {
+      "Name": "Registry",
+      "ProcessId": 96,
+      "ParentProcessId": 4,
+      "Executable": ""
+    },
+    {
+      "Name": "smss.exe",
+      "ProcessId": 400,
+      "ParentProcessId": 4,
+      "Executable": ""
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 432,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "csrss.exe",
+      "ProcessId": 572,
+      "ParentProcessId": 544,
+      "Executable": ""
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 644,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "wininit.exe",
+      "ProcessId": 652,
+      "ParentProcessId": 544,
+      "Executable": ""
+    },
+    {
+      "Name": "csrss.exe",
+      "ProcessId": 660,
+      "ParentProcessId": 644,
+      "Executable": ""
+    },
+    {
+      "Name": "winlogon.exe",
+      "ProcessId": 720,
+      "ParentProcessId": 644,
+      "Executable": "C:\\WINDOWS\\system32\\winlogon.exe"
+    },
+    {
+      "Name": "dwm.exe",
+      "ProcessId": 744,
+      "ParentProcessId": 720,
+      "Executable": "C:\\WINDOWS\\system32\\dwm.exe"
+    },
+    {
+      "Name": "services.exe",
+      "ProcessId": 796,
+      "ParentProcessId": 652,
+      "Executable": ""
+    },
+    {
+      "Name": "lsass.exe",
+      "ProcessId": 816,
+      "ParentProcessId": 652,
+      "Executable": ""
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 928,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "fontdrvhost.exe",
+      "ProcessId": 948,
+      "ParentProcessId": 652,
+      "Executable": "C:\\WINDOWS\\system32\\fontdrvhost.exe"
+    },
+    {
+      "Name": "fontdrvhost.exe",
+      "ProcessId": 956,
+      "ParentProcessId": 720,
+      "Executable": "C:\\WINDOWS\\system32\\fontdrvhost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1088,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1124,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1152,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1172,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1204,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1248,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1268,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1308,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "conhost.exe",
+      "ProcessId": 1376,
+      "ParentProcessId": 8484,
+      "Executable": "C:\\WINDOWS\\system32\\conhost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1392,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1400,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1544,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "SecurityHealthSystray.exe",
+      "ProcessId": 1632,
+      "ParentProcessId": 4472,
+      "Executable": "C:\\Windows\\System32\\SecurityHealthSystray.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1644,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1656,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "WMIADAP.exe",
+      "ProcessId": 1672,
+      "ParentProcessId": 3780,
+      "Executable": "\\\\?\\C:\\WINDOWS\\system32\\wbem\\WMIADAP.EXE"
+    },
+    {
+      "Name": "dllhost.exe",
+      "ProcessId": 1696,
+      "ParentProcessId": 928,
+      "Executable": "C:\\WINDOWS\\system32\\DllHost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1700,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1800,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1812,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1828,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1840,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1928,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "Memory Compression",
+      "ProcessId": 1984,
+      "ParentProcessId": 4,
+      "Executable": ""
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 1992,
+      "ParentProcessId": 796,
+      "Executable": ""
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 2008,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 2072,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 2092,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "sihost.exe",
+      "ProcessId": 2176,
+      "ParentProcessId": 1392,
+      "Executable": "C:\\WINDOWS\\system32\\sihost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 2240,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 2256,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 2304,
+      "ParentProcessId": 796,
+      "Executable": ""
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 2312,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 2380,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 2392,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 2472,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 2476,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 2484,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "spoolsv.exe",
+      "ProcessId": 2544,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\spoolsv.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 2596,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 2704,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 2744,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 2848,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 3044,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 3104,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 3168,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "taskhostw.exe",
+      "ProcessId": 3312,
+      "ParentProcessId": 1204,
+      "Executable": "C:\\WINDOWS\\system32\\taskhostw.exe"
+    },
+    {
+      "Name": "StartMenuExperienceHost.exe",
+      "ProcessId": 3324,
+      "ParentProcessId": 928,
+      "Executable": "C:\\Windows\\SystemApps\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\\StartMenuExperienceHost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 3348,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 3524,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 3536,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 3552,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "msdtc.exe",
+      "ProcessId": 3608,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\msdtc.exe"
+    },
+    {
+      "Name": "MpDefenderCoreService.exe",
+      "ProcessId": 3616,
+      "ParentProcessId": 796,
+      "Executable": ""
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 3652,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "SearchHost.exe",
+      "ProcessId": 3684,
+      "ParentProcessId": 928,
+      "Executable": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\SearchHost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 3724,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "VGAuthService.exe",
+      "ProcessId": 3732,
+      "ParentProcessId": 796,
+      "Executable": "C:\\Program Files\\VMware\\VMware Tools\\VMware VGAuth\\VGAuthService.exe"
+    },
+    {
+      "Name": "vmtoolsd.exe",
+      "ProcessId": 3748,
+      "ParentProcessId": 796,
+      "Executable": "C:\\Program Files\\VMware\\VMware Tools\\vmtoolsd.exe"
+    },
+    {
+      "Name": "vm3dservice.exe",
+      "ProcessId": 3756,
+      "ParentProcessId": 796,
+      "Executable": "C:\\Program Files\\VMware\\VMware Tools\\vm3dservice.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 3780,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "MsMpEng.exe",
+      "ProcessId": 3788,
+      "ParentProcessId": 796,
+      "Executable": ""
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 3828,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 3844,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "CrossDeviceResume.exe",
+      "ProcessId": 3884,
+      "ParentProcessId": 2176,
+      "Executable": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\CrossDeviceResume.exe"
+    },
+    {
+      "Name": "vm3dservice.exe",
+      "ProcessId": 4220,
+      "ParentProcessId": 3756,
+      "Executable": "C:\\Program Files\\VMware\\VMware Tools\\vm3dservice.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 4288,
+      "ParentProcessId": 796,
+      "Executable": ""
+    },
+    {
+      "Name": "powershell.exe",
+      "ProcessId": 4400,
+      "ParentProcessId": 4472,
+      "Executable": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 4460,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "explorer.exe",
+      "ProcessId": 4472,
+      "ParentProcessId": 4356,
+      "Executable": "C:\\WINDOWS\\Explorer.EXE"
+    },
+    {
+      "Name": "ShellHost.exe",
+      "ProcessId": 4592,
+      "ParentProcessId": 2176,
+      "Executable": "C:\\Windows\\System32\\ShellHost.exe"
+    },
+    {
+      "Name": "AggregatorHost.exe",
+      "ProcessId": 4612,
+      "ParentProcessId": 3524,
+      "Executable": "C:\\WINDOWS\\System32\\AggregatorHost.exe"
+    },
+    {
+      "Name": "dllhost.exe",
+      "ProcessId": 4620,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\dllhost.exe"
+    },
+    {
+      "Name": "WmiPrvSE.exe",
+      "ProcessId": 4876,
+      "ParentProcessId": 928,
+      "Executable": "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 5344,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "MoUsoCoreWorker.exe",
+      "ProcessId": 5404,
+      "ParentProcessId": 6984,
+      "Executable": "C:\\WINDOWS\\uus\\AMD64\\MoUsoCoreWorker.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 5460,
+      "ParentProcessId": 796,
+      "Executable": ""
+    },
+    {
+      "Name": "SecurityHealthService.exe",
+      "ProcessId": 5496,
+      "ParentProcessId": 796,
+      "Executable": ""
+    },
+    {
+      "Name": "OneDrive.exe",
+      "ProcessId": 5592,
+      "ParentProcessId": 4472,
+      "Executable": "%USERPROFILE%\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 5692,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 5740,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 5836,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "msedgewebview2.exe",
+      "ProcessId": 5848,
+      "ParentProcessId": 6668,
+      "Executable": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.61\\msedgewebview2.exe"
+    },
+    {
+      "Name": "audiodg.exe",
+      "ProcessId": 5852,
+      "ParentProcessId": 2240,
+      "Executable": "C:\\WINDOWS\\system32\\AUDIODG.EXE"
+    },
+    {
+      "Name": "msedgewebview2.exe",
+      "ProcessId": 5940,
+      "ParentProcessId": 6668,
+      "Executable": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.61\\msedgewebview2.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 6104,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "RuntimeBroker.exe",
+      "ProcessId": 6240,
+      "ParentProcessId": 928,
+      "Executable": "C:\\Windows\\System32\\RuntimeBroker.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 6312,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 6484,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "msedgewebview2.exe",
+      "ProcessId": 6668,
+      "ParentProcessId": 3684,
+      "Executable": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.61\\msedgewebview2.exe"
+    },
+    {
+      "Name": "MicrosoftEdgeUpdate.exe",
+      "ProcessId": 6692,
+      "ParentProcessId": 1204,
+      "Executable": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe"
+    },
+    {
+      "Name": "backgroundTaskHost.exe",
+      "ProcessId": 6820,
+      "ParentProcessId": 928,
+      "Executable": "C:\\WINDOWS\\system32\\backgroundTaskHost.exe"
+    },
+    {
+      "Name": "msedgewebview2.exe",
+      "ProcessId": 6828,
+      "ParentProcessId": 6668,
+      "Executable": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.61\\msedgewebview2.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 6984,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "msedgewebview2.exe",
+      "ProcessId": 7152,
+      "ParentProcessId": 6668,
+      "Executable": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.61\\msedgewebview2.exe"
+    },
+    {
+      "Name": "msedgewebview2.exe",
+      "ProcessId": 7200,
+      "ParentProcessId": 6668,
+      "Executable": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.61\\msedgewebview2.exe"
+    },
+    {
+      "Name": "smartscreen.exe",
+      "ProcessId": 7300,
+      "ParentProcessId": 928,
+      "Executable": "C:\\Windows\\System32\\smartscreen.exe"
+    },
+    {
+      "Name": "Widgets.exe",
+      "ProcessId": 7416,
+      "ParentProcessId": 928,
+      "Executable": "C:\\Program Files\\WindowsApps\\MicrosoftWindows.Client.WebExperience_526.28801.60.0_x64__cw5n1h2txyewy\\Dashboard\\Widgets.exe"
+    },
+    {
+      "Name": "WindowsTerminal.exe",
+      "ProcessId": 7536,
+      "ParentProcessId": 928,
+      "Executable": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.24.11911.0_x64__8wekyb3d8bbwe\\WindowsTerminal.exe"
+    },
+    {
+      "Name": "WidgetService.exe",
+      "ProcessId": 7712,
+      "ParentProcessId": 928,
+      "Executable": "C:\\Program Files\\WindowsApps\\Microsoft.WidgetsPlatformRuntime_1.6.19.0_x64__8wekyb3d8bbwe\\WidgetService\\WidgetService.exe"
+    },
+    {
+      "Name": "ctfmon.exe",
+      "ProcessId": 7836,
+      "ParentProcessId": 2312,
+      "Executable": "C:\\WINDOWS\\system32\\ctfmon.exe"
+    },
+    {
+      "Name": "SearchIndexer.exe",
+      "ProcessId": 7948,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\SearchIndexer.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 8000,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "conhost.exe",
+      "ProcessId": 8052,
+      "ParentProcessId": 4400,
+      "Executable": "C:\\WINDOWS\\system32\\conhost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 8092,
+      "ParentProcessId": 796,
+      "Executable": ""
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 8148,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "NisSrv.exe",
+      "ProcessId": 8348,
+      "ParentProcessId": 796,
+      "Executable": ""
+    },
+    {
+      "Name": "RuntimeBroker.exe",
+      "ProcessId": 8456,
+      "ParentProcessId": 928,
+      "Executable": "C:\\Windows\\System32\\RuntimeBroker.exe"
+    },
+    {
+      "Name": "cmd.exe",
+      "ProcessId": 8484,
+      "ParentProcessId": 4472,
+      "Executable": "C:\\WINDOWS\\system32\\cmd.exe"
+    },
+    {
+      "Name": "WmiPrvSE.exe",
+      "ProcessId": 8576,
+      "ParentProcessId": 928,
+      "Executable": "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe"
+    },
+    {
+      "Name": "vmtoolsd.exe",
+      "ProcessId": 8664,
+      "ParentProcessId": 4472,
+      "Executable": "C:\\Program Files\\VMware\\VMware Tools\\vmtoolsd.exe"
+    },
+    {
+      "Name": "TiWorker.exe",
+      "ProcessId": 8708,
+      "ParentProcessId": 928,
+      "Executable": "C:\\WINDOWS\\winsxs\\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.26100.9441_none_a5253a19774da03c\\TiWorker.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 8744,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 8788,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 8972,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 8992,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\system32\\svchost.exe"
+    },
+    {
+      "Name": "Taskmgr.exe",
+      "ProcessId": 9036,
+      "ParentProcessId": 8920,
+      "Executable": "C:\\WINDOWS\\system32\\taskmgr.exe"
+    },
+    {
+      "Name": "cmd.exe",
+      "ProcessId": 9208,
+      "ParentProcessId": 4472,
+      "Executable": "C:\\WINDOWS\\system32\\cmd.exe"
+    },
+    {
+      "Name": "taskhostw.exe",
+      "ProcessId": 9252,
+      "ParentProcessId": 1204,
+      "Executable": "C:\\WINDOWS\\system32\\taskhostw.exe"
+    },
+    {
+      "Name": "msedge.exe",
+      "ProcessId": 9296,
+      "ParentProcessId": 4472,
+      "Executable": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+    },
+    {
+      "Name": "msedge.exe",
+      "ProcessId": 9324,
+      "ParentProcessId": 9296,
+      "Executable": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+    },
+    {
+      "Name": "msedge.exe",
+      "ProcessId": 9524,
+      "ParentProcessId": 9296,
+      "Executable": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+    },
+    {
+      "Name": "msedge.exe",
+      "ProcessId": 9532,
+      "ParentProcessId": 9296,
+      "Executable": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+    },
+    {
+      "Name": "msedge.exe",
+      "ProcessId": 9612,
+      "ParentProcessId": 9296,
+      "Executable": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+    },
+    {
+      "Name": "TrustedInstaller.exe",
+      "ProcessId": 10052,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\servicing\\TrustedInstaller.exe"
+    },
+    {
+      "Name": "svchost.exe",
+      "ProcessId": 10072,
+      "ParentProcessId": 796,
+      "Executable": "C:\\WINDOWS\\System32\\svchost.exe"
+    },
+    {
+      "Name": "conhost.exe",
+      "ProcessId": 10132,
+      "ParentProcessId": 9208,
+      "Executable": "C:\\WINDOWS\\system32\\conhost.exe"
+    },
+    {
+      "Name": "OpenConsole.exe",
+      "ProcessId": 10208,
+      "ParentProcessId": 928,
+      "Executable": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.24.11911.0_x64__8wekyb3d8bbwe\\OpenConsole.exe"
+    }
+  ],
+  "TcpConnections": [
+    {
+      "OwningProcess": 0,
+      "State": 11,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 63896,
+      "RemoteAddress": "[IPv4-29]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4,
+      "State": 2,
+      "LocalAddress": "::",
+      "LocalPort": 445,
+      "RemoteAddress": "::",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4,
+      "State": 2,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 139,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 432,
+      "State": 2,
+      "LocalAddress": "::",
+      "LocalPort": 135,
+      "RemoteAddress": "::",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 432,
+      "State": 2,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 135,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 652,
+      "State": 2,
+      "LocalAddress": "::",
+      "LocalPort": 49665,
+      "RemoteAddress": "::",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 652,
+      "State": 2,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 49665,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 796,
+      "State": 2,
+      "LocalAddress": "::",
+      "LocalPort": 49670,
+      "RemoteAddress": "::",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 796,
+      "State": 2,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 49670,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 816,
+      "State": 2,
+      "LocalAddress": "::",
+      "LocalPort": 49664,
+      "RemoteAddress": "::",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 816,
+      "State": 2,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 49664,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 1204,
+      "State": 2,
+      "LocalAddress": "::",
+      "LocalPort": 49666,
+      "RemoteAddress": "::",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 1204,
+      "State": 2,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 49666,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 1644,
+      "State": 2,
+      "LocalAddress": "::",
+      "LocalPort": 49667,
+      "RemoteAddress": "::",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 1644,
+      "State": 2,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 49667,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 2544,
+      "State": 2,
+      "LocalAddress": "::",
+      "LocalPort": 49668,
+      "RemoteAddress": "::",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 2544,
+      "State": 2,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 49668,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 3324,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 63729,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 3324,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 63731,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 3324,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 63729,
+      "RemoteAddress": "[IPv4-30]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 3324,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 63731,
+      "RemoteAddress": "[IPv4-31]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 3828,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 49672,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 3828,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 62443,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 3828,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 49672,
+      "RemoteAddress": "[IPv4-32]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 3828,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 62443,
+      "RemoteAddress": "[IPv4-32]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 2,
+      "LocalAddress": "::",
+      "LocalPort": 7680,
+      "RemoteAddress": "::",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61128,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61129,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61130,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61131,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61132,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61133,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61134,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61135,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61136,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61137,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61138,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61139,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61140,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61141,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61142,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61143,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61144,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61145,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61146,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61147,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61128,
+      "RemoteAddress": "[IPv4-33]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61129,
+      "RemoteAddress": "[IPv4-09]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61130,
+      "RemoteAddress": "[IPv4-09]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61131,
+      "RemoteAddress": "[IPv4-09]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61132,
+      "RemoteAddress": "[IPv4-09]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61133,
+      "RemoteAddress": "[IPv4-09]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61134,
+      "RemoteAddress": "[IPv4-09]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61135,
+      "RemoteAddress": "[IPv4-09]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61136,
+      "RemoteAddress": "[IPv4-09]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61137,
+      "RemoteAddress": "[IPv4-09]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61138,
+      "RemoteAddress": "[IPv4-09]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61139,
+      "RemoteAddress": "[IPv4-09]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61140,
+      "RemoteAddress": "[IPv4-09]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61141,
+      "RemoteAddress": "[IPv4-09]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61142,
+      "RemoteAddress": "[IPv4-09]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61143,
+      "RemoteAddress": "[IPv4-09]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61144,
+      "RemoteAddress": "[IPv4-34]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61145,
+      "RemoteAddress": "[IPv4-26]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61146,
+      "RemoteAddress": "[IPv4-35]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4288,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61147,
+      "RemoteAddress": "[IPv4-36]",
+      "RemotePort": 443
+    },
+    {
+      "OwningProcess": 4460,
+      "State": 2,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 5040,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 7152,
+      "State": 100,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 61122,
+      "RemoteAddress": "0.0.0.0",
+      "RemotePort": 0
+    },
+    {
+      "OwningProcess": 7152,
+      "State": 5,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 61122,
+      "RemoteAddress": "[IPv4-27]",
+      "RemotePort": 443
+    }
+  ],
+  "UdpEndpoints": [
+    {
+      "OwningProcess": 4,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 137
+    },
+    {
+      "OwningProcess": 4,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 138
+    },
+    {
+      "OwningProcess": 1812,
+      "LocalAddress": "::",
+      "LocalPort": 5353
+    },
+    {
+      "OwningProcess": 1812,
+      "LocalAddress": "::",
+      "LocalPort": 5355
+    },
+    {
+      "OwningProcess": 1812,
+      "LocalAddress": "::",
+      "LocalPort": 54198
+    },
+    {
+      "OwningProcess": 1812,
+      "LocalAddress": "::",
+      "LocalPort": 62661
+    },
+    {
+      "OwningProcess": 1812,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 5353
+    },
+    {
+      "OwningProcess": 1812,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 5355
+    },
+    {
+      "OwningProcess": 3552,
+      "LocalAddress": "127.0.0.1",
+      "LocalPort": 57716
+    },
+    {
+      "OwningProcess": 4460,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 5050
+    },
+    {
+      "OwningProcess": 7152,
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 50699
+    },
+    {
+      "OwningProcess": 8788,
+      "LocalAddress": "::1",
+      "LocalPort": 1900
+    },
+    {
+      "OwningProcess": 8788,
+      "LocalAddress": "::1",
+      "LocalPort": 58128
+    },
+    {
+      "OwningProcess": 8788,
+      "LocalAddress": "127.0.0.1",
+      "LocalPort": 1900
+    },
+    {
+      "OwningProcess": 8788,
+      "LocalAddress": "127.0.0.1",
+      "LocalPort": 58130
+    },
+    {
+      "OwningProcess": 8788,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 1900
+    },
+    {
+      "OwningProcess": 8788,
+      "LocalAddress": "[IPv4-01]",
+      "LocalPort": 58129
+    },
+    {
+      "OwningProcess": 8788,
+      "LocalAddress": "[IPv6-01]",
+      "LocalPort": 1900
+    },
+    {
+      "OwningProcess": 8788,
+      "LocalAddress": "[IPv6-01]",
+      "LocalPort": 58127
+    }
+  ],
+  "DefaultRoutes": [
+    {
+      "AddressFamily": 2,
+      "InterfaceIndex": 4,
+      "NextHop": "[IPv4-12]"
+    }
+  ],
+  "Services": [
+    {
+      "Name": "AarSvc_2f510",
+      "DisplayName": "AarSvc_2f510",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "ADPSvc",
+      "DisplayName": "Aggregated Data Platform Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "ALG",
+      "DisplayName": "Application Layer Gateway Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "AppIDSvc",
+      "DisplayName": "Application Identity",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "Appinfo",
+      "DisplayName": "Application Information",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "AppMgmt",
+      "DisplayName": "Application Management",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "AppReadiness",
+      "DisplayName": "App Readiness",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "AppVClient",
+      "DisplayName": "Microsoft App-V Client",
+      "StartMode": "Disabled",
+      "State": "Stopped"
+    },
+    {
+      "Name": "AppXSvc",
+      "DisplayName": "AppX Deployment Service (AppXSVC)",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "ApxSvc",
+      "DisplayName": "Windows Virtual Audio Device Proxy Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "AssignedAccessManagerSvc",
+      "DisplayName": "AssignedAccessManager Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "AudioEndpointBuilder",
+      "DisplayName": "Windows Audio Endpoint Builder",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "Audiosrv",
+      "DisplayName": "Windows Audio",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "autotimesvc",
+      "DisplayName": "Cellular Time",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "AxInstSV",
+      "DisplayName": "ActiveX Installer (AxInstSV)",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "BcastDVRUserService_2f510",
+      "DisplayName": "BcastDVRUserService_2f510",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "BDESVC",
+      "DisplayName": "BitLocker Drive Encryption Service",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "BFE",
+      "DisplayName": "Base Filtering Engine",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "BITS",
+      "DisplayName": "Background Intelligent Transfer Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "BluetoothUserService_2f510",
+      "DisplayName": "BluetoothUserService_2f510",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "BrokerInfrastructure",
+      "DisplayName": "Background Tasks Infrastructure Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "BTAGService",
+      "DisplayName": "Bluetooth Audio Gateway Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "BthAvctpSvc",
+      "DisplayName": "AVCTP service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "bthserv",
+      "DisplayName": "Bluetooth Support Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "camsvc",
+      "DisplayName": "Capability Access Manager Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "CaptureService_2f510",
+      "DisplayName": "CaptureService_2f510",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "cbdhsvc_2f510",
+      "DisplayName": "cbdhsvc_2f510",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "CDPSvc",
+      "DisplayName": "Connected Devices Platform Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "CDPUserSvc_2f510",
+      "DisplayName": "CDPUserSvc_2f510",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "CertPropSvc",
+      "DisplayName": "Certificate Propagation",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "ClipSVC",
+      "DisplayName": "Client License Service (ClipSVC)",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "CloudBackupRestoreSvc_2f510",
+      "DisplayName": "CloudBackupRestoreSvc_2f510",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "cloudidsvc",
+      "DisplayName": "Microsoft Cloud Identity Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "COMSysApp",
+      "DisplayName": "COM+ System Application",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "ConsentUxUserSvc_2f510",
+      "DisplayName": "ConsentUxUserSvc_2f510",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "CoreMessagingRegistrar",
+      "DisplayName": "CoreMessaging",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "CredentialEnrollmentManagerUserSvc_2f510",
+      "DisplayName": "CredentialEnrollmentManagerUserSvc_2f510",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "CryptSvc",
+      "DisplayName": "Cryptographic Services",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "CscService",
+      "DisplayName": "Offline Files",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "DcomLaunch",
+      "DisplayName": "DCOM Server Process Launcher",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "dcsvc",
+      "DisplayName": "Declared Configuration(DC) service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "defragsvc",
+      "DisplayName": "Optimize drives",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "DeviceAssociationBrokerSvc_2f510",
+      "DisplayName": "DeviceAssociationBrokerSvc_2f510",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "DeviceAssociationService",
+      "DisplayName": "Device Association Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "DeviceInstall",
+      "DisplayName": "Device Install Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "DevicePickerUserSvc_2f510",
+      "DisplayName": "DevicePickerUserSvc_2f510",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "DevicesFlowUserSvc_2f510",
+      "DisplayName": "DevicesFlowUserSvc_2f510",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "DevQueryBroker",
+      "DisplayName": "DevQuery Background Discovery Broker",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "Dhcp",
+      "DisplayName": "DHCP Client",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "diagsvc",
+      "DisplayName": "Diagnostic Execution Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "DiagTrack",
+      "DisplayName": "Connected User Experiences and Telemetry",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "DialogBlockingService",
+      "DisplayName": "DialogBlockingService",
+      "StartMode": "Disabled",
+      "State": "Stopped"
+    },
+    {
+      "Name": "DispBrokerDesktopSvc",
+      "DisplayName": "Display Policy Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "DisplayEnhancementService",
+      "DisplayName": "Display Enhancement Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "DmEnrollmentSvc",
+      "DisplayName": "Device Management Enrollment Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "dmwappushservice",
+      "DisplayName": "Device Management Wireless Application Protocol (WAP) Push message Routing Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "Dnscache",
+      "DisplayName": "DNS Client",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "DoSvc",
+      "DisplayName": "Delivery Optimization",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "dot3svc",
+      "DisplayName": "Wired AutoConfig",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "DPS",
+      "DisplayName": "Diagnostic Policy Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "DsmSvc",
+      "DisplayName": "Device Setup Manager",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "DsSvc",
+      "DisplayName": "Data Sharing Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "DusmSvc",
+      "DisplayName": "Data Usage",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "EapHost",
+      "DisplayName": "Extensible Authentication Protocol",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "edgeupdate",
+      "DisplayName": "Microsoft Edge Update Service (edgeupdate)",
+      "StartMode": "Auto",
+      "State": "Stopped"
+    },
+    {
+      "Name": "edgeupdatem",
+      "DisplayName": "Microsoft Edge Update Service (edgeupdatem)",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "EFS",
+      "DisplayName": "Encrypting File System (EFS)",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "embeddedmode",
+      "DisplayName": "Embedded Mode",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "EntAppSvc",
+      "DisplayName": "Enterprise App Management Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "EventLog",
+      "DisplayName": "Windows Event Log",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "EventSystem",
+      "DisplayName": "COM+ Event System",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "fdPHost",
+      "DisplayName": "Function Discovery Provider Host",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "FDResPub",
+      "DisplayName": "Function Discovery Resource Publication",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "fhsvc",
+      "DisplayName": "File History Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "FontCache",
+      "DisplayName": "Windows Font Cache Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "FrameServer",
+      "DisplayName": "Windows Camera Frame Server",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "FrameServerMonitor",
+      "DisplayName": "Windows Camera Frame Server Monitor",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "GameInputSvc",
+      "DisplayName": "GameInput Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "gpsvc",
+      "DisplayName": "Group Policy Client",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "GraphicsPerfSvc",
+      "DisplayName": "GraphicsPerfSvc",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "hidserv",
+      "DisplayName": "Human Interface Device Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "hpatchmon",
+      "DisplayName": "Hotpatch Monitoring Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "HvHost",
+      "DisplayName": "HV Host Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "icssvc",
+      "DisplayName": "Windows Mobile Hotspot Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "IKEEXT",
+      "DisplayName": "IKE and AuthIP IPsec Keying Modules",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "InstallService",
+      "DisplayName": "Microsoft Store Install Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "InventorySvc",
+      "DisplayName": "Inventory and Compatibility Appraisal service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "iphlpsvc",
+      "DisplayName": "IP Helper",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "IpxlatCfgSvc",
+      "DisplayName": "IP Translation Configuration Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "IsoEnvBroker",
+      "DisplayName": "Isolation Environment Broker",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "IsolationSession",
+      "DisplayName": "IsolationSession",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "KeyIso",
+      "DisplayName": "CNG Key Isolation",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "KtmRm",
+      "DisplayName": "KtmRm for Distributed Transaction Coordinator",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "LanmanServer",
+      "DisplayName": "Server",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "LanmanWorkstation",
+      "DisplayName": "Workstation",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "lfsvc",
+      "DisplayName": "Geolocation Service",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "LicenseManager",
+      "DisplayName": "Windows License Manager Service",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "lltdsvc",
+      "DisplayName": "Link-Layer Topology Discovery Mapper",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "lmhosts",
+      "DisplayName": "TCP/IP NetBIOS Helper",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "LocalKdc",
+      "DisplayName": "Kerberos Local Key Distribution Center",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "LSM",
+      "DisplayName": "Local Session Manager",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "LxpSvc",
+      "DisplayName": "Language Experience Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "MapsBroker",
+      "DisplayName": "Downloaded Maps Manager",
+      "StartMode": "Auto",
+      "State": "Stopped"
+    },
+    {
+      "Name": "McmSvc",
+      "DisplayName": "Mobile Connectivity Management Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "McpManagementService",
+      "DisplayName": "McpManagementService",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "MDCoreSvc",
+      "DisplayName": "Microsoft Defender Core Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "MessagingService_2f510",
+      "DisplayName": "MessagingService_2f510",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "MicrosoftEdgeElevationService",
+      "DisplayName": "Microsoft Edge Elevation Service (MicrosoftEdgeElevationService)",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "midisrv",
+      "DisplayName": "Windows MIDI Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "mpssvc",
+      "DisplayName": "Windows Defender Firewall",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "MSDTC",
+      "DisplayName": "Distributed Transaction Coordinator",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "MSiSCSI",
+      "DisplayName": "Microsoft iSCSI Initiator Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "msiserver",
+      "DisplayName": "Windows Installer",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "MsKeyboardFilter",
+      "DisplayName": "Microsoft Keyboard Filter",
+      "StartMode": "Disabled",
+      "State": "Stopped"
+    },
+    {
+      "Name": "NaturalAuthentication",
+      "DisplayName": "Natural Authentication",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "NcaSvc",
+      "DisplayName": "Network Connectivity Assistant",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "NcbService",
+      "DisplayName": "Network Connection Broker",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "NcdAutoSetup",
+      "DisplayName": "Network Connected Devices Auto-Setup",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "Netlogon",
+      "DisplayName": "Netlogon",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "Netman",
+      "DisplayName": "Network Connections",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "netprofm",
+      "DisplayName": "Network List Service",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "NetSetupSvc",
+      "DisplayName": "Network Setup Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "NetTcpPortSharing",
+      "DisplayName": "Net.Tcp Port Sharing Service",
+      "StartMode": "Disabled",
+      "State": "Stopped"
+    },
+    {
+      "Name": "NgcCtnrSvc",
+      "DisplayName": "Microsoft Passport Container",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "NgcSvc",
+      "DisplayName": "Microsoft Passport",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "NlaSvc",
+      "DisplayName": "Network Location Awareness",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "NPSMSvc_2f510",
+      "DisplayName": "NPSMSvc_2f510",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "nsi",
+      "DisplayName": "Network Store Interface Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "OneSyncSvc_2f510",
+      "DisplayName": "OneSyncSvc_2f510",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "P9RdrService_2f510",
+      "DisplayName": "P9RdrService_2f510",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "PcaSvc",
+      "DisplayName": "Program Compatibility Assistant Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "PeerDistSvc",
+      "DisplayName": "BranchCache",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "PenService_2f510",
+      "DisplayName": "PenService_2f510",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "perceptionsimulation",
+      "DisplayName": "Windows Perception Simulation Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "PerfHost",
+      "DisplayName": "Performance Counter DLL Host",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "PhoneSvc",
+      "DisplayName": "Phone Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "PimIndexMaintenanceSvc_2f510",
+      "DisplayName": "PimIndexMaintenanceSvc_2f510",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "pla",
+      "DisplayName": "Performance Logs & Alerts",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "PlugPlay",
+      "DisplayName": "Plug and Play",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "PolicyAgent",
+      "DisplayName": "IPsec Policy Agent",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "Power",
+      "DisplayName": "Power",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "PrintDeviceConfigurationService",
+      "DisplayName": "Print Device Configuration Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "PrintNotify",
+      "DisplayName": "Printer Extensions and Notifications",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "PrintScanBrokerService",
+      "DisplayName": "PrintScanBrokerService",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "PrintWorkflowUserSvc_2f510",
+      "DisplayName": "PrintWorkflowUserSvc_2f510",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "ProfSvc",
+      "DisplayName": "User Profile Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "PushToInstall",
+      "DisplayName": "Windows PushToInstall Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "QWAVE",
+      "DisplayName": "Quality Windows Audio Video Experience",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "RasAuto",
+      "DisplayName": "Remote Access Auto Connection Manager",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "RasMan",
+      "DisplayName": "Remote Access Connection Manager",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "refsdedupsvc",
+      "DisplayName": "ReFS Dedup Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "RemoteAccess",
+      "DisplayName": "Routing and Remote Access",
+      "StartMode": "Disabled",
+      "State": "Stopped"
+    },
+    {
+      "Name": "RemoteRegistry",
+      "DisplayName": "Remote Registry",
+      "StartMode": "Disabled",
+      "State": "Stopped"
+    },
+    {
+      "Name": "RetailDemo",
+      "DisplayName": "Retail Demo Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "RmSvc",
+      "DisplayName": "Radio Management Service",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "RpcEptMapper",
+      "DisplayName": "RPC Endpoint Mapper",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "RpcLocator",
+      "DisplayName": "Remote Procedure Call (RPC) Locator",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "RpcSs",
+      "DisplayName": "Remote Procedure Call (RPC)",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "SamSs",
+      "DisplayName": "Security Accounts Manager",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "SCardSvr",
+      "DisplayName": "Smart Card",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "ScDeviceEnum",
+      "DisplayName": "Smart Card Device Enumeration Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "Schedule",
+      "DisplayName": "Task Scheduler",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "SCPolicySvc",
+      "DisplayName": "Smart Card Removal Policy",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "SDRSVC",
+      "DisplayName": "Windows Backup",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "seclogon",
+      "DisplayName": "Secondary Logon",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "SecurityHealthService",
+      "DisplayName": "Windows Security Service",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "SEMgrSvc",
+      "DisplayName": "Payments and NFC/SE Manager",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "SENS",
+      "DisplayName": "System Event Notification Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "Sense",
+      "DisplayName": "Windows Defender Advanced Threat Protection Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "SensorDataService",
+      "DisplayName": "Sensor Data Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "SensorService",
+      "DisplayName": "Sensor Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "SensrSvc",
+      "DisplayName": "Sensor Monitoring Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "SessionEnv",
+      "DisplayName": "Remote Desktop Configuration",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "SharedAccess",
+      "DisplayName": "Internet Connection Sharing (ICS)",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "ShellHWDetection",
+      "DisplayName": "Shell Hardware Detection",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "shpamsvc",
+      "DisplayName": "Shared PC Account Manager",
+      "StartMode": "Disabled",
+      "State": "Stopped"
+    },
+    {
+      "Name": "smphost",
+      "DisplayName": "Microsoft Storage Spaces SMP",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "SmsRouter",
+      "DisplayName": "Microsoft Windows SMS Router Service.",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "SNMPTrap",
+      "DisplayName": "SNMP Trap",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "Spooler",
+      "DisplayName": "Print Spooler",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "sppsvc",
+      "DisplayName": "Software Protection",
+      "StartMode": "Auto",
+      "State": "Stopped"
+    },
+    {
+      "Name": "SSDPSRV",
+      "DisplayName": "SSDP Discovery",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "ssh-agent",
+      "DisplayName": "OpenSSH Authentication Agent",
+      "StartMode": "Disabled",
+      "State": "Stopped"
+    },
+    {
+      "Name": "SstpSvc",
+      "DisplayName": "Secure Socket Tunneling Protocol Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "StateRepository",
+      "DisplayName": "State Repository Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "StiSvc",
+      "DisplayName": "Windows Image Acquisition (WIA)",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "StorSvc",
+      "DisplayName": "Storage Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "svsvc",
+      "DisplayName": "Spot Verifier",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "swprv",
+      "DisplayName": "Microsoft Software Shadow Copy Provider",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "SysMain",
+      "DisplayName": "SysMain",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "SystemEventsBroker",
+      "DisplayName": "System Events Broker",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "TapiSrv",
+      "DisplayName": "Telephony",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "TermService",
+      "DisplayName": "Remote Desktop Services",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "TextInputManagementService",
+      "DisplayName": "Text Input Management Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "Themes",
+      "DisplayName": "Themes",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "TieringEngineService",
+      "DisplayName": "Storage Tiers Management",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "TimeBrokerSvc",
+      "DisplayName": "Time Broker",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "TokenBroker",
+      "DisplayName": "Web Account Manager",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "TrkWks",
+      "DisplayName": "Distributed Link Tracking Client",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "TroubleshootingSvc",
+      "DisplayName": "Recommended Troubleshooting Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "TrustedInstaller",
+      "DisplayName": "Windows Modules Installer",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "tzautoupdate",
+      "DisplayName": "Auto Time Zone Updater",
+      "StartMode": "Disabled",
+      "State": "Stopped"
+    },
+    {
+      "Name": "UdkUserSvc_2f510",
+      "DisplayName": "UdkUserSvc_2f510",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "UevAgentService",
+      "DisplayName": "User Experience Virtualization Service",
+      "StartMode": "Disabled",
+      "State": "Stopped"
+    },
+    {
+      "Name": "UmRdpService",
+      "DisplayName": "Remote Desktop Services UserMode Port Redirector",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "UnistoreSvc_2f510",
+      "DisplayName": "UnistoreSvc_2f510",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "upnphost",
+      "DisplayName": "UPnP Device Host",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "UserDataSvc_2f510",
+      "DisplayName": "UserDataSvc_2f510",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "UserManager",
+      "DisplayName": "User Manager",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "UsoSvc",
+      "DisplayName": "Update Orchestrator Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "VaultSvc",
+      "DisplayName": "Credential Manager",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "vds",
+      "DisplayName": "Virtual Disk",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "VGAuthService",
+      "DisplayName": "VMware Alias Manager and Ticket Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "VM3DService",
+      "DisplayName": "VMware SVGA Helper Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "vmicguestinterface",
+      "DisplayName": "Hyper-V Guest Service Interface",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "vmicheartbeat",
+      "DisplayName": "Hyper-V Heartbeat Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "vmickvpexchange",
+      "DisplayName": "Hyper-V Data Exchange Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "vmicrdv",
+      "DisplayName": "Hyper-V Remote Desktop Virtualization Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "vmicshutdown",
+      "DisplayName": "Hyper-V Guest Shutdown Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "vmictimesync",
+      "DisplayName": "Hyper-V Time Synchronization Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "vmicvmsession",
+      "DisplayName": "Hyper-V PowerShell Direct Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "vmicvss",
+      "DisplayName": "Hyper-V Volume Shadow Copy Requestor",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "VMTools",
+      "DisplayName": "VMware Tools",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "vmvss",
+      "DisplayName": "VMware Snapshot Provider",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "VSS",
+      "DisplayName": "Volume Shadow Copy",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "W32Time",
+      "DisplayName": "Windows Time",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "WaaSMedicSvc",
+      "DisplayName": "WaaSMedicSvc",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "WalletService",
+      "DisplayName": "WalletService",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "WarpJITSvc",
+      "DisplayName": "Warp JIT Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "wbengine",
+      "DisplayName": "Block Level Backup Engine Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "WbioSrvc",
+      "DisplayName": "Windows Biometric Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "Wcmsvc",
+      "DisplayName": "Windows Connection Manager",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "wcncsvc",
+      "DisplayName": "Windows Connect Now - Config Registrar",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "WdiServiceHost",
+      "DisplayName": "Diagnostic Service Host",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "WdiSystemHost",
+      "DisplayName": "Diagnostic System Host",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "WdNisSvc",
+      "DisplayName": "Microsoft Defender Antivirus Network Inspection Service",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "WebClient",
+      "DisplayName": "WebClient",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "webthreatdefsvc",
+      "DisplayName": "Web Threat Defense Service",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "webthreatdefusersvc_2f510",
+      "DisplayName": "webthreatdefusersvc_2f510",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "Wecsvc",
+      "DisplayName": "Windows Event Collector",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "WEPHOSTSVC",
+      "DisplayName": "Windows Encryption Provider Host Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "wercplsupport",
+      "DisplayName": "Problem Reports Control Panel Support",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "WerSvc",
+      "DisplayName": "Windows Error Reporting Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "WFDSConMgrSvc",
+      "DisplayName": "Wi-Fi Direct Services Connection Manager Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "whesvc",
+      "DisplayName": "Windows Health and Optimized Experiences",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "WiaRpc",
+      "DisplayName": "Still Image Acquisition Events",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "WinDefend",
+      "DisplayName": "Microsoft Defender Antivirus Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "WinHttpAutoProxySvc",
+      "DisplayName": "WinHTTP Web Proxy Auto-Discovery Service",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "Winmgmt",
+      "DisplayName": "Windows Management Instrumentation",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "WinRM",
+      "DisplayName": "Windows Remote Management (WS-Management)",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "wisvc",
+      "DisplayName": "Windows Insider Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "WlanSvc",
+      "DisplayName": "WLAN AutoConfig",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "wlidsvc",
+      "DisplayName": "Microsoft Account Sign-in Assistant",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "wlpasvc",
+      "DisplayName": "Local Profile Assistant Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "WManSvc",
+      "DisplayName": "Windows Management Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "wmiApSrv",
+      "DisplayName": "WMI Performance Adapter",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "WMPNetworkSvc",
+      "DisplayName": "Windows Media Player Network Sharing Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "workfolderssvc",
+      "DisplayName": "Work Folders",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "WpcMonSvc",
+      "DisplayName": "Parental Controls",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "WPDBusEnum",
+      "DisplayName": "Portable Device Enumerator Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "WpnService",
+      "DisplayName": "Windows Push Notifications System Service",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "WpnUserService_2f510",
+      "DisplayName": "WpnUserService_2f510",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "WSAIFabricSvc",
+      "DisplayName": "Windows AI Components Host",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "wscsvc",
+      "DisplayName": "Security Center",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "WSearch",
+      "DisplayName": "Windows Search",
+      "StartMode": "Auto",
+      "State": "Running"
+    },
+    {
+      "Name": "wuauserv",
+      "DisplayName": "Windows Update",
+      "StartMode": "Manual",
+      "State": "Running"
+    },
+    {
+      "Name": "wuqisvc",
+      "DisplayName": "Microsoft Usage and Quality Insights",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "WwanSvc",
+      "DisplayName": "WWAN AutoConfig",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "XblAuthManager",
+      "DisplayName": "Xbox Live Auth Manager",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "XblGameSave",
+      "DisplayName": "Xbox Live Game Save",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "XboxGipSvc",
+      "DisplayName": "Xbox Accessory Management Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "XboxNetApiSvc",
+      "DisplayName": "Xbox Live Networking Service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    },
+    {
+      "Name": "ZTHELPER",
+      "DisplayName": "ZTDNS Helper service",
+      "StartMode": "Manual",
+      "State": "Stopped"
+    }
+  ],
+  "Tasks": [
+    {
+      "TaskPath": "\\",
+      "TaskName": "MicrosoftEdgeUpdateTaskMachineCore[identifier-01]",
+      "State": 4
+    },
+    {
+      "TaskPath": "\\",
+      "TaskName": "MicrosoftEdgeUpdateTaskMachineUA[identifier-02]",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\",
+      "TaskName": "npcapwatchdog",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\",
+      "TaskName": "OneDrive Reporting Task-[account-sid-01]",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\",
+      "TaskName": "OneDrive Standalone Update Task-[account-sid-01]",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\",
+      "TaskName": "OneDrive Startup Task-[account-sid-01]",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\.NET Framework\\",
+      "TaskName": ".NET Framework NGEN v4.0.30319",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\.NET Framework\\",
+      "TaskName": ".NET Framework NGEN v4.0.30319 64",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\.NET Framework\\",
+      "TaskName": ".NET Framework NGEN v4.0.30319 64 Critical",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\.NET Framework\\",
+      "TaskName": ".NET Framework NGEN v4.0.30319 Critical",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\AccountHealth\\",
+      "TaskName": "RecoverabilityToastTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Active Directory Rights Management Services Client\\",
+      "TaskName": "AD RMS Rights Policy Template Management (Automated)",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Active Directory Rights Management Services Client\\",
+      "TaskName": "AD RMS Rights Policy Template Management (Manual)",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\AppID\\",
+      "TaskName": "EDP Policy Manager",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\AppID\\",
+      "TaskName": "PolicyConverter",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\AppID\\",
+      "TaskName": "VerifiedPublisherCertStoreCheck",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Application Experience\\",
+      "TaskName": "MareBackup",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Application Experience\\",
+      "TaskName": "Microsoft Compatibility Appraiser Exp",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Application Experience\\",
+      "TaskName": "PcaPatchDbTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Application Experience\\",
+      "TaskName": "SdbinstMergeDbTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Application Experience\\",
+      "TaskName": "StartupAppTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\ApplicationData\\",
+      "TaskName": "appuriverifierdaily",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\ApplicationData\\",
+      "TaskName": "appuriverifierinstall",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\ApplicationData\\",
+      "TaskName": "CleanupTemporaryState",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\ApplicationData\\",
+      "TaskName": "DsSvcCleanup",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\AppListBackup\\",
+      "TaskName": "Backup",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\AppListBackup\\",
+      "TaskName": "BackupNonMaintenance",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\AppxDeploymentClient\\",
+      "TaskName": "Pre-staged app cleanup",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\AppxDeploymentClient\\",
+      "TaskName": "UCPD velocity",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Autochk\\",
+      "TaskName": "Proxy",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\BitLocker\\",
+      "TaskName": "BitLocker Encrypt All Drives",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\BitLocker\\",
+      "TaskName": "BitLocker MDM policy Refresh",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Bluetooth\\",
+      "TaskName": "UninstallDeviceTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\BrokerInfrastructure\\",
+      "TaskName": "BgTaskRegistrationMaintenanceTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\capabilityaccessmanager\\",
+      "TaskName": "maintenancetasks",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\CertificateServicesClient\\",
+      "TaskName": "AikCertEnrollTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\CertificateServicesClient\\",
+      "TaskName": "CryptoPolicyTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\CertificateServicesClient\\",
+      "TaskName": "KeyPreGenTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\CertificateServicesClient\\",
+      "TaskName": "SystemTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\CertificateServicesClient\\",
+      "TaskName": "UserTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\CertificateServicesClient\\",
+      "TaskName": "UserTask-Roam",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Chkdsk\\",
+      "TaskName": "ProactiveScan",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Chkdsk\\",
+      "TaskName": "SyspartRepair",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Clip\\",
+      "TaskName": "License Validation",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Clip\\",
+      "TaskName": "LicenseImdsIntegration",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\CloudExperienceHost\\",
+      "TaskName": "CreateObjectTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\CloudRestore\\",
+      "TaskName": "Backup",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\CloudRestore\\",
+      "TaskName": "Restore",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\ConsentUX\\UnifiedConsent\\",
+      "TaskName": "UnifiedConsentSyncTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Containers\\",
+      "TaskName": "CmCleanup",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\",
+      "TaskName": "Consolidator",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\",
+      "TaskName": "UsbCeip",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Data Integrity Scan\\",
+      "TaskName": "Data Integrity Check And Scan",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Data Integrity Scan\\",
+      "TaskName": "Data Integrity Scan",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Data Integrity Scan\\",
+      "TaskName": "Data Integrity Scan for Crash Recovery",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Defrag\\",
+      "TaskName": "ScheduledDefrag",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Device Information\\",
+      "TaskName": "Device",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Device Information\\",
+      "TaskName": "Device User",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Device Setup\\",
+      "TaskName": "Driver Recovery on Reboot",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Device Setup\\",
+      "TaskName": "Metadata Refresh",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\",
+      "TaskName": "HandleCommand",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\",
+      "TaskName": "HandleWnsCommand",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\",
+      "TaskName": "IntegrityCheck",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\",
+      "TaskName": "LocateCommandUserSession",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\",
+      "TaskName": "RegisterDeviceAccountChange",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\",
+      "TaskName": "RegisterDeviceLocationRightsChange",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\",
+      "TaskName": "RegisterDevicePeriodic24",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\",
+      "TaskName": "RegisterDevicePolicyChange",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\",
+      "TaskName": "RegisterDeviceProtectionStateChanged",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\",
+      "TaskName": "RegisterDeviceSettingChange",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\DeviceDirectoryClient\\",
+      "TaskName": "RegisterUserDevice",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Diagnosis\\",
+      "TaskName": "RecommendedTroubleshootingScanner",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Diagnosis\\",
+      "TaskName": "Scheduled",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Diagnosis\\",
+      "TaskName": "UnexpectedCodepath",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\DirectX\\",
+      "TaskName": "DirectXDatabaseUpdater",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\DirectX\\",
+      "TaskName": "DXGIAdapterCache",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\DiskCleanup\\",
+      "TaskName": "SilentCleanup",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\DiskDiagnostic\\",
+      "TaskName": "Microsoft-Windows-DiskDiagnosticDataCollector",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\DiskDiagnostic\\",
+      "TaskName": "Microsoft-Windows-DiskDiagnosticResolver",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\DiskFootprint\\",
+      "TaskName": "Diagnostics",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\DiskFootprint\\",
+      "TaskName": "StorageSense",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\DUSM\\",
+      "TaskName": "dusmtask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\EDP\\",
+      "TaskName": "EDP App Launch Task",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\EDP\\",
+      "TaskName": "EDP Auth Task",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\EDP\\",
+      "TaskName": "EDP Inaccessible Credentials Task",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\EDP\\",
+      "TaskName": "StorageCardEncryption Task",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\ExploitGuard\\",
+      "TaskName": "ExploitGuard MDM policy Refresh",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Feedback\\Siuf\\",
+      "TaskName": "DmClient",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Feedback\\Siuf\\",
+      "TaskName": "DmClientOnScenarioDownload",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\File Classification Infrastructure\\",
+      "TaskName": "Property Definition Sync",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\FileHistory\\",
+      "TaskName": "File History (maintenance mode)",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Flighting\\FeatureConfig\\",
+      "TaskName": "BootstrapUsageDataReporting",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Flighting\\FeatureConfig\\",
+      "TaskName": "GovernedFeatureUsageProcessing",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Flighting\\FeatureConfig\\",
+      "TaskName": "ReconcileConfigs",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Flighting\\FeatureConfig\\",
+      "TaskName": "ReconcileFeatures",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Flighting\\FeatureConfig\\",
+      "TaskName": "SafeguardsReconciliation",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Flighting\\FeatureConfig\\",
+      "TaskName": "UsageDataFlushing",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Flighting\\FeatureConfig\\",
+      "TaskName": "UsageDataReceiver",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Flighting\\FeatureConfig\\",
+      "TaskName": "UsageDataReporting",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Flighting\\OneSettings\\",
+      "TaskName": "RefreshCache",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Hotpatch\\",
+      "TaskName": "Monitoring",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\input\\",
+      "TaskName": "InputSettingsRestoreDataAvailable",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\input\\",
+      "TaskName": "LocalUserSyncDataAvailable",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\input\\",
+      "TaskName": "MouseSyncDataAvailable",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\input\\",
+      "TaskName": "PenSyncDataAvailable",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\input\\",
+      "TaskName": "RemoteMouseSyncDataAvailable",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\input\\",
+      "TaskName": "RemotePenSyncDataAvailable",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\input\\",
+      "TaskName": "RemoteTouchpadSyncDataAvailable",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\input\\",
+      "TaskName": "syncpensettings",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\input\\",
+      "TaskName": "TouchpadSyncDataAvailable",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\InstallService\\",
+      "TaskName": "RestoreDevice",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\InstallService\\",
+      "TaskName": "ScanForUpdates",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\InstallService\\",
+      "TaskName": "ScanForUpdatesAsUser",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\InstallService\\",
+      "TaskName": "SmartRetry",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\InstallService\\",
+      "TaskName": "WakeUpAndContinueUpdates",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\InstallService\\",
+      "TaskName": "WakeUpAndScanForUpdates",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\International\\",
+      "TaskName": "Synchronize Language Settings",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Kernel\\",
+      "TaskName": "La57Cleanup",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\LanguageComponentsInstaller\\",
+      "TaskName": "Installation",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\LanguageComponentsInstaller\\",
+      "TaskName": "ReconcileLanguageResources",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\LanguageComponentsInstaller\\",
+      "TaskName": "Uninstallation",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\License Manager\\",
+      "TaskName": "TempSignedLicenseExchange",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Location\\",
+      "TaskName": "WindowsActionDialog",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Maintenance\\",
+      "TaskName": "WinSAT",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Management\\Autopilot\\",
+      "TaskName": "DetectHardwareChange",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Management\\Autopilot\\",
+      "TaskName": "RemediateHardwareChange",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Management\\Provisioning\\",
+      "TaskName": "Cellular",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Management\\Provisioning\\",
+      "TaskName": "Logon",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Management\\Provisioning\\",
+      "TaskName": "MdmDiagnosticsCleanup",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Management\\Provisioning\\",
+      "TaskName": "Retry",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Management\\Provisioning\\",
+      "TaskName": "RunOnReboot",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Maps\\",
+      "TaskName": "MapsToastTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Maps\\",
+      "TaskName": "MapsUpdateTask",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\MemoryDiagnostic\\",
+      "TaskName": "AutomaticOfflineMemoryDiagnostic",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\MemoryDiagnostic\\",
+      "TaskName": "ProcessMemoryDiagnosticEvents",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\MemoryDiagnostic\\",
+      "TaskName": "RunFullMemoryDiagnostic",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\MUI\\",
+      "TaskName": "LPRemove",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Multimedia\\",
+      "TaskName": "SystemSoundsService",
+      "State": 4
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Network Connectivity Status Indicator\\",
+      "TaskName": "NcsiIdentifyUserProxies",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\NlaSvc\\",
+      "TaskName": "WiFiTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Offline Files\\",
+      "TaskName": "Background Synchronization",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Offline Files\\",
+      "TaskName": "Logon Synchronization",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\PCRPF\\",
+      "TaskName": "PCR Prediction Framework Firmware Update Task",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\PerformanceTrace\\",
+      "TaskName": "ShowFeedbackToast",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\PerformanceTrace\\",
+      "TaskName": "WhesvcToast",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\PI\\",
+      "TaskName": "Secure-Boot-Update",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\PI\\",
+      "TaskName": "Sqm-Tasks",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Plug and Play\\",
+      "TaskName": "Device Install Group Policy",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Plug and Play\\",
+      "TaskName": "Device Install Reboot Required",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Plug and Play\\",
+      "TaskName": "Sysprep Generalize Drivers",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Pluton\\",
+      "TaskName": "Pluton-Ksp-Provisioning",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Power Efficiency Diagnostics\\",
+      "TaskName": "AnalyzeSystem",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Printing\\",
+      "TaskName": "EduPrintProv",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Printing\\",
+      "TaskName": "PrinterCleanupTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Printing\\",
+      "TaskName": "PrintJobCleanupTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\PushToInstall\\",
+      "TaskName": "LoginCheck",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\PushToInstall\\",
+      "TaskName": "Registration",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Ras\\",
+      "TaskName": "MobilityManager",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\RecoveryEnvironment\\",
+      "TaskName": "VerifyWinRE",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\ReFsDedupSvc\\",
+      "TaskName": "Initialization",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Registry\\",
+      "TaskName": "RegIdleBackup",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\RemoteAssistance\\",
+      "TaskName": "RemoteAssistanceTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\RetailDemo\\",
+      "TaskName": "CleanupOfflineContent",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Servicing\\",
+      "TaskName": "OOBEFodSetup",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Servicing\\",
+      "TaskName": "StartComponentCleanup",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Setup\\",
+      "TaskName": "PITRTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Setup\\",
+      "TaskName": "SetupCleanupTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Setup\\",
+      "TaskName": "SetupRecoveryDataTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\SharedPC\\",
+      "TaskName": "Account Cleanup",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Shell\\",
+      "TaskName": "CreateObjectTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Shell\\",
+      "TaskName": "FamilySafetyMonitor",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Shell\\",
+      "TaskName": "FamilySafetyRefreshTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Shell\\",
+      "TaskName": "IndexerAutomaticMaintenance",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Shell\\",
+      "TaskName": "ThemeAssetTask_SyncFODState",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Shell\\",
+      "TaskName": "ThemesSyncedImageDownload",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Shell\\",
+      "TaskName": "UpdateUserPictureTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Shell\\",
+      "TaskName": "UpdateUserPictureTaskContained",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\SoftwareProtectionPlatform\\",
+      "TaskName": "SvcRestartTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\SoftwareProtectionPlatform\\",
+      "TaskName": "SvcRestartTaskLogon",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\SoftwareProtectionPlatform\\",
+      "TaskName": "SvcRestartTaskNetwork",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\SpacePort\\",
+      "TaskName": "SpaceAgentTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\SpacePort\\",
+      "TaskName": "SpaceManagerTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Speech\\",
+      "TaskName": "SpeechModelDownloadTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\StateRepository\\",
+      "TaskName": "MaintenanceTasks",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Storage Tiers Management\\",
+      "TaskName": "Storage Tiers Management Initialization",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Storage Tiers Management\\",
+      "TaskName": "Storage Tiers Optimization",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Subscription\\",
+      "TaskName": "EnableLicenseAcquisition",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Subscription\\",
+      "TaskName": "LicenseAcquisition",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Sustainability\\",
+      "TaskName": "PowerGridForecastTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Sustainability\\",
+      "TaskName": "SustainabilityTelemetry",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Sysmain\\",
+      "TaskName": "HybridDriveCachePrepopulate",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Sysmain\\",
+      "TaskName": "HybridDriveCacheRebalance",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Sysmain\\",
+      "TaskName": "ResPriStaticDbSync",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Sysmain\\",
+      "TaskName": "WsSwapAssessmentTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\SystemRestore\\",
+      "TaskName": "SR",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Task Manager\\",
+      "TaskName": "Interactive",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\TextServicesFramework\\",
+      "TaskName": "MsCtfMonitor",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Time Synchronization\\",
+      "TaskName": "ForceSynchronizeTime",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Time Synchronization\\",
+      "TaskName": "SynchronizeTime",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Time Zone\\",
+      "TaskName": "SynchronizeTimeZone",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\TPM\\",
+      "TaskName": "Tpm-HASCertRetr",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\TPM\\",
+      "TaskName": "Tpm-Maintenance",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\TPM\\",
+      "TaskName": "Tpm-PreAttestationHealthCheck",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\",
+      "TaskName": "Report policies",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\",
+      "TaskName": "Schedule Maintenance Work",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\",
+      "TaskName": "Schedule Scan",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\",
+      "TaskName": "Schedule Scan Static Task",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\",
+      "TaskName": "Schedule Wake To Work",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\",
+      "TaskName": "Schedule Work",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\",
+      "TaskName": "Start Oobe Expedite Work",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\",
+      "TaskName": "StartOobeAppsScan_LicenseAccepted",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\",
+      "TaskName": "StartOobeAppsScanAfterUpdate",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\",
+      "TaskName": "UIEOrchestrator",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\",
+      "TaskName": "USO_UxBroker",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\UpdateOrchestrator\\",
+      "TaskName": "UUS Failover Task",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\UPnP\\",
+      "TaskName": "UPnPHostConfig",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\UsageAndQualityInsights\\",
+      "TaskName": "UsageAndQualityInsights-MaintenanceTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\USB\\",
+      "TaskName": "Usb-Notifications",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\User Profile Service\\",
+      "TaskName": "HiveUploadTask",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\WaaSMedic\\",
+      "TaskName": "PerformRemediation",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\WCM\\",
+      "TaskName": "WiFiTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\WDI\\",
+      "TaskName": "ResolutionHost",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Windows Defender\\",
+      "TaskName": "Windows Defender Cache Maintenance",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Windows Defender\\",
+      "TaskName": "Windows Defender Cleanup",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Windows Defender\\",
+      "TaskName": "Windows Defender Scheduled Scan",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Windows Defender\\",
+      "TaskName": "Windows Defender Verification",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Windows Error Reporting\\",
+      "TaskName": "QueueReporting",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Windows Filtering Platform\\",
+      "TaskName": "BfeOnServiceStartTypeChange",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Windows Media Sharing\\",
+      "TaskName": "UpdateLibrary",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\WindowsAI\\ClickToDo\\",
+      "TaskName": "ModelCachingIdle",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\WindowsAI\\ClickToDo\\",
+      "TaskName": "ModelCachingLimit",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\WindowsAI\\ClickToDo\\",
+      "TaskName": "ModelCachingUpdate",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\WindowsAI\\Recall\\",
+      "TaskName": "InitialConfiguration",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\WindowsAI\\Recall\\",
+      "TaskName": "PolicyConfiguration",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\WindowsAI\\Settings\\",
+      "TaskName": "InitialConfiguration",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\WindowsColorSystem\\",
+      "TaskName": "Calibration Loader",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\WindowsUpdate\\",
+      "TaskName": "Refresh Group Policy Cache",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\WindowsUpdate\\",
+      "TaskName": "Scheduled Start",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Wininet\\",
+      "TaskName": "CacheTask",
+      "State": 4
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\WlanSvc\\",
+      "TaskName": "CDSSync",
+      "State": 4
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\WlanSvc\\",
+      "TaskName": "MoProfileManagement",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\WOF\\",
+      "TaskName": "WIM-Hash-Management",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\WOF\\",
+      "TaskName": "WIM-Hash-Validation",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Work Folders\\",
+      "TaskName": "Work Folders Logon Synchronization",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Work Folders\\",
+      "TaskName": "Work Folders Maintenance Work",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Workplace Join\\",
+      "TaskName": "Automatic-Device-Join",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Workplace Join\\",
+      "TaskName": "Device-Sync",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\Workplace Join\\",
+      "TaskName": "Recovery-Check",
+      "State": 1
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\WwanSvc\\",
+      "TaskName": "NotificationTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\Windows\\WwanSvc\\",
+      "TaskName": "OobeDiscovery",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\Microsoft\\XblGameSave\\",
+      "TaskName": "XblGameSaveTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\SoftLanding\\[account-sid-01]\\",
+      "TaskName": "SoftLandingCreativeManagementTask",
+      "State": 3
+    },
+    {
+      "TaskPath": "\\SoftLanding\\[account-sid-01]\\",
+      "TaskName": "SoftLandingTriggerTask-WW_128000000006495529_EN-US-appOpen-[identifier-03]",
+      "State": 3
+    }
+  ],
+  "Registry": [
+    {
+      "Key": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+      "Present": true,
+      "ValueNames": [
+        "MicrosoftEdgeAutoLaunch_36F6C7C1A7B1B14EC8517B3F113AF921",
+        "OneDrive"
+      ]
+    },
+    {
+      "Key": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+      "Present": true,
+      "ValueNames": []
+    },
+    {
+      "Key": "HKLM:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+      "Present": true,
+      "ValueNames": [
+        "SecurityHealth",
+        "VMware User Process"
+      ]
+    },
+    {
+      "Key": "HKLM:\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+      "Present": true,
+      "ValueNames": []
+    },
+    {
+      "Key": "HKLM:\\Software\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Run",
+      "Present": true,
+      "ValueNames": [
+        "*yqsclient"
+      ]
+    },
+    {
+      "Key": "HKLM:\\Software\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+      "Present": true,
+      "ValueNames": [
+        "*yqsclient"
+      ]
+    },
+    {
+      "Key": "HKLM:\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+      "Present": true,
+      "ValueNames": [
+        "AutoAdminLogon",
+        "AutoLogonSID",
+        "AutoRestartShell",
+        "Background",
+        "CachedLogonsCount",
+        "DebugServerCommand",
+        "DefaultDomainName",
+        "DefaultUserName",
+        "DisableBackButton",
+        "DisableCAD",
+        "DisableLockWorkstation",
+        "EnableFirstLogonAnimation",
+        "EnableSIHostIntegration",
+        "ForceUnlockLogon",
+        "LastLogOffEndTimePerfCounter",
+        "LastUsedUsername",
+        "LegalNoticeCaption",
+        "LegalNoticeText",
+        "PasswordExpiryWarning",
+        "PowerdownAfterShutdown",
+        "PreCreateKnownFolders",
+        "ReportBootOk",
+        "scremoveoption",
+        "Shell",
+        "ShellAppRuntime",
+        "ShellCritical",
+        "ShellInfrastructure",
+        "ShutdownFlags",
+        "SiHostCritical",
+        "SiHostReadyTimeOut",
+        "SiHostRestartCountLimit",
+        "SiHostRestartTimeGap",
+        "Userinit",
+        "VMApplet",
+        "WinStationsDisabled"
+      ]
+    },
+    {
+      "Key": "HKLM:\\Software\\Lychee\\barclient",
+      "Present": false,
+      "ValueNames": []
+    },
+    {
+      "Key": "HKLM:\\Software\\WOW6432Node\\Lychee\\barclient",
+      "Present": false,
+      "ValueNames": []
+    },
+    {
+      "Key": "HKCU:\\Software\\Lychee\\barclient",
+      "Present": false,
+      "ValueNames": []
+    }
+  ],
+  "Files": [
+    {
+      "Path": "C:\\WINDOWS\\barclient.ini",
+      "Length": 19,
+      "ModifiedUtc": "2026-12-06T10:04:52.2018355Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\balance.exe",
+      "Length": 43712,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\baoshi.exe",
+      "Length": 43712,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\barads.exe",
+      "Length": 190144,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\baradsdown.exe",
+      "Length": 325312,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\baradsview.exe",
+      "Length": 179904,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\bargames.exe",
+      "Length": 50880,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\barrms.exe",
+      "Length": 1562816,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\bartnoccp.exe",
+      "Length": 957600,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\buy.exe",
+      "Length": 43712,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\changehost.exe",
+      "Length": 43712,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\d3dcompiler_43.dll",
+      "Length": 2106216,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\d3dx9_43.dll",
+      "Length": 1998168,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\debug.log",
+      "Length": 0,
+      "ModifiedUtc": "2026-12-06T10:04:24.8307808Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\deposit.exe",
+      "Length": 43712,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\devices.exe",
+      "Length": 43712,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\devtools_resources.pak",
+      "Length": 3350639,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\downapp.xml",
+      "Length": 1375,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\drvdec.exe",
+      "Length": 4119056,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\err_needacc.html",
+      "Length": 4006,
+      "ModifiedUtc": "2025-08-11T16:39:44.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\err_noacc.html",
+      "Length": 3637,
+      "ModifiedUtc": "2025-08-11T04:45:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\err_nobid.html",
+      "Length": 3676,
+      "ModifiedUtc": "2025-08-11T16:40:04.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\err_nocon.html",
+      "Length": 3643,
+      "ModifiedUtc": "2025-08-11T16:39:56.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\err_noopen.html",
+      "Length": 3649,
+      "ModifiedUtc": "2025-08-11T16:39:50.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\err_notmpdepo.html",
+      "Length": 3655,
+      "ModifiedUtc": "2025-08-11T16:39:24.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\err_select.html",
+      "Length": 4039,
+      "ModifiedUtc": "2025-08-11T16:39:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\error.htm",
+      "Length": 1337,
+      "ModifiedUtc": "2017-03-07T23:29:08.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\error_en.htm",
+      "Length": 1362,
+      "ModifiedUtc": "2018-11-07T00:45:24.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\FaceAlignment.dll",
+      "Length": 20480,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\FaceDetection.dll",
+      "Length": 77312,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\facelogin.xml",
+      "Length": 1054,
+      "ModifiedUtc": "2026-01-23T21:45:10.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\gotologin.htm",
+      "Length": 269,
+      "ModifiedUtc": "2026-01-17T21:51:46.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\gotopay.htm",
+      "Length": 242,
+      "ModifiedUtc": "2025-12-18T20:43:40.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\icudt.dll",
+      "Length": 9956864,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\Identification.dll",
+      "Length": 91136,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\000000.png",
+      "Length": 1065,
+      "ModifiedUtc": "2023-06-21T01:49:02.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\add.png",
+      "Length": 1523,
+      "ModifiedUtc": "2022-10-15T23:41:10.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\add_hover.png",
+      "Length": 1524,
+      "ModifiedUtc": "2022-10-15T23:41:40.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\adddevshop.png",
+      "Length": 4578,
+      "ModifiedUtc": "2025-04-19T01:46:30.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\adddevshop_hover.png",
+      "Length": 4781,
+      "ModifiedUtc": "2025-04-19T01:46:54.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\addshop.png",
+      "Length": 3826,
+      "ModifiedUtc": "2022-10-16T00:59:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\addshop_hover.png",
+      "Length": 4985,
+      "ModifiedUtc": "2022-10-19T16:42:40.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Alipay.png",
+      "Length": 4299,
+      "ModifiedUtc": "2016-11-22T20:12:28.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\allbtn_down.png",
+      "Length": 2979,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\allbtn_highlight.png",
+      "Length": 2977,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\angle-double-small-down.png",
+      "Length": 1751,
+      "ModifiedUtc": "2022-12-08T01:11:12.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\angle-double-small-down_hover.png",
+      "Length": 2192,
+      "ModifiedUtc": "2022-12-08T01:24:40.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\angle-double-small-up.png",
+      "Length": 1824,
+      "ModifiedUtc": "2022-12-08T03:00:04.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\angle-double-small-up_hover.png",
+      "Length": 2264,
+      "ModifiedUtc": "2022-12-08T03:00:24.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\back.png",
+      "Length": 643277,
+      "ModifiedUtc": "2019-09-25T23:24:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\balance_en_hover.png",
+      "Length": 6333,
+      "ModifiedUtc": "2018-11-29T02:48:00.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\balance_en_normal.png",
+      "Length": 4164,
+      "ModifiedUtc": "2018-11-29T01:53:02.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\balance_en_pressed.png",
+      "Length": 6352,
+      "ModifiedUtc": "2018-11-29T02:48:56.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\balance_hover.png",
+      "Length": 4246,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\balance_normal.png",
+      "Length": 1646,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\balance_pressed.png",
+      "Length": 4321,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\baoshi_hover.png",
+      "Length": 7039,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\baoshi_normal.png",
+      "Length": 7082,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\baoshi_pressed.png",
+      "Length": 7028,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\bk.jpg",
+      "Length": 48438,
+      "ModifiedUtc": "2016-12-06T18:27:08.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\boli_logo.png",
+      "Length": 131856,
+      "ModifiedUtc": "2019-12-19T23:44:14.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\boli_name.png",
+      "Length": 71976,
+      "ModifiedUtc": "2019-12-19T23:44:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_close_down.png",
+      "Length": 3568,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_close_highlight.png",
+      "Length": 3521,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_close_normal.png",
+      "Length": 3538,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_down - 副本.png",
+      "Length": 282,
+      "ModifiedUtc": "2023-10-20T00:13:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_down.png",
+      "Length": 185,
+      "ModifiedUtc": "2023-10-20T18:58:46.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_focus - 副本.png",
+      "Length": 262,
+      "ModifiedUtc": "2023-10-20T00:12:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_focus.png",
+      "Length": 185,
+      "ModifiedUtc": "2023-10-20T18:59:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_highlight - 副本.png",
+      "Length": 282,
+      "ModifiedUtc": "2023-10-20T00:13:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_highlight.png",
+      "Length": 185,
+      "ModifiedUtc": "2023-10-20T18:34:14.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_max_down.png",
+      "Length": 3450,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_max_highlight.png",
+      "Length": 3444,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_max_normal.png",
+      "Length": 3389,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_mini_down.png",
+      "Length": 3265,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_mini_highlight.png",
+      "Length": 3267,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_mini_normal.png",
+      "Length": 3174,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_normal - 副本.png",
+      "Length": 262,
+      "ModifiedUtc": "2023-10-20T00:12:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_normal.png",
+      "Length": 185,
+      "ModifiedUtc": "2023-10-20T18:28:58.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_restore_down.png",
+      "Length": 3512,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_restore_highlight.png",
+      "Length": 3503,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btn_restore_normal.png",
+      "Length": 3449,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btnleft_down.png",
+      "Length": 3119,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btnleft_focus.png",
+      "Length": 3177,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btnleft_highlight.png",
+      "Length": 3240,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btnleft_normal.png",
+      "Length": 3115,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btnright_down.png",
+      "Length": 3176,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btnright_fouce.png",
+      "Length": 3233,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btnright_highlight.png",
+      "Length": 3309,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\btnright_normal.png",
+      "Length": 3182,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\addshop.png",
+      "Length": 3527,
+      "ModifiedUtc": "2026-01-30T00:49:06.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\addshop_hover.png",
+      "Length": 3529,
+      "ModifiedUtc": "2026-01-30T00:48:44.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\buy_hover.png",
+      "Length": 3659,
+      "ModifiedUtc": "2025-11-08T00:29:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\buy_normal.png",
+      "Length": 2776,
+      "ModifiedUtc": "2025-11-08T00:29:58.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\buy_pressed.png",
+      "Length": 2939,
+      "ModifiedUtc": "2025-11-08T00:30:10.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\logoff_hover.png",
+      "Length": 2774,
+      "ModifiedUtc": "2025-11-08T00:30:48.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\logoff_normal.png",
+      "Length": 2604,
+      "ModifiedUtc": "2025-11-08T00:31:04.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\logoff_pressed.png",
+      "Length": 2730,
+      "ModifiedUtc": "2025-11-08T00:31:14.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\standby_hover.png",
+      "Length": 3067,
+      "ModifiedUtc": "2025-11-08T00:31:28.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\standby_normal.png",
+      "Length": 2596,
+      "ModifiedUtc": "2025-11-08T00:31:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\standby_pressed.png",
+      "Length": 2950,
+      "ModifiedUtc": "2025-11-08T00:31:46.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\wdeposit_hover.png",
+      "Length": 2565,
+      "ModifiedUtc": "2025-11-08T00:31:52.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\wdeposit_normal.png",
+      "Length": 2366,
+      "ModifiedUtc": "2025-11-08T00:32:02.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\wdeposit_pressed.png",
+      "Length": 2289,
+      "ModifiedUtc": "2025-11-08T00:32:10.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹 (2)\\buy_hover.png",
+      "Length": 39463,
+      "ModifiedUtc": "2025-09-16T23:25:14.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹 (2)\\buy_normal.png",
+      "Length": 40667,
+      "ModifiedUtc": "2025-09-16T23:18:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹 (2)\\buy_pressed.png",
+      "Length": 27001,
+      "ModifiedUtc": "2025-09-16T23:18:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹 (2)\\logoff_hover.png",
+      "Length": 32255,
+      "ModifiedUtc": "2025-09-16T23:25:24.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹 (2)\\logoff_normal.png",
+      "Length": 31606,
+      "ModifiedUtc": "2025-09-16T23:18:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹 (2)\\logoff_pressed.png",
+      "Length": 22564,
+      "ModifiedUtc": "2025-09-16T23:18:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹 (2)\\standby_hover.png",
+      "Length": 39384,
+      "ModifiedUtc": "2025-09-16T23:25:04.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹 (2)\\standby_normal.png",
+      "Length": 38708,
+      "ModifiedUtc": "2025-09-16T23:18:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹 (2)\\standby_pressed.png",
+      "Length": 28177,
+      "ModifiedUtc": "2025-09-16T23:18:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹 (2)\\wdeposit_hover.png",
+      "Length": 40370,
+      "ModifiedUtc": "2025-09-16T23:24:56.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹 (2)\\wdeposit_normal.png",
+      "Length": 38157,
+      "ModifiedUtc": "2025-09-16T23:18:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹 (2)\\wdeposit_pressed.png",
+      "Length": 27290,
+      "ModifiedUtc": "2025-09-16T23:18:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹\\buy_hover.png",
+      "Length": 2725,
+      "ModifiedUtc": "2025-08-21T18:01:16.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹\\buy_normal.png",
+      "Length": 2261,
+      "ModifiedUtc": "2025-08-21T18:01:06.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹\\buy_pressed.png",
+      "Length": 2725,
+      "ModifiedUtc": "2025-08-21T18:02:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹\\logoff_hover.png",
+      "Length": 2279,
+      "ModifiedUtc": "2025-08-21T18:00:30.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹\\logoff_normal.png",
+      "Length": 1974,
+      "ModifiedUtc": "2025-08-21T18:04:00.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹\\logoff_pressed.png",
+      "Length": 2279,
+      "ModifiedUtc": "2025-08-21T18:02:06.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹\\standby_hover.png",
+      "Length": 3048,
+      "ModifiedUtc": "2025-08-21T18:00:02.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹\\standby_normal.png",
+      "Length": 2270,
+      "ModifiedUtc": "2025-08-21T18:01:44.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹\\standby_pressed.png",
+      "Length": 3048,
+      "ModifiedUtc": "2025-08-21T18:02:00.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹\\wdeposit_hover.png",
+      "Length": 3132,
+      "ModifiedUtc": "2025-08-21T18:01:28.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹\\wdeposit_normal.png",
+      "Length": 2362,
+      "ModifiedUtc": "2025-08-21T18:01:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Button\\新建文件夹\\wdeposit_pressed.png",
+      "Length": 3132,
+      "ModifiedUtc": "2025-08-21T18:01:50.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\buy_hover.png",
+      "Length": 4599,
+      "ModifiedUtc": "2019-05-29T00:11:06.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\buy_normal.png",
+      "Length": 19561,
+      "ModifiedUtc": "2019-05-09T01:05:42.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\buy_pressed.png",
+      "Length": 4688,
+      "ModifiedUtc": "2019-05-29T00:11:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\check_hover.png",
+      "Length": 10446,
+      "ModifiedUtc": "2013-10-14T06:37:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\check_normal.png",
+      "Length": 10270,
+      "ModifiedUtc": "2013-10-14T06:37:12.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\check_pressed.png",
+      "Length": 9965,
+      "ModifiedUtc": "2013-10-14T06:37:48.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\CheckBox\\checkbox_hightlight.png",
+      "Length": 2941,
+      "ModifiedUtc": "2013-10-30T23:05:44.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\CheckBox\\checkbox_normal.png",
+      "Length": 2916,
+      "ModifiedUtc": "2013-10-30T23:05:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\CheckBox\\checkbox_tick_highlight.png",
+      "Length": 3205,
+      "ModifiedUtc": "2013-10-30T23:06:54.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\CheckBox\\checkbox_tick_normal.png",
+      "Length": 3197,
+      "ModifiedUtc": "2013-10-30T23:06:44.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\CheckBox\\radiobtn_highlight.png",
+      "Length": 3354,
+      "ModifiedUtc": "2017-01-18T22:50:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\CheckBox\\radiobtn_normal.png",
+      "Length": 3298,
+      "ModifiedUtc": "2017-01-18T22:50:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\CheckBox\\radiobtn_tick_highlight.png",
+      "Length": 3450,
+      "ModifiedUtc": "2017-01-18T22:50:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\CheckBox\\radiobtn_tick_normal.png",
+      "Length": 3385,
+      "ModifiedUtc": "2017-01-18T22:50:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\client.jpg",
+      "Length": 429055,
+      "ModifiedUtc": "2017-10-21T00:06:14.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\cmlogo.jpg",
+      "Length": 301955,
+      "ModifiedUtc": "2023-07-25T20:15:00.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\cmlogo.png",
+      "Length": 52680,
+      "ModifiedUtc": "2023-07-26T00:34:50.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ComboBox\\black_inputbtn_down.png",
+      "Length": 3091,
+      "ModifiedUtc": "2015-10-30T08:07:54.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ComboBox\\black_inputbtn_highlight.png",
+      "Length": 3121,
+      "ModifiedUtc": "2015-10-30T08:07:46.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ComboBox\\black_inputbtn_normal.png",
+      "Length": 3050,
+      "ModifiedUtc": "2015-10-30T08:07:58.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ComboBox\\edit_hover.png",
+      "Length": 47007,
+      "ModifiedUtc": "2020-08-11T18:54:22.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ComboBox\\edit_normal.png",
+      "Length": 47007,
+      "ModifiedUtc": "2020-08-11T18:54:22.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ComboBox\\frameBorderEffect_mouseDownDraw.png",
+      "Length": 368,
+      "ModifiedUtc": "2023-10-19T01:23:28.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ComboBox\\frameBorderEffect_mouseDownDraw0.png",
+      "Length": 3015,
+      "ModifiedUtc": "2013-07-10T20:26:26.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ComboBox\\frameBorderEffect_normalDraw.png",
+      "Length": 368,
+      "ModifiedUtc": "2023-10-19T01:23:28.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ComboBox\\frameBorderEffect_normalDraw0.png",
+      "Length": 3005,
+      "ModifiedUtc": "2013-07-10T20:26:22.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ComboBox\\inputbtn_disable.png",
+      "Length": 2967,
+      "ModifiedUtc": "2013-07-10T20:26:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ComboBox\\inputbtn_down.png",
+      "Length": 2903,
+      "ModifiedUtc": "2013-10-04T02:15:30.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ComboBox\\inputbtn_highlight.png",
+      "Length": 2913,
+      "ModifiedUtc": "2013-10-04T02:13:48.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ComboBox\\inputbtn_normal.png",
+      "Length": 2913,
+      "ModifiedUtc": "2013-10-04T02:13:48.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ComboBox\\listitem_select.png",
+      "Length": 262,
+      "ModifiedUtc": "2013-07-10T20:26:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ComboBox\\login_inputbtn_down.png",
+      "Length": 3200,
+      "ModifiedUtc": "2015-10-30T08:09:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ComboBox\\login_inputbtn_highlight.png",
+      "Length": 3211,
+      "ModifiedUtc": "2013-07-10T20:26:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ComboBox\\login_inputbtn_normal.png",
+      "Length": 3044,
+      "ModifiedUtc": "2015-10-30T08:09:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\deposit_hover.png",
+      "Length": 16215,
+      "ModifiedUtc": "2019-09-16T23:21:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\deposit_hover_5252392828.png",
+      "Length": 3532,
+      "ModifiedUtc": "2022-10-08T23:29:24.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\deposit_hover_en.png",
+      "Length": 1722,
+      "ModifiedUtc": "2020-05-29T23:29:44.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\deposit_normal.png",
+      "Length": 16215,
+      "ModifiedUtc": "2019-09-16T23:18:00.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\deposit_normal_5252392828.png",
+      "Length": 1979,
+      "ModifiedUtc": "2022-10-08T19:40:26.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\deposit_normal_en.png",
+      "Length": 17799,
+      "ModifiedUtc": "2020-05-29T23:24:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\down.png",
+      "Length": 2878,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Edit.png",
+      "Length": 735,
+      "ModifiedUtc": "2017-09-15T01:19:10.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Edit\\frameBorderEffect_mouseDownDraw.png",
+      "Length": 3015,
+      "ModifiedUtc": "2013-07-10T20:26:24.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Edit\\frameBorderEffect_normalDraw.png",
+      "Length": 3005,
+      "ModifiedUtc": "2013-07-10T20:26:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Edit\\keyboard.png",
+      "Length": 3300,
+      "ModifiedUtc": "2013-07-10T20:26:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Edit\\mainframe.png",
+      "Length": 3098,
+      "ModifiedUtc": "2015-09-22T03:42:30.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\edit_hover.png",
+      "Length": 289,
+      "ModifiedUtc": "2019-09-28T01:05:56.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\edit_normal.png",
+      "Length": 279,
+      "ModifiedUtc": "2019-09-28T01:06:00.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Error.jpg",
+      "Length": 24739,
+      "ModifiedUtc": "2017-03-08T17:02:40.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Error_en.jpg",
+      "Length": 15234,
+      "ModifiedUtc": "2018-11-07T00:51:42.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\face.png",
+      "Length": 12051,
+      "ModifiedUtc": "2019-11-18T23:31:22.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\face_hover.png",
+      "Length": 12051,
+      "ModifiedUtc": "2019-11-18T23:35:44.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\face_login.png",
+      "Length": 2449,
+      "ModifiedUtc": "2019-11-18T01:22:48.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\face_login_hover.png",
+      "Length": 5599,
+      "ModifiedUtc": "2019-11-18T01:34:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\face_pressed.png",
+      "Length": 12051,
+      "ModifiedUtc": "2019-11-18T23:36:04.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\frameBorderEffect_mouseDown.png",
+      "Length": 3015,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\frameBorderEffect_normal.png",
+      "Length": 3005,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\gotologin.png",
+      "Length": 3405,
+      "ModifiedUtc": "2022-12-07T18:21:54.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\hoven.png",
+      "Length": 2878,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\icons8-monitor-48.png",
+      "Length": 269,
+      "ModifiedUtc": "2025-03-06T10:35:16.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\imonline.png",
+      "Length": 3200,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\keyboard.png",
+      "Length": 3300,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ListCtrl\\category_sep.png",
+      "Length": 997,
+      "ModifiedUtc": "2013-08-01T00:04:46.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ListCtrl\\check.png",
+      "Length": 3125,
+      "ModifiedUtc": "2013-10-18T05:38:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ListCtrl\\folder_nav_item_bg_hover.png",
+      "Length": 2931,
+      "ModifiedUtc": "2013-10-18T02:07:42.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ListCtrl\\folder_nav_item_bg_pressed.png",
+      "Length": 2950,
+      "ModifiedUtc": "2013-10-18T02:34:06.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ListCtrl\\item_bg_hover.png",
+      "Length": 1143,
+      "ModifiedUtc": "2013-08-01T00:04:46.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ListCtrl\\item_bg_selected.png",
+      "Length": 1198,
+      "ModifiedUtc": "2013-08-01T00:04:46.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\ListCtrl\\uncheck.png",
+      "Length": 3013,
+      "ModifiedUtc": "2013-10-18T05:38:24.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\listitem_select.png",
+      "Length": 262,
+      "ModifiedUtc": "2013-07-10T20:26:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\loading.gif",
+      "Length": 7050,
+      "ModifiedUtc": "2019-09-23T22:33:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Login.png",
+      "Length": 18682,
+      "ModifiedUtc": "2019-09-06T23:03:40.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Login_hover.png",
+      "Length": 3610,
+      "ModifiedUtc": "2019-09-16T19:21:44.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Login_hover_en.png",
+      "Length": 948,
+      "ModifiedUtc": "2020-05-29T23:29:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\login_inputbtn_down.png",
+      "Length": 3200,
+      "ModifiedUtc": "2015-10-30T08:09:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\login_inputbtn_highlight.png",
+      "Length": 3211,
+      "ModifiedUtc": "2013-07-10T20:26:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\login_inputbtn_normal.png",
+      "Length": 3044,
+      "ModifiedUtc": "2015-10-30T08:09:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Login_normal.png",
+      "Length": 3603,
+      "ModifiedUtc": "2019-09-11T18:55:24.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Login_normal_en.png",
+      "Length": 89081,
+      "ModifiedUtc": "2020-05-29T23:01:14.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\login_scan.png",
+      "Length": 2018,
+      "ModifiedUtc": "2022-11-14T23:56:54.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\logoff_hover.png",
+      "Length": 4397,
+      "ModifiedUtc": "2019-05-29T00:04:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\logoff_normal.png",
+      "Length": 19325,
+      "ModifiedUtc": "2019-05-09T01:40:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\logoff_pressed.png",
+      "Length": 4392,
+      "ModifiedUtc": "2019-05-29T00:04:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\mainclient.ico",
+      "Length": 2046,
+      "ModifiedUtc": "2022-11-24T18:02:58.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\mainframe.png",
+      "Length": 3098,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\MainPanel_FolderNode_expandTexture.png",
+      "Length": 2908,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Menu\\check1.png",
+      "Length": 1366,
+      "ModifiedUtc": "2020-07-25T20:57:26.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Menu\\check2.png",
+      "Length": 1770,
+      "ModifiedUtc": "2020-07-25T20:57:28.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Menu\\menu_arrow.png",
+      "Length": 2891,
+      "ModifiedUtc": "2013-07-10T20:26:26.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Menu\\menu_bkg_board.png",
+      "Length": 3313,
+      "ModifiedUtc": "2013-07-10T20:26:26.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Menu\\menu_check.png",
+      "Length": 3033,
+      "ModifiedUtc": "2013-07-10T20:26:26.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Menu\\menu_left_bg.png",
+      "Length": 2805,
+      "ModifiedUtc": "2015-09-24T04:00:00.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Menu\\menu_right_bg.png",
+      "Length": 213,
+      "ModifiedUtc": "2013-07-10T20:26:26.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Menu\\menu_selected.png",
+      "Length": 2808,
+      "ModifiedUtc": "2015-09-24T03:41:46.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Menu\\menu_separtor.png",
+      "Length": 2830,
+      "ModifiedUtc": "2013-07-10T20:26:26.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\menubtn_highlight.png",
+      "Length": 425,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\message.png",
+      "Length": 3498,
+      "ModifiedUtc": "2016-08-31T17:06:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\minus.png",
+      "Length": 1476,
+      "ModifiedUtc": "2022-10-15T23:41:56.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\minus_hover.png",
+      "Length": 1478,
+      "ModifiedUtc": "2022-10-15T23:42:06.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\needacc.jpg",
+      "Length": 20480,
+      "ModifiedUtc": "2017-03-08T00:19:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\needacc_en.jpg",
+      "Length": 12743,
+      "ModifiedUtc": "2018-11-07T00:53:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\noacc.jpg",
+      "Length": 28182,
+      "ModifiedUtc": "2017-04-02T00:51:52.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\noacc_en.jpg",
+      "Length": 16228,
+      "ModifiedUtc": "2018-11-07T00:57:56.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\noselfdep.jpg",
+      "Length": 40157,
+      "ModifiedUtc": "2017-05-17T19:33:28.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\noselfdep_en.jpg",
+      "Length": 17884,
+      "ModifiedUtc": "2018-11-07T01:03:24.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\notmp.jpg",
+      "Length": 25155,
+      "ModifiedUtc": "2017-03-09T17:51:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\notmp_en.jpg",
+      "Length": 15047,
+      "ModifiedUtc": "2018-11-07T01:13:14.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\notmpde.jpg",
+      "Length": 22646,
+      "ModifiedUtc": "2017-03-09T18:11:54.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\notmpde_en.jpg",
+      "Length": 15678,
+      "ModifiedUtc": "2018-11-07T01:16:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\notopen.jpg",
+      "Length": 26318,
+      "ModifiedUtc": "2017-04-01T19:17:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\notopen_boli.png",
+      "Length": 142176,
+      "ModifiedUtc": "2019-12-20T01:21:24.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\notopen_en.jpg",
+      "Length": 16005,
+      "ModifiedUtc": "2018-11-07T01:19:30.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\radiobtn_highlight.png",
+      "Length": 3354,
+      "ModifiedUtc": "2017-01-18T22:50:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\radiobtn_normal.png",
+      "Length": 3298,
+      "ModifiedUtc": "2017-01-18T22:50:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\radiobtn_tick_highlight.png",
+      "Length": 3450,
+      "ModifiedUtc": "2017-01-18T22:50:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\radiobtn_tick_normal.png",
+      "Length": 3385,
+      "ModifiedUtc": "2017-01-18T22:50:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\reboot_hover.png",
+      "Length": 13767,
+      "ModifiedUtc": "2019-09-17T22:36:30.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\reboot_hover_en.png",
+      "Length": 1412,
+      "ModifiedUtc": "2020-05-29T23:29:52.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\reboot_normal.png",
+      "Length": 13767,
+      "ModifiedUtc": "2019-09-17T22:34:48.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\reboot_normal_en.png",
+      "Length": 17079,
+      "ModifiedUtc": "2020-05-29T23:26:04.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Scroll\\SKIN_SCROLL.bmp",
+      "Length": 37350,
+      "ModifiedUtc": "2012-05-05T23:33:06.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\sel-alipay.png",
+      "Length": 19120,
+      "ModifiedUtc": "2019-09-06T23:03:08.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\selchoice.jpg",
+      "Length": 33095,
+      "ModifiedUtc": "2020-04-29T17:28:46.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\selchoice_en.jpg",
+      "Length": 12884,
+      "ModifiedUtc": "2018-11-07T01:23:00.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\selfpay_hover.png",
+      "Length": 4781,
+      "ModifiedUtc": "2023-11-08T20:41:30.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\selfpay_hover_.png",
+      "Length": 23892,
+      "ModifiedUtc": "2019-09-06T23:15:04.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\selfpay_hover_5252392828.png",
+      "Length": 7542,
+      "ModifiedUtc": "2022-10-08T23:30:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\selfpay_hover_diancan.png",
+      "Length": 6579,
+      "ModifiedUtc": "2023-11-14T20:09:42.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\selfpay_hover_en.png",
+      "Length": 24155,
+      "ModifiedUtc": "2019-09-06T23:07:44.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\selfpay_hover_freeroom.png",
+      "Length": 5533,
+      "ModifiedUtc": "2024-11-19T00:50:48.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\selfpay_normal.png",
+      "Length": 4516,
+      "ModifiedUtc": "2023-11-08T20:37:50.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\selfpay_normal_.png",
+      "Length": 23755,
+      "ModifiedUtc": "2019-09-06T23:15:50.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\selfpay_normal_5252392828.png",
+      "Length": 5760,
+      "ModifiedUtc": "2022-10-08T19:54:12.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\selfpay_normal_diancan.png",
+      "Length": 6194,
+      "ModifiedUtc": "2023-11-14T20:08:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\selfpay_normal_en.png",
+      "Length": 4139,
+      "ModifiedUtc": "2019-09-06T23:01:16.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\selfpay_normall_freeroom.png",
+      "Length": 5328,
+      "ModifiedUtc": "2024-11-19T00:49:48.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\sel-wechat.png",
+      "Length": 19065,
+      "ModifiedUtc": "2019-09-06T23:02:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\sel-wechat_.png",
+      "Length": 355574,
+      "ModifiedUtc": "2022-08-23T17:38:06.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\sendinfo_hover.png",
+      "Length": 5190,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\sendinfo_normal.png",
+      "Length": 2569,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\sendinfo_pressed.png",
+      "Length": 5307,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\setup_hover.png",
+      "Length": 4959,
+      "ModifiedUtc": "2023-11-08T20:46:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\setup_hover_.png",
+      "Length": 24231,
+      "ModifiedUtc": "2019-09-06T23:19:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\setup_hover_5252392828.png",
+      "Length": 7658,
+      "ModifiedUtc": "2022-10-08T23:30:02.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\setup_hover_diancan.png",
+      "Length": 6677,
+      "ModifiedUtc": "2023-11-14T20:09:58.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\setup_hover_en.png",
+      "Length": 24212,
+      "ModifiedUtc": "2019-09-06T23:08:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\setup_normal.png",
+      "Length": 4785,
+      "ModifiedUtc": "2023-11-08T20:45:54.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\setup_normal_.png",
+      "Length": 23508,
+      "ModifiedUtc": "2019-09-06T23:16:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\setup_normal_5252392828.png",
+      "Length": 5795,
+      "ModifiedUtc": "2022-10-08T19:55:30.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\setup_normal_diancan.png",
+      "Length": 6394,
+      "ModifiedUtc": "2023-11-14T20:08:46.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\setup_normal_en.png",
+      "Length": 4276,
+      "ModifiedUtc": "2019-09-06T23:01:56.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\setupbk.jpg",
+      "Length": 1657,
+      "ModifiedUtc": "2019-08-07T01:19:12.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut\\dz_cqycjy.ico",
+      "Length": 17542,
+      "ModifiedUtc": "2022-11-23T03:07:02.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut\\dz_sjxt.ico",
+      "Length": 7438,
+      "ModifiedUtc": "2022-11-11T01:26:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut\\main_sjxt.ico",
+      "Length": 7438,
+      "ModifiedUtc": "2022-11-11T01:26:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut_all\\accumu.ico",
+      "Length": 9662,
+      "ModifiedUtc": "2019-05-28T17:50:10.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut_all\\balance.ico",
+      "Length": 9662,
+      "ModifiedUtc": "2019-05-28T17:50:22.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut_all\\baoshi.ico",
+      "Length": 9662,
+      "ModifiedUtc": "2019-05-28T17:51:00.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut_all\\buy.ico",
+      "Length": 9662,
+      "ModifiedUtc": "2019-05-28T17:51:10.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut_all\\changehost.ico",
+      "Length": 9662,
+      "ModifiedUtc": "2019-05-28T17:51:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut_all\\deposit.ico",
+      "Length": 9662,
+      "ModifiedUtc": "2019-05-28T17:51:28.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut_all\\logoff.ico",
+      "Length": 9662,
+      "ModifiedUtc": "2019-05-28T17:51:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut_all\\modifypwd.ico",
+      "Length": 9662,
+      "ModifiedUtc": "2019-05-28T17:51:44.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut_all\\openmenu.ico",
+      "Length": 9662,
+      "ModifiedUtc": "2015-10-12T18:42:48.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut_all\\reboot.ico",
+      "Length": 9662,
+      "ModifiedUtc": "2019-05-28T17:51:58.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut_all\\sendinfo.ico",
+      "Length": 9662,
+      "ModifiedUtc": "2019-05-28T17:52:06.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut_all\\shut.ico",
+      "Length": 9662,
+      "ModifiedUtc": "2019-05-28T17:52:14.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut_all\\standby.ico",
+      "Length": 9662,
+      "ModifiedUtc": "2019-05-28T17:52:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut_all\\transfer.ico",
+      "Length": 9662,
+      "ModifiedUtc": "2019-05-28T17:52:28.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut_all\\wedeposit.ico",
+      "Length": 9662,
+      "ModifiedUtc": "2019-05-28T17:52:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut_all\\yinyue.ico",
+      "Length": 9662,
+      "ModifiedUtc": "2020-09-15T22:04:06.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shortcut_all\\zybaoshi.ico",
+      "Length": 9662,
+      "ModifiedUtc": "2019-05-28T17:52:42.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shutdown_hover.png",
+      "Length": 13623,
+      "ModifiedUtc": "2019-09-16T23:30:04.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shutdown_hover_en.png",
+      "Length": 1624,
+      "ModifiedUtc": "2020-05-29T23:30:00.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shutdown_normal.png",
+      "Length": 13623,
+      "ModifiedUtc": "2019-09-16T23:19:30.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\shutdown_normal_en.png",
+      "Length": 20823,
+      "ModifiedUtc": "2020-05-29T23:27:16.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\SliderCtrl\\individuation - 副本.png",
+      "Length": 1008,
+      "ModifiedUtc": "2013-10-13T01:15:10.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\SliderCtrl\\individuation.png",
+      "Length": 1008,
+      "ModifiedUtc": "2013-10-13T01:15:10.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\SliderCtrl\\individuation_bar - 副本.png",
+      "Length": 294,
+      "ModifiedUtc": "2013-10-13T01:15:10.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\SliderCtrl\\individuation_bar.png",
+      "Length": 294,
+      "ModifiedUtc": "2013-10-13T01:15:10.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\SliderCtrl\\individuation_disable - 副本.png",
+      "Length": 969,
+      "ModifiedUtc": "2013-10-13T01:15:10.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\SliderCtrl\\individuation_disable.png",
+      "Length": 969,
+      "ModifiedUtc": "2013-10-13T01:15:10.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\SliderCtrl\\sound_back.png",
+      "Length": 232,
+      "ModifiedUtc": "2023-10-23T18:58:02.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\SliderCtrl\\sound_back_.png",
+      "Length": 3352,
+      "ModifiedUtc": "2013-10-13T03:11:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\SliderCtrl\\sound_back_1.png",
+      "Length": 3352,
+      "ModifiedUtc": "2013-10-13T03:11:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\SliderCtrl\\sound_button.png",
+      "Length": 3001,
+      "ModifiedUtc": "2013-10-13T03:10:42.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\SliderCtrl\\sound_button1.png",
+      "Length": 726,
+      "ModifiedUtc": "2020-10-15T18:08:52.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\SliderCtrl\\sound_trace.png",
+      "Length": 242,
+      "ModifiedUtc": "2023-10-23T18:59:00.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\SliderCtrl\\sound_Trace_.png",
+      "Length": 2865,
+      "ModifiedUtc": "2013-10-14T02:13:14.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\SliderCtrl\\sound_Trace_0.png",
+      "Length": 2865,
+      "ModifiedUtc": "2013-10-14T02:13:16.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\SliderCtrl\\sound_Trace_1.png",
+      "Length": 8573,
+      "ModifiedUtc": "2020-10-15T18:04:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\SliderCtrl\\sound_Trace_Blue.png",
+      "Length": 2834,
+      "ModifiedUtc": "2021-09-18T00:19:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\SliderCtrl\\sound_Trace_yellow.png",
+      "Length": 2833,
+      "ModifiedUtc": "2021-09-18T00:20:00.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\SliderCtrl\\tm.png",
+      "Length": 2830,
+      "ModifiedUtc": "2021-09-18T00:16:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\smile.png",
+      "Length": 19059,
+      "ModifiedUtc": "2019-09-06T23:13:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\split_h.png",
+      "Length": 3193,
+      "ModifiedUtc": "2020-11-11T00:11:46.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\split_v.png",
+      "Length": 3287,
+      "ModifiedUtc": "2020-11-11T00:11:08.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\standby_hover.png",
+      "Length": 4130,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\standby_normal.png",
+      "Length": 1456,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\standby_pressed.png",
+      "Length": 4226,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\TabCtrl\\back.png",
+      "Length": 2958,
+      "ModifiedUtc": "2013-10-24T00:58:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\TabCtrl\\FriendSocial_TabBtn_Focus.png",
+      "Length": 2031,
+      "ModifiedUtc": "2013-07-10T20:26:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\TabCtrl\\FriendSocial_TabBtn_Normal.png",
+      "Length": 1995,
+      "ModifiedUtc": "2013-07-10T20:26:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\TabCtrl\\icon_contacts_normal.png",
+      "Length": 3352,
+      "ModifiedUtc": "2013-07-10T20:26:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\TabCtrl\\icon_contacts_selected.png",
+      "Length": 3391,
+      "ModifiedUtc": "2013-07-10T20:26:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\TabCtrl\\icon_group_normal.png",
+      "Length": 3482,
+      "ModifiedUtc": "2013-07-10T20:26:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\TabCtrl\\icon_group_selected.png",
+      "Length": 3608,
+      "ModifiedUtc": "2013-07-10T20:26:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\TabCtrl\\icon_last_normal.png",
+      "Length": 3462,
+      "ModifiedUtc": "2013-07-10T20:26:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\TabCtrl\\icon_last_selected.png",
+      "Length": 3566,
+      "ModifiedUtc": "2013-07-10T20:26:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\TabCtrl\\main_tab_bkg.png",
+      "Length": 3004,
+      "ModifiedUtc": "2013-07-10T20:26:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\TabCtrl\\main_tab_check.png",
+      "Length": 3053,
+      "ModifiedUtc": "2013-07-10T20:26:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\TabCtrl\\main_tab_highlight.png",
+      "Length": 2944,
+      "ModifiedUtc": "2013-07-10T20:26:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\TabCtrl\\main_tabbtn_down.png",
+      "Length": 3228,
+      "ModifiedUtc": "2013-07-10T20:26:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\TabCtrl\\main_tabbtn_highlight.png",
+      "Length": 3237,
+      "ModifiedUtc": "2013-07-10T20:26:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\TabCtrl\\menu_bk.png",
+      "Length": 386,
+      "ModifiedUtc": "2013-08-24T17:58:42.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\TabCtrl\\menu_bkhl.png",
+      "Length": 291,
+      "ModifiedUtc": "2013-08-24T17:58:42.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\transfer_hover.png",
+      "Length": 13623,
+      "ModifiedUtc": "2019-09-16T23:21:08.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\transfer_hover_en.png",
+      "Length": 1955,
+      "ModifiedUtc": "2020-05-29T23:29:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\transfer_normal.png",
+      "Length": 13623,
+      "ModifiedUtc": "2019-09-16T23:16:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\transfer_normal_en.png",
+      "Length": 18087,
+      "ModifiedUtc": "2020-05-29T23:23:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\unknown.jpg",
+      "Length": 12915,
+      "ModifiedUtc": "2020-11-09T23:25:42.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\untmp.jpg",
+      "Length": 25733,
+      "ModifiedUtc": "2017-04-01T19:32:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\untmp_en.jpg",
+      "Length": 14824,
+      "ModifiedUtc": "2018-11-07T01:30:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\userinfo.jpg",
+      "Length": 9336,
+      "ModifiedUtc": "2025-07-15T18:27:00.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\VAcc_Login.png",
+      "Length": 2493,
+      "ModifiedUtc": "2025-03-07T00:11:26.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\VIP_Login.png",
+      "Length": 553,
+      "ModifiedUtc": "2024-03-22T00:25:24.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\VIP_Login_hover.png",
+      "Length": 533,
+      "ModifiedUtc": "2025-03-06T18:28:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\viplogintip.png",
+      "Length": 6804,
+      "ModifiedUtc": "2024-03-22T01:26:52.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\vipscantologin.png",
+      "Length": 24612,
+      "ModifiedUtc": "2025-03-06T23:36:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\vipscantologin_.png",
+      "Length": 12967,
+      "ModifiedUtc": "2025-03-06T22:43:22.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\wdeposit_hover.png",
+      "Length": 842,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\wdeposit_normal.png",
+      "Length": 3570,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\wdeposit_pressed.png",
+      "Length": 905,
+      "ModifiedUtc": "2016-08-31T18:09:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\Wechat.png",
+      "Length": 2182,
+      "ModifiedUtc": "2016-11-22T20:12:28.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\新建文件夹\\btn_down.png",
+      "Length": 3119,
+      "ModifiedUtc": "2013-07-10T20:26:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\新建文件夹\\btn_focus.png",
+      "Length": 3201,
+      "ModifiedUtc": "2013-07-10T20:26:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\新建文件夹\\btn_highlight.png",
+      "Length": 3265,
+      "ModifiedUtc": "2013-07-10T20:26:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\新建文件夹\\btn_normal.png",
+      "Length": 3119,
+      "ModifiedUtc": "2013-07-10T20:26:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\新建文件夹\\deposit_hover_en.png",
+      "Length": 1722,
+      "ModifiedUtc": "2020-05-29T23:29:44.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\新建文件夹\\deposit_normal_en.png",
+      "Length": 17799,
+      "ModifiedUtc": "2020-05-29T23:24:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\新建文件夹\\Login_hover_en.png",
+      "Length": 948,
+      "ModifiedUtc": "2020-05-29T23:29:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\新建文件夹\\Login_normal_en.png",
+      "Length": 89081,
+      "ModifiedUtc": "2020-05-29T23:01:14.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\新建文件夹\\reboot_hover_en.png",
+      "Length": 1412,
+      "ModifiedUtc": "2020-05-29T23:29:52.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\新建文件夹\\reboot_normal_en.png",
+      "Length": 17079,
+      "ModifiedUtc": "2020-05-29T23:26:04.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\新建文件夹\\shutdown_hover_en.png",
+      "Length": 1624,
+      "ModifiedUtc": "2020-05-29T23:30:00.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\新建文件夹\\shutdown_normal_en.png",
+      "Length": 20823,
+      "ModifiedUtc": "2020-05-29T23:27:16.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\新建文件夹\\transfer_hover_en.png",
+      "Length": 1955,
+      "ModifiedUtc": "2020-05-29T23:29:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\images\\新建文件夹\\transfer_normal_en.png",
+      "Length": 18087,
+      "ModifiedUtc": "2020-05-29T23:23:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\jsoncpp.dll",
+      "Length": 160256,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\libcef.dll",
+      "Length": 24978944,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\LIBCURL.DLL",
+      "Length": 626688,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\libEGL.dll",
+      "Length": 130048,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\libGLESv2.dll",
+      "Length": 736256,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\loading.htm",
+      "Length": 1120,
+      "ModifiedUtc": "2019-09-23T22:38:04.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\locales\\en-US.pak",
+      "Length": 2898,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\locales\\zh-CN.pak",
+      "Length": 3012,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\locales\\zh-TW.pak",
+      "Length": 3002,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\LogerDll.dll",
+      "Length": 13312,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\login.xml",
+      "Length": 5392,
+      "ModifiedUtc": "2026-12-06T10:05:48.9384301Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\loginback.xml",
+      "Length": 548,
+      "ModifiedUtc": "2026-12-06T10:05:48.9384301Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\logoff.exe",
+      "Length": 43712,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\mfc100.dll",
+      "Length": 4342088,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\mfc110.dll",
+      "Length": 4421192,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\mkbhk.dll",
+      "Length": 55624,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\modifypwd.exe",
+      "Length": 43712,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\MouseHook.dll",
+      "Length": 2035712,
+      "ModifiedUtc": "2022-05-11T00:45:30.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\msgtip.exe",
+      "Length": 235712,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\msvcp100.dll",
+      "Length": 423984,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\msvcp110.dll",
+      "Length": 535008,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\msvcr100.dll",
+      "Length": 776752,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\msvcr110.dll",
+      "Length": 875472,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\msxml3.dll",
+      "Length": 506368,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\needacc.htm",
+      "Length": 1339,
+      "ModifiedUtc": "2017-03-08T00:04:56.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\needacc_en.htm",
+      "Length": 1364,
+      "ModifiedUtc": "2018-11-07T00:53:56.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\noacc.htm",
+      "Length": 1337,
+      "ModifiedUtc": "2017-03-08T00:17:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\noacc_en.htm",
+      "Length": 1362,
+      "ModifiedUtc": "2018-11-07T00:58:26.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\noselfdep.htm",
+      "Length": 1341,
+      "ModifiedUtc": "2017-05-17T19:35:02.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\noselfdep_en.htm",
+      "Length": 1366,
+      "ModifiedUtc": "2018-11-07T01:03:46.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\notenough.exe",
+      "Length": 103592,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\notenough.xml",
+      "Length": 1312,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\notmp.htm",
+      "Length": 1337,
+      "ModifiedUtc": "2017-03-09T17:54:50.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\notmp_en.htm",
+      "Length": 1362,
+      "ModifiedUtc": "2018-11-07T01:13:34.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\notmpde.htm",
+      "Length": 1339,
+      "ModifiedUtc": "2017-03-09T18:12:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\notmpde_en.htm",
+      "Length": 1364,
+      "ModifiedUtc": "2018-11-07T01:16:52.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\notopen.htm",
+      "Length": 1339,
+      "ModifiedUtc": "2017-04-01T19:18:00.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\notopen_en.htm",
+      "Length": 1364,
+      "ModifiedUtc": "2018-11-07T01:19:46.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\opencv_core2410.dll",
+      "Length": 2196480,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\opencv_highgui2410.dll",
+      "Length": 2079232,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\opencv_imgproc2410.dll",
+      "Length": 2049536,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\opencv_video2410.dll",
+      "Length": 390656,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\openxhm.exe",
+      "Length": 50368,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\originalwp.save",
+      "Length": 2194839,
+      "ModifiedUtc": "2026-05-27T08:37:52.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\phonescanqr.xml",
+      "Length": 1258,
+      "ModifiedUtc": "2019-10-07T01:41:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\playsong.exe",
+      "Length": 43712,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\PlaySound.exe",
+      "Length": 26952,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\popdeposit.exe",
+      "Length": 88064,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\popupinfo.bak",
+      "Length": 1648,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\popupinfo.xml",
+      "Length": 1835,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\res404.dll",
+      "Length": 16786432,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\res409.dll",
+      "Length": 13372416,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\res804.dll",
+      "Length": 41224192,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\seeta_fd_frontal_v1.0.bin",
+      "Length": 1209904,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\selchoice.htm",
+      "Length": 1341,
+      "ModifiedUtc": "2017-05-17T19:34:40.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\selchoice_en.htm",
+      "Length": 1366,
+      "ModifiedUtc": "2018-11-07T01:23:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\sendinfo.exe",
+      "Length": 43712,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\setup.xml",
+      "Length": 5807,
+      "ModifiedUtc": "2026-01-23T21:45:10.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\setvol.exe",
+      "Length": 15176,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\ShowTmoTip.exe",
+      "Length": 1391216,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\SkinUI.dll",
+      "Length": 449160,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\standby.exe",
+      "Length": 43712,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\transfer.exe",
+      "Length": 43712,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\untmp.htm",
+      "Length": 1337,
+      "ModifiedUtc": "2017-04-01T19:33:10.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\untmp_en.htm",
+      "Length": 1337,
+      "ModifiedUtc": "2017-04-01T19:33:10.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\viplogin.jpg",
+      "Length": 33027,
+      "ModifiedUtc": "2026-12-06T08:08:50.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\viplogin.png",
+      "Length": 1919,
+      "ModifiedUtc": "2025-04-13T02:33:40.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\wedeposit.exe",
+      "Length": 270528,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\wedeposit.xml",
+      "Length": 2422,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\wncdclg32.dll",
+      "Length": 88392,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\accumu.xml",
+      "Length": 1349,
+      "ModifiedUtc": "2023-10-26T01:52:54.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\back.xml",
+      "Length": 802,
+      "ModifiedUtc": "2025-10-27T18:58:04.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\changefts.xml",
+      "Length": 1610,
+      "ModifiedUtc": "2023-10-26T01:52:52.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\changehost.xml",
+      "Length": 1538,
+      "ModifiedUtc": "2023-10-26T01:52:48.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\changepwd.xml",
+      "Length": 2293,
+      "ModifiedUtc": "2023-10-26T01:52:46.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\confirmlogoff.xml",
+      "Length": 1527,
+      "ModifiedUtc": "2023-10-26T01:53:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\confirmpwd.xml",
+      "Length": 2446,
+      "ModifiedUtc": "2023-10-26T01:53:08.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\deposit.xml",
+      "Length": 1842,
+      "ModifiedUtc": "2023-10-26T01:52:30.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\discount - 副本.html",
+      "Length": 3090,
+      "ModifiedUtc": "2025-12-05T23:57:28.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\discount.html",
+      "Length": 3704,
+      "ModifiedUtc": "2025-12-06T06:47:08.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\discountgift.html",
+      "Length": 4391,
+      "ModifiedUtc": "2025-12-07T20:18:44.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\discounttmp.html",
+      "Length": 6688,
+      "ModifiedUtc": "2026-04-21T22:51:50.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\facelogin.xml",
+      "Length": 1054,
+      "ModifiedUtc": "2026-12-06T10:05:48.9363254Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\gotopay.xml",
+      "Length": 1055,
+      "ModifiedUtc": "2023-10-26T01:52:24.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\info.xml",
+      "Length": 948,
+      "ModifiedUtc": "2025-08-12T22:49:46.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\logoff.xml",
+      "Length": 1521,
+      "ModifiedUtc": "2026-12-06T10:05:48.9363254Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\mechandise.xml",
+      "Length": 953,
+      "ModifiedUtc": "2024-03-06T18:56:10.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\minmax.xml",
+      "Length": 620,
+      "ModifiedUtc": "2024-02-18T16:32:50.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\newuserinfo.xml",
+      "Length": 4120,
+      "ModifiedUtc": "2025-11-04T19:38:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\nonmodalmsgbox.xml",
+      "Length": 1430,
+      "ModifiedUtc": "2025-05-26T23:41:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\openxhm.xml",
+      "Length": 1313,
+      "ModifiedUtc": "2023-10-26T02:05:10.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\playsong.xml",
+      "Length": 1588,
+      "ModifiedUtc": "2023-10-26T02:09:24.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\product - 副本.xml",
+      "Length": 4006,
+      "ModifiedUtc": "2025-12-04T00:28:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\product.xml",
+      "Length": 4256,
+      "ModifiedUtc": "2026-01-13T23:09:54.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\productdetail.xml",
+      "Length": 117170,
+      "ModifiedUtc": "2025-12-12T19:48:54.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\productdev.xml",
+      "Length": 3640,
+      "ModifiedUtc": "2025-05-16T17:22:42.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\productdev_.xml",
+      "Length": 3748,
+      "ModifiedUtc": "2025-04-19T01:51:56.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\productdevdetail.xml",
+      "Length": 207916,
+      "ModifiedUtc": "2025-05-16T17:46:56.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\productdevdetail_.xml",
+      "Length": 116330,
+      "ModifiedUtc": "2025-04-19T01:49:18.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\scanqr.xml",
+      "Length": 2520,
+      "ModifiedUtc": "2023-10-26T01:51:28.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\sendinfo.xml",
+      "Length": 2423,
+      "ModifiedUtc": "2024-03-06T18:59:00.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\setup.xml",
+      "Length": 5807,
+      "ModifiedUtc": "2026-12-06T10:05:48.9363254Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\standby.xml",
+      "Length": 672,
+      "ModifiedUtc": "2023-10-25T22:27:22.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\standbyset.xml",
+      "Length": 2775,
+      "ModifiedUtc": "2023-10-26T01:53:02.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\superset.xml",
+      "Length": 954,
+      "ModifiedUtc": "2023-10-26T01:53:20.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\transfer.xml",
+      "Length": 2275,
+      "ModifiedUtc": "2023-10-26T01:52:32.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\unsetup.xml",
+      "Length": 946,
+      "ModifiedUtc": "2023-10-26T01:52:58.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\userinfostatus.xml",
+      "Length": 2720,
+      "ModifiedUtc": "2023-07-01T01:12:16.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\verifyid.xml",
+      "Length": 2272,
+      "ModifiedUtc": "2025-05-16T02:10:12.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\xml\\viplogin.xml",
+      "Length": 1268,
+      "ModifiedUtc": "2026-01-17T20:34:44.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\yqs_kmh.dll",
+      "Length": 39240,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\yqsbrowser.exe",
+      "Length": 291008,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\yqsbrowser.xml",
+      "Length": 5395,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\yqsclient.exe",
+      "Length": 2206912,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\yqslauncher.exe",
+      "Length": 1860800,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\zlib1.dll",
+      "Length": 81736,
+      "ModifiedUtc": "2026-05-28T06:38:38.0000000Z"
+    },
+    {
+      "Path": "C:\\YQSLab\\client\\zybaoshi.exe",
+      "Length": 43712,
+      "ModifiedUtc": "2026-05-28T06:38:36.0000000Z"
+    }
+  ],
+  "FinishedUtc": "2026-12-06T10:09:48.0056369Z",
+  "Warnings": []
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "File": "yqsclient.exe",
+    "Machine": "0x14c",
+    "SHA256": "052c7018ad7f6b0cda1f0eab43fef0d48a517a0791bdc3a3c1132aa12730d58e",
+    "CMS": true,
+    "PESignedDigestMatches": true,
+    "DigestOID": "2.16.840.1.101.3.4.2.1",
+    "Subject": "CN=郑州月太智源科技有限公司, O=郑州月太智源科技有限公司, L=Zhengzhou, S=Henan, C=CN",
+    "SignerThumbprint": "E8AE4997AA197FDB1F2F972AD556E6C30F0E12E8",
+    "ErrorType": ""
+  },
+  {
+    "File": "yqslauncher.exe",
+    "Machine": "0x14c",
+    "SHA256": "751539c29d803a6729c21faa03b9d92b013d9f9161064aec8c4d34a2de2acaf0",
+    "CMS": true,
+    "PESignedDigestMatches": true,
+    "DigestOID": "2.16.840.1.101.3.4.2.1",
+    "Subject": "CN=郑州月太智源科技有限公司, O=郑州月太智源科技有限公司, L=Zhengzhou, S=Henan, C=CN",
+    "SignerThumbprint": "E8AE4997AA197FDB1F2F972AD556E6C30F0E12E8",
+    "ErrorType": ""
+  },
+  {
+    "File": "yqsbrowser.exe",
+    "Machine": "0x14c",
+    "SHA256": "f587207ed91d754605159c7c406115bd6a77a13f3cdc52006b13486848031249",
+    "CMS": true,
+    "PESignedDigestMatches": true,
+    "DigestOID": "2.16.840.1.101.3.4.2.1",
+    "Subject": "CN=郑州月太智源科技有限公司, O=郑州月太智源科技有限公司, L=Zhengzhou, S=Henan, C=CN",
+    "SignerThumbprint": "E8AE4997AA197FDB1F2F972AD556E6C30F0E12E8",
+    "ErrorType": ""
+  },
+  {
+    "File": "yqsclient.exe EXE resource 239",
+    "Machine": "0x8664",
+    "SHA256": "fee75e5322ea2da19738f8f294f8a3e4355d0799bfb99df5198ccdbfeebe0857",
+    "CMS": true,
+    "PESignedDigestMatches": false,
+    "DigestOID": "2.16.840.1.101.3.4.2.1",
+    "Subject": "CN=郑州月太智源科技有限公司, O=郑州月太智源科技有限公司, L=Zhengzhou, S=Henan, C=CN",
+    "SignerThumbprint": "E8AE4997AA197FDB1F2F972AD556E6C30F0E12E8",
+    "ErrorType": ""
+  }
+]

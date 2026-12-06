@@ -1,0 +1,130 @@
+{
+  "hook_metadata": [
+    {
+      "file": "LogerDll.dll",
+      "imports": [
+        "CallNextHookEx",
+        "GetWindowTextA",
+        "SetWindowsHookExA",
+        "UnhookWindowsHookEx"
+      ],
+      "exports": [
+        "?SaveLog@@YAXPAD@Z",
+        "UnHook",
+        "initialize"
+      ]
+    },
+    {
+      "file": "mkbhk.dll",
+      "imports": [
+        "CallNextHookEx",
+        "SetWindowsHookExA",
+        "UnhookWindowsHookEx",
+        "WriteFile"
+      ],
+      "exports": [
+        "Hook",
+        "HookSetWnd",
+        "Unhook"
+      ]
+    },
+    {
+      "file": "MouseHook.dll",
+      "imports": [
+        "CallNextHookEx",
+        "CreateFileW",
+        "GetAsyncKeyState",
+        "GetForegroundWindow",
+        "GetKeyboardState",
+        "GetWindowTextW",
+        "SetWindowsHookExW",
+        "UnhookWindowsHookEx",
+        "WriteFile"
+      ],
+      "exports": [
+        "StartHookMouse",
+        "StopHookMouse"
+      ]
+    },
+    {
+      "file": "yqs_kmh.dll",
+      "imports": [
+        "CallNextHookEx",
+        "SetWindowsHookExA",
+        "UnhookWindowsHookEx"
+      ],
+      "exports": [
+        "SetHook",
+        "SetKeyboardFilterHook",
+        "SetKeyboardPriorityHook",
+        "SetKeyboardPriorityLLHook",
+        "SetMouseFilterHook",
+        "SetMousePriorityHook",
+        "SetMousePriorityLLHook",
+        "UnSetHook"
+      ]
+    },
+    {
+      "file": "barrms.exe",
+      "imports": [
+        "CallNextHookEx",
+        "CreateFileW",
+        "GetForegroundWindow",
+        "GetWindowTextW",
+        "SetWindowsHookExW",
+        "UnhookWindowsHookEx",
+        "WriteFile"
+      ],
+      "exports": []
+    }
+  ],
+  "binary_version_markers": {
+    "libcef.dll": [],
+    "LIBCURL.DLL": [
+      "7.13.0",
+      "libcurl/7.13.0"
+    ],
+    "opencv_core2410.dll": [
+      "OpenCV 2.4.10",
+      "opencv-2.4.10"
+    ],
+    "barrms.exe": [
+      "tightvnc-2.8.8"
+    ]
+  },
+  "url_field_shapes": {},
+  "signature_inputs": [
+    {
+      "file": "yqsclient.exe",
+      "record": "signature-1.p7b",
+      "sha256": "052c7018ad7f6b0cda1f0eab43fef0d48a517a0791bdc3a3c1132aa12730d58e",
+      "authenticode_sha256": "6f577b89dbe3c8e3eb43adfb6457c04dfcd98748b422e948a5edd2ab5e1fe217",
+      "authenticode_sha1": "c6443276793b47cbde5a42b2c330f787cbd70826",
+      "machine": "0x14c"
+    },
+    {
+      "file": "yqslauncher.exe",
+      "record": "signature-2.p7b",
+      "sha256": "751539c29d803a6729c21faa03b9d92b013d9f9161064aec8c4d34a2de2acaf0",
+      "authenticode_sha256": "a933fddfbf24560bb973e6f1b9236d221a3561eb375b711650aa124a315ccb48",
+      "authenticode_sha1": "694a31b4aaa1389336e6a3ac8f9a8a5cfe5641c9",
+      "machine": "0x14c"
+    },
+    {
+      "file": "yqsbrowser.exe",
+      "record": "signature-3.p7b",
+      "sha256": "f587207ed91d754605159c7c406115bd6a77a13f3cdc52006b13486848031249",
+      "authenticode_sha256": "b5309fff5d618e78c862fd98dacb5125d1f0e7311e85ecfe78b1b15ed8b3a4a7",
+      "authenticode_sha1": "74eef2fd384dff426a11c4b7435202d3654a8185",
+      "machine": "0x14c"
+    },
+    {
+      "file": "yqsclient.exe EXE resource 239",
+      "record": "signature-4.p7b",
+      "sha256": "fee75e5322ea2da19738f8f294f8a3e4355d0799bfb99df5198ccdbfeebe0857",
+      "authenticode_sha256": "1da44da671c696cdaa983b55669cfbfba715b0a2a0ee8a18149dd69e30134893",
+      "authenticode_sha1": "3d68e6a93aadd02d1994270d21667c4935929b62",
+      "machine": "0x8664"
+    }
+  ]
+}

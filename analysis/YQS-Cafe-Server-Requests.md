@@ -1,6 +1,6 @@
 # YQS Client café-server traffic
 
-Static product analysis of `yqsclient.exe` **26.5.8.0** and companion files. No client was launched and no traffic was captured. Each row describes a function indicated by files. The actual requests, their order, and their destination on a deployed workstation remain unverified.
+Static product analysis of `yqsclient.exe` **26.5.8.0** and companion files. Each row describes a function indicated by files. The later VM session produced three snapshots of local state. The actual messages sent by the client, their order, and their destination on a deployed workstation remain unverified. [VM comparison](evidence/vm/YQS-First-Run-Comparison.md)
 
 ## What points to a café server
 
