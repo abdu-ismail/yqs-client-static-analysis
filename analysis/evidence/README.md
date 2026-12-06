@@ -14,6 +14,7 @@ The collector recorded selected processes, ports, file metadata, Windows startup
 
 ## Files and signatures
 
+- The [online-download inventory](YQS-online-download-inventory.csv) records the package-relative paths, byte sizes, and SHA-256 hashes for all 570 files reviewed in the two downloads. [Offline follow-up](../YQS-Offline-Follow-Up.md)
 - The [static evidence archive](YQS-static-evidence.zip) contains 18 records covering the original distribution, file versions, Windows executables, certificates, text strings, and UI resources. The public copy masks personal paths and URL query values.
 - [Windows signature verification](security/winverifytrust-offline.json) records the operating system’s offline verification results. [Executable layout](security/pe-layout-check.json) and [other static checks](security/defensive-static-checks.json) record the underlying file evidence.
 - The [initial signature comparison](security/signature-integrity.json) includes a digest mismatch for embedded resource 239. That calculation counted overlapping bytes twice. The corrected digest and Windows verification agreed. See the [signature notes](../YQS-Security-Review.md#evidence-notes-and-next-validation).

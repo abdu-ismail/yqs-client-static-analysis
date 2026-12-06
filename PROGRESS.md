@@ -20,6 +20,7 @@ Last updated December 6, 2026.
 | Security review | Correlated the client files, vendor guide, and VM evidence. Verified offline Authenticode for three top-level executables and the embedded x64 resource. Documented observed risks and prioritized client and server patches. [Security review and patch plan](analysis/YQS-Security-Review.md) |
 | Online downloads | Inventoried 309 client files and 261 server files. Compared the two packages and checked the downloaded client against the previously reviewed build. [Folder outline and comparison](analysis/YQS-Online-Download-Comparison.md) |
 | Server static review | Identified the VB6 console, SQL Server installer, screen viewer, network helpers, and device components. Matched the date-format popup to `coinserver.exe` and recorded the evidence and limits of the permissions review. [Server static review](analysis/YQS-Server-Static-Review.md) |
+| Offline follow-up | Hashed both download trees, reviewed the three server batch scripts, and checked 120 executable headers and 48 readable settings or script files. Identified a plain HTTP executable reference in a helper common to both clients and documented external service and workstation status evidence. [Offline follow-up](analysis/YQS-Offline-Follow-Up.md) |
 
 The reports use project-relative file references where possible. The [published evidence](analysis/evidence/) includes the static inspection records, a redacted copy of the vendor manual, the three VM snapshots with machine-specific details masked, and the offline signature checks.
 

@@ -11,6 +11,7 @@ YQS is a Windows system for running an internet café. Customers use the client 
 | Why YQS keeps starting with Windows | [VM comparison](analysis/evidence/vm/YQS-First-Run-Comparison.md) and [startup recovery](analysis/lab/README.md#recover-if-yqs-starts-at-windows-sign-in) |
 | How a customer, cashier, or owner uses the system | [Manual summary](analysis/YQS-Customer-Guide-Summary.md) and [English translation](analysis/YQS-Customer-Guide-Translation.md) |
 | What the security findings mean | [Client security review](analysis/YQS-Security-Review.md) and [server findings](analysis/YQS-Server-Static-Review.md#security-and-reliability-findings) |
+| Which scripts run administrative tasks and what external services the files reference | [Offline follow-up](analysis/YQS-Offline-Follow-Up.md) and [download hash inventory](analysis/evidence/YQS-online-download-inventory.csv) |
 
 ## Packages reviewed
 
@@ -43,6 +44,7 @@ The client is configured to use the café's front-desk server. A separate server
 | **Some client web references use plain HTTP.** | The strings point to settings and QR-related features. The VM snapshots recorded brief views of local network state. Which requests were sent and whether they carried private data remain unknown. [Traffic evidence](analysis/YQS-Cafe-Server-Requests.md) |
 | **A Windows settings file appeared after the client closed.** | The VM recorded a new 19-byte `barclient.ini`. The original client contains code that saves a workstation administrator setting. The snapshot leaves the file's contents and protections unknown. [Sign-in storage](analysis/YQS-Login-Storage.md) |
 | **The server contains the date-format warning shown at startup.** | The exact warning and example are embedded in `coinserver.exe`. The example uses a numeric date and 24-hour time in the form `yyyy-MM-dd HH:mm:ss`. [Server findings](analysis/YQS-Server-Static-Review.md#security-and-reliability-findings) |
+| **A helper in both client builds has code to download an executable over plain HTTP.** | The code passes the URL to the Windows download API. The conditions that trigger it and whether the downloaded file is verified or executed remain unknown. [External references](analysis/YQS-Offline-Follow-Up.md#external-references-worth-checking) |
 
 The available evidence documents staff screen viewing and workstation management. Whether a customer can view someone else's screen, bypass billing, issue arbitrary commands, or gain staff access remains unverified. In particular, finding network and program-launch functions in the same file does not establish a path between them. [Server permission questions](analysis/YQS-Server-Static-Review.md#what-further-static-evidence-could-settle)
 
