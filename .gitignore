@@ -1,0 +1,45 @@
+# Extracted YQS Client payload at the project root
+/commoditypic/
+/face/
+/files/
+/images/
+/locales/
+/xml/
+/*.bak
+/*.bin
+/*.bmp
+/*.dll
+/*.exe
+/*.gif
+/*.htm
+/*.html
+/*.ico
+/*.jpg
+/*.pak
+/*.png
+/*.save
+/*.xml
+
+# Install media, local application data, and runtime artifacts
+/*.7z
+/*.msi
+/*.msix
+/*.zip
+/*.ini
+/*.log
+/*.db
+/*.sqlite
+/*.sqlite3
+/YQS-Quarantine-*/
+Thumbs.db
+Desktop.ini
+
+# Machine-specific inspection records and temporary copies
+/analysis/local/
+/analysis/snapshot/
+/analysis/unpacked/
+/analysis/archive-payload/
+__pycache__/
+*.pyc
+.env
+.env.*
