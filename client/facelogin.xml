@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="500,560" clip="true" Resizing="false" bkcolor="#1E1E1E" roundcorner="20,20" >
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+  
+  <String text="刷脸登录" font="2" color="#FFFFFF" pos="0,0,5,5,300,50" id="1001"/>
+  <Button pos="1,1,39,0,0,20" type="push" id="700" normalimage="images\btn_close_normal.png" hotimage="images\btn_close_highlight.png" pushedimage="images\btn_close_down.png" focusedimage="images\btn_close_normal.png" size="39,20" trans="true"/>
+  
+  <String id="1003" text="温馨提示：请调整摄像头或头部位置，直到面部标记窗口为绿色" pos="0,0,10,535,500,560" font="4" color="#FFFFFF"/>
+</Window>	

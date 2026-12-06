@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="400,260" clip="true" Resizing="false" bkcolor="#1E1E1E" roundcorner="20,20">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+  
+	<Image path="images\setupbk.jpg" pos="0,0,0,40,1000,800" id="10"/>
+	<String text="" font="2" color="#FFFFFF" pos="0,0,5,5,395,50" id="1001"/>
+	<Button pos="1,1,39,0,0,20" type="push" id="1002" normalimage="images\btn_close_normal.png" hotimage="images\btn_close_highlight.png" pushedimage="images\btn_close_down.png" focusedimage="images\btn_close_normal.png" size="39,20" trans="true"/>
+	
+	<String text="" font="2" color="#000000" pos="0,0,50,70,350,95" id="1003"/>
+	
+	<Button text="确  定" type="push" size="100,32" id="2001" pos="0,0,80,200,180,232" normalimage="images\btn_normal.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+    <Button text="取  消" type="push" size="100,32" id="2002" pos="0,0,220,200,320,232" normalimage="images\btn_normal.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+  
+</Window>

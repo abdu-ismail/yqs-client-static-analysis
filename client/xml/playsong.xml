@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="800,500" clip="true" Resizing="false" bkcolor="#1E1E1E" roundcorner="20,20">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+  
+	<Image path="images\setupbk.jpg" pos="0,0,0,40,1600,1000" id="10"/>
+	<String text="点播歌曲" font="2" color="#FFFFFF" pos="0,0,5,5,200,40" id="1001"/>
+	<Button pos="1,1,39,0,0,20" type="push" id="1002" normalimage="images\btn_close_normal.png" hotimage="images\btn_close_highlight.png" pushedimage="images\btn_close_down.png" focusedimage="images\btn_close_normal.png" size="39,20" trans="true"/>
+
+	<ListCtrl pos="0,0,0,40,800,500" scrollimage="images\Scroll\SKIN_SCROLL.bmp" id="1003" itemheight="30">
+		<headbkimage value="images\ListCtrl\folder_nav_item_bg_hover.png" ninepart="2,2,2,2"/>
+		<headpressimage value="images\ListCtrl\folder_nav_item_bg_pressed.png" ninepart="2,2,2,2"/>
+		<headgirdimage value="images\ListCtrl\category_sep.png"/>
+		
+		<hovenimage value="images\ListCtrl\item_bg_hover.png" ninepart="2,2,2,2"/>		
+		<selectimage value="images\ListCtrl\item_bg_selected.png" ninepart="2,2,2,2"/>		
+		<!--checkimage value1="images\ListCtrl\check.png" value2="images\ListCtrl\uncheck.png"/-->	
+	</ListCtrl>
+	
+</Window>

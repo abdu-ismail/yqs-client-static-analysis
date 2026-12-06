@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="800,1050" clip="true" Resizing="false" bkcolor="#1E1E1E" roundcorner="20,20">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+  
+	<Image path="images\setupbk.jpg" pos="0,0,0,40,2000,2000" id="10"/>
+	<String text="购买商品" font="2" color="#FFFFFF" pos="0,0,5,5,200,40" id="1001"/>
+	<Button pos="1,1,39,0,0,20" type="push" id="1002" normalimage="images\btn_close_normal.png" hotimage="images\btn_close_highlight.png" pushedimage="images\btn_close_down.png" focusedimage="images\btn_close_normal.png" size="39,20" trans="true"/>
+	
+	<ListCtrl pos="0,0,0,40,150,500" scrollimage="images\Scroll\SKIN_SCROLL.bmp" id="1003" itemheight="30">
+		<headbkimage value="images\ListCtrl\folder_nav_item_bg_hover.png" ninepart="2,2,2,2"/>
+		<headpressimage value="images\ListCtrl\folder_nav_item_bg_pressed.png" ninepart="2,2,2,2"/>
+		<headgirdimage value="images\ListCtrl\category_sep.png"/>
+		
+		<hovenimage value="images\ListCtrl\item_bg_hover.png" ninepart="2,2,2,2"/>		
+		<selectimage value="images\ListCtrl\item_bg_selected.png" ninepart="2,2,2,2"/>		
+		<!--checkimage value1="images\ListCtrl\check.png" value2="images\ListCtrl\uncheck.png"/-->	
+	</ListCtrl>
+	
+	<Image path="images\split_v.png" pos="0,0,151,40,152,500" id="3"/>
+	<Image path="images\split_h.png" pos="0,0,0,501,800,502" id="4"/>
+	
+	<String text="购物车：" font="2" color="#000000" pos="0,0,1,550,200,580" id="1007"/>
+	
+	<ListCtrl pos="0,0,1,600,500,800" scrollimage="images\Scroll\SKIN_SCROLL.bmp" id="1004" itemheight="30">
+		<headbkimage value="images\ListCtrl\folder_nav_item_bg_hover.png" ninepart="2,2,2,2"/>
+		<headpressimage value="images\ListCtrl\folder_nav_item_bg_pressed.png" ninepart="2,2,2,2"/>
+		<headgirdimage value="images\ListCtrl\category_sep.png"/>
+		
+		<hovenimage value="images\ListCtrl\item_bg_hover.png" ninepart="2,2,2,2"/>		
+		<selectimage value="images\ListCtrl\item_bg_selected.png" ninepart="2,2,2,2"/>		
+		<!--checkimage value1="images\ListCtrl\check.png" value2="images\ListCtrl\uncheck.png"/-->	
+	</ListCtrl>
+	
+	<Button text="单个删除" type="push" size="100,30" id="1008" pos="0,0,520,650,620,680" normalimage="images\btn_normal.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+    <Button text="全部清空" type="push" size="100,30" id="1009" pos="0,0,520,700,620,730" normalimage="images\btn_normal.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+	
+	<String text="总计：" font="2" color="#000000" pos="0,0,300,820,370,850" id="1005"/>
+	<String text="0.00 元" font="2" color="#192CF9" pos="0,0,380,820,500,850" id="1006"/>
+	
+	<String text="优惠：" font="2" color="#000000" pos="0,0,300,820,370,850" id="1015"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,300,820,370,850" id="1016"/>
+	
+	
+	<String text="应付：" font="2" color="#000000" pos="0,0,300,820,370,850" id="1013"/>
+	<String text="0.00 元" font="2" color="#192CF9" pos="0,0,380,820,500,850" id="1014"/>
+	
+	<Button text="帐号代扣" type="push" size="100,30" id="1010" pos="0,0,100,900,200,930" normalimage="images\btn_normal.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+    <Button text="扫码支付" type="push" size="100,30" id="1011" pos="0,0,250,900,350,930" normalimage="images\btn_normal.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+	
+</Window>

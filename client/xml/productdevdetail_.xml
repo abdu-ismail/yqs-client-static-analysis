@@ -1,0 +1,1024 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="650,465" clip="true" Resizing="false" bkcolor="#FEFFFE" roundcorner="0,0">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+  
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="1001"/>
+    <String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="1002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="1010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,70,250,90" id="1003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="1009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,190,130" id="1004"/>
+	<Edit pos="0,0,230,110,250,130" bkcolor="#dddddd" fontnormalcolor="#000000" id="1005" />
+    <Button text="" type="push" size="16,16" id="1006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="1007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="1008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+	
+	<Image path="images\unknown.jpg" pos="0,0,350,30,430,140" id="2001"/>
+    <String text="" font="5" color="#000000" pos="0,0,390,30,500,50" id="2002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="2010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="2003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="2009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="2004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="2005" />
+    <Button text="" type="push" size="16,16" id="2006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="2007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="2008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="3001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="3002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="3010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="3003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="3009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="3004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="3005" />
+     <Button text="" type="push" size="16,16" id="3006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="3007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="3008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="4001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="4002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="4010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="4003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="4009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="4004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="4005" />
+    <Button text="" type="push" size="16,16" id="4006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="4007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="4008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="5001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="5002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="5010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="5003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="5009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="5004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="5005" />
+    <Button text="" type="push" size="16,16" id="5006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="5007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="5008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="6001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="6002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="6010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="6003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="6009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,190,130" id="6004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="6005" />
+    <Button text="" type="push" size="16,16" id="6006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="6007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="6008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="7001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="7002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="7010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="7003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="7009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="7004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="7005" />
+    <Button text="" type="push" size="16,16" id="7006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="7007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="7008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="8001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="8002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="8010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="8003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="8009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="8004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="8005" />
+    <Button text="" type="push" size="16,16" id="8006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="8007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="8008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="9001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="9002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="9010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="9003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="9009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="9004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="9005" />
+    <Button text="" type="push" size="16,16" id="9006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="9007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="9008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="10001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="10002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="10010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="10003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="10009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="10004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="10005" />
+    <Button text="" type="push" size="16,16" id="10006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="10007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="10008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="11001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="11002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="11010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="11003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="11009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="11004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="11005" />
+    <Button text="" type="push" size="16,16" id="11006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="11007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="11008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="12001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="12002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="12010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="12003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="12009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="12004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="12005" />
+    <Button text="" type="push" size="16,16" id="12006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="12007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="12008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="13001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="13002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="13010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="13003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="13009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="13004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="13005" />
+    <Button text="" type="push" size="16,16" id="13006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="13007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="13008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="14001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="14002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="14010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="14003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="14009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="14004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="14005" />
+    <Button text="" type="push" size="16,16" id="14006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="14007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="14008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="15001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="15002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="15010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="15003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="15009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="15004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="15005" />
+    <Button text="" type="push" size="16,16" id="15006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="15007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="15008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="16001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="16002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="16010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="16003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="16009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="16004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="16005" />
+    <Button text="" type="push" size="16,16" id="16006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="16007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="16008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="17001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="17002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="17010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="17003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="17009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="17004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="17005" />
+    <Button text="" type="push" size="16,16" id="17006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="17007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="17008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="18001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="18002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="18010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="18003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="18009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="18004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="18005" />
+    <Button text="" type="push" size="16,16" id="18006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="18007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="18008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="19001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="19002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="19010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="19003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="19009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="19004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="19005" />
+    <Button text="" type="push" size="16,16" id="19006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="19007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="19008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="20001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="20002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="20010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="20003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="20009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="20004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="20005" />
+    <Button text="" type="push" size="16,16" id="20006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="20007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="20008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="21001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="21002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="21010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="21003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="21009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="21004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="21005" />
+    <Button text="" type="push" size="16,16" id="21006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="21007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="21008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="22001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="22002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="22010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="22003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="22009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="22004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="22005" />
+    <Button text="" type="push" size="16,16" id="22006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="22007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="22008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="23001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="23002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="23010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="23003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="23009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="23004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="23005" />
+    <Button text="" type="push" size="16,16" id="23006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="23007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="23008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="24001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="24002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="24010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="24003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="24009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="24004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="24005" />
+    <Button text="" type="push" size="16,16" id="24006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="24007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="24008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="25001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="25002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="25010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="25003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="25009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="25004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="25005" />
+    <Button text="" type="push" size="16,16" id="25006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="25007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="25008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="26001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="26002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="26010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="26003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="26009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="26004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="26005" />
+    <Button text="" type="push" size="16,16" id="26006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="26007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="26008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="27001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="27002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="27010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="27003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="27009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="27004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="27005" />
+    <Button text="" type="push" size="16,16" id="27006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="27007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="27008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="28001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="28002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="28010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="28003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="28009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="28004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="28005" />
+    <Button text="" type="push" size="16,16" id="28006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="28007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="28008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="29001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="29002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="29010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="29003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="29009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="29004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="29005" />
+    <Button text="" type="push" size="16,16" id="29006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="29007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="29008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="30001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="30002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="30010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="30003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="30009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="30004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="30005" />
+    <Button text="" type="push" size="16,16" id="30006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="30007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="30008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="31001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="31002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="31010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="31003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="31009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="31004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="31005" />
+    <Button text="" type="push" size="16,16" id="31006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="31007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="31008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="32001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="32002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="32010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="32003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="32009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="32004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="32005" />
+    <Button text="" type="push" size="16,16" id="32006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="32007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="32008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="33001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="33002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="33010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="33003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="33009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="33004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="33005" />
+    <Button text="" type="push" size="16,16" id="33006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="33007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="33008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="34001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="34002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="34010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="34003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="34009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="34004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="34005" />
+    <Button text="" type="push" size="16,16" id="34006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="34007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="34008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="35001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="35002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="35010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="35003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="35009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="35004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="35005" />
+    <Button text="" type="push" size="16,16" id="35006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="35007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="35008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="36001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="36002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="36010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="36003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="36009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="36004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="36005" />
+    <Button text="" type="push" size="16,16" id="36006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="36007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="36008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="37001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="37002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="37010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="37003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="37009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="37004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="37005" />
+    <Button text="" type="push" size="16,16" id="37006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="37007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="37008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="38001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="38002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="38010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="38003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="38009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="38004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="38005" />
+    <Button text="" type="push" size="16,16" id="38006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="38007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="38008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="39001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="39002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="39010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="39003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="39009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="39004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="39005" />
+    <Button text="" type="push" size="16,16" id="39006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="39007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="39008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="40001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="40002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="40010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="40003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="40009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="40004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="40005" />
+    <Button text="" type="push" size="16,16" id="40006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="40007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="40008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="41001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="41002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="41010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="41003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="41009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="41004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="41005" />
+    <Button text="" type="push" size="16,16" id="41006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="41007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="41008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="42001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="42002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="42010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="42003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="42009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="42004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="42005" />
+    <Button text="" type="push" size="16,16" id="42006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="42007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="42008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="43001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="43002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="43010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="43003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="43009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="43004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="43005" />
+    <Button text="" type="push" size="16,16" id="43006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="43007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="43008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="44001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="44002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="44010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="44003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="44009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="44004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="44005" />
+    <Button text="" type="push" size="16,16" id="44006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="44007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="44008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="45001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="45002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="45010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="45003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="45009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="45004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="45005" />
+    <Button text="" type="push" size="16,16" id="45006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="45007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="45008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="46001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="46002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="46010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="46003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="46009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="46004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="46005" />
+    <Button text="" type="push" size="16,16" id="46006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="46007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="46008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="47001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="47002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="47010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="47003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="47009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="47004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="47005" />
+    <Button text="" type="push" size="16,16" id="47006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="47007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="47008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="48001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="48002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="48010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="48003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="48009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="48004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="48005" />
+    <Button text="" type="push" size="16,16" id="48006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="48007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="48008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="49001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="49002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="49010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="49003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="49009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="49004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="49005" />
+    <Button text="" type="push" size="16,16" id="49006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="49007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="49008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="50001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="50002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="50010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="50003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="50009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="50004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="50005" />
+    <Button text="" type="push" size="16,16" id="50006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="50007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="50008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="51001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="51002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="51010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="51003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="51009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="51004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="51005" />
+    <Button text="" type="push" size="16,16" id="51006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="51007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="51008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="52001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="52002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="52010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="52003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="52009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="52004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="52005" />
+    <Button text="" type="push" size="16,16" id="52006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="52007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="52008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="53001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="53002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="53010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="53003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="53009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="53004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="53005" />
+    <Button text="" type="push" size="16,16" id="53006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="53007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="53008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="54001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="54002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="54010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="54003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="54009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="54004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="54005" />
+    <Button text="" type="push" size="16,16" id="54006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="54007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="54008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="55001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="55002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="55010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="55003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="55009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="55004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="55005" />
+    <Button text="" type="push" size="16,16" id="55006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="55007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="55008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="56001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="56002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="56010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="56003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="56009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="56004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="56005" />
+    <Button text="" type="push" size="16,16" id="56006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="56007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="56008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="57001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="57002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="57010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="57003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="57009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="57004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="57005" />
+    <Button text="" type="push" size="16,16" id="57006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="57007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="57008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="58001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="58002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="58010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="58003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="58009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="58004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="58005" />
+    <Button text="" type="push" size="16,16" id="58006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="58007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="58008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="59001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="59002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="59010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="59003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="59009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="59004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="59005" />
+    <Button text="" type="push" size="16,16" id="59006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="59007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="59008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="60001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="60002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="60010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="60003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="60009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="60004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="60005" />
+    <Button text="" type="push" size="16,16" id="60006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="60007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="60008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+	
+	<Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="61001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="61002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="61010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="61003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="61009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="61004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="61005" />
+    <Button text="" type="push" size="16,16" id="61006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="61007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="61008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="62001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="62002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="62010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="62003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="62009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="62004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="62005" />
+    <Button text="" type="push" size="16,16" id="62006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="62007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="62008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="63001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="63002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="63010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="63003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="63009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="63004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="63005" />
+    <Button text="" type="push" size="16,16" id="63006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="63007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="63008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="64001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="64002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="64010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="64003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="64009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="64004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="64005" />
+    <Button text="" type="push" size="16,16" id="64006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="64007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="64008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="65001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="65002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="65010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="65003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="65009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="65004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="65005" />
+    <Button text="" type="push" size="16,16" id="65006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="65007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="65008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="66001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="66002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="66010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="66003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="66009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="66004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="66005" />
+    <Button text="" type="push" size="16,16" id="66006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="66007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="66008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="67001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="67002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="67010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="67003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="67009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="67004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="67005" />
+    <Button text="" type="push" size="16,16" id="67006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="67007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="67008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="68001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="68002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="68010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="68003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="68009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="68004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="68005" />
+    <Button text="" type="push" size="16,16" id="68006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="68007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="68008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="69001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="69002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="69010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="69003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="69009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="69004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="69005" />
+    <Button text="" type="push" size="16,16" id="69006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="69007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="69008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="70001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="70002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="70010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="70003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="70009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="70004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="70005" />
+    <Button text="" type="push" size="16,16" id="70006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="70007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="70008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="71001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="71002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="71010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="71003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="71009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="71004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="71005" />
+    <Button text="" type="push" size="16,16" id="71006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="71007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="71008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="72001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="72002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="72010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="72003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="72009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="72004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="72005" />
+    <Button text="" type="push" size="16,16" id="72006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="72007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="72008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="73001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="73002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="73010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="73003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="73009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="73004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="73005" />
+    <Button text="" type="push" size="16,16" id="73006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="73007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="73008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="74001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="74002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="74010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="74003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="74009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="74004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="74005" />
+    <Button text="" type="push" size="16,16" id="74006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="74007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="74008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="75001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="75002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="75010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="75003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="75009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="75004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="75005" />
+    <Button text="" type="push" size="16,16" id="75006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="75007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="75008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="76001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="76002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="76010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="76003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="76009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="76004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="76005" />
+    <Button text="" type="push" size="16,16" id="76006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="76007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="76008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="77001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="77002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="77010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="77003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="77009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="77004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="77005" />
+    <Button text="" type="push" size="16,16" id="77006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="77007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="77008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="78001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="78002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="78010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="78003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="78009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="78004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="78005" />
+    <Button text="" type="push" size="16,16" id="78006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="78007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="78008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="79001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="79002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="79010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="79003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="79009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="79004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="79005" />
+    <Button text="" type="push" size="16,16" id="79006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="79007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="79008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="80001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="80002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="80010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="80003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="80009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="80004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="80005" />
+    <Button text="" type="push" size="16,16" id="80006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="80007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="80008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="81001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="81002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="81010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="81003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="81009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="81004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="81005" />
+    <Button text="" type="push" size="16,16" id="81006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="81007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="81008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="82001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="82002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="82010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="82003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="82009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="82004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="82005" />
+    <Button text="" type="push" size="16,16" id="82006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="82007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="82008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="83001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="83002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="83010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="83003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="83009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="83004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="83005" />
+    <Button text="" type="push" size="16,16" id="83006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="83007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="83008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="84001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="84002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="84010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="84003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="84009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="84004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="84005" />
+    <Button text="" type="push" size="16,16" id="84006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="84007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="84008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="85001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="85002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="85010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="85003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="85009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="85004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="85005" />
+    <Button text="" type="push" size="16,16" id="85006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="85007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="85008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="86001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="86002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="86010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="86003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="86009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="86004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="86005" />
+    <Button text="" type="push" size="16,16" id="86006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="86007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="86008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="87001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="87002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="87010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="87003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="87009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="87004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="87005" />
+    <Button text="" type="push" size="16,16" id="87006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="87007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="87008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="88001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="88002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="88010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="88003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="88009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="88004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="88005" />
+    <Button text="" type="push" size="16,16" id="88006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="88007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="88008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="89001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="89002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="89010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="89003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="89009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="89004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="89005" />
+    <Button text="" type="push" size="16,16" id="89006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="89007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="89008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="90001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="90002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="90010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="90003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="90009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="90004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="90005" />
+    <Button text="" type="push" size="16,16" id="90006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="90007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="90008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+   <Image path="images\unknown.jpg" pos="0,0,50,30,130,140" id="91001"/>
+    <String text="" font="5" color="#000000" pos="0,0,220,30,800,50" id="91002"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="91010"/>
+	<String text="" font="5" color="#000000" pos="0,0,140,30,250,50" id="91003"/>
+	<String text="" font="2" color="#192CF9" pos="0,0,140,70,250,90" id="91009"/>
+	<String text="数量：" font="5" color="#000000" pos="0,0,140,110,250,130" id="91004"/>
+	<Edit pos="0,0,200,120,250,150" bkcolor="#dddddd" fontnormalcolor="#000000" id="91005" />
+    <Button text="" type="push" size="16,16" id="91006" pos="0,0,200,110,216,126" normalimage="images\minus.png" hotimage="images\minus_hover.png" pushedimage="images\minus.png" focusedimage="images\minus.png" trans="true"/>
+    <Button text="" type="push" size="16,16" id="91007" pos="0,0,251,110,267,126" normalimage="images\add.png" hotimage="images\add_hover.png" pushedimage="images\add.png" focusedimage="images\add.png" trans="true"/>
+    <Button text="" type="push" size="90,30" id="91008" pos="0,0,140,150,230,180" normalimage="images\adddevshop.png" hotimage="images\adddevshop_hover.png" pushedimage="images\adddevshop.png" focusedimage="images\adddevshop.png" trans="true"/>
+   
+</Window>

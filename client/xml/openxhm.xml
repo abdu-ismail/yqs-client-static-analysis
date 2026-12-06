@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="540,700" clip="true" Resizing="false" bkcolor="#1E1E1E" roundcorner="20,20">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+  
+  <Image path="images\setupbk.jpg" pos="0,0,0,40,1000,1000" id="10"/>
+  <String text="小憨猫顾客专用" font="2" color="#FFFFFF" pos="0,0,5,5,300,50" id="1"/>
+  <Button pos="1,1,39,0,0,20" type="push" id="700" normalimage="images\btn_close_normal.png" hotimage="images\btn_close_highlight.png" pushedimage="images\btn_close_down.png" focusedimage="images\btn_close_normal.png" size="39,20" trans="true"/>
+  
+  <String text="查看网吧详情 在线预定上机" font="2" color="#60C107" pos="0,0,50,620,490,650" id="701"/>
+  <Button text="点击此处查看使用" pos="0,0,50,670,490,685" url="http://www.u7pk.cn/help/Search.aspx?key=%E5%B0%8F%E6%86%A8%E7%8C%AB" type="push" id="702" fontnormalcolor="#CC7A00" fontselcolor="#0000FF" trans="true"/>
+  
+</Window>	

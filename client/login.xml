@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="800,500" clip="true" Resizing="false" bkcolor="#000000" roundcorner="20,20" id="9001">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+  
+  <!--idnext="1035" -->
+  
+  <Image path="images\smile.png" pos="0,0,100,80,136,116" id="1001"/>
+  <String text="Welcome" font="1" color="#FFFFFF" pos="0,0,150,75,300,116" id="1002"/>
+  <String text="" font="1" color="#0066FF" pos="0,0,310,75,1000,116" id="1003"/>
+  
+  <String text="支持扫码支付：" font="9" color="#FFFFFF" pos="0,0,170,165,302,200" id="1004"/>
+  <Image path="images\sel-wechat.png" pos="0,0,310,160,353,203" id="1005"/>
+  <Image path="images\sel-alipay.png" pos="0,0,360,160,403,203" id="1006"/>
+  
+  <Button pos="0,0,100,230,307,354" type="push" id="1030" normalimage="images\selfpay_normall_freeroom.png" hotimage="images\selfpay_hover_freeroom.png" pushedimage="images\selfpay_normall_freeroom.png" focusedimage="images\selfpay_normall_freeroom.png" size="207,124" trans="true"/>
+  <Button pos="0,0,100,230,307,354" type="push" id="1007" normalimage="images\selfpay_normal_en.png" hotimage="images\selfpay_hover_en.png" pushedimage="images\selfpay_normal_en.png" focusedimage="images\selfpay_normal_en.png" size="207,124" trans="true"/>
+  <Button pos="0,0,330,229,537,355" type="push" id="1008" normalimage="images\setup_normal_en.png" hotimage="images\setup_hover_en.png" pushedimage="images\setup_normal_en.png" focusedimage="images\setup_normal_en.png" size="207,126" trans="true"/>
+  
+  <Button pos="0,0,160,420,264,456" type="push" id="1009" normalimage="images\deposit_normal_en.png" hotimage="images\deposit_hover_en.png" pushedimage="images\deposit_normal_en.png" focusedimage="images\deposit_normal_en.png" size="104,36" trans="true"/> 
+  <Button pos="0,0,274,420,380,456" type="push" id="1011" normalimage="images\transfer_normal_en.png" hotimage="images\transfer_hover_en.png" pushedimage="images\transfer_normal_en.png" focusedimage="images\transfer_normal_en.png" size="106,36" trans="true"/>
+  <Button pos="0,0,400,420,525,456" type="push" id="1013" normalimage="images\shutdown_normal_en.png" hotimage="images\shutdown_hover_en.png" pushedimage="images\shutdown_normal_en.png" focusedimage="images\shutdown_normal_en.png" size="125,36" trans="true"/>
+  <Button pos="0,0,540,420,640,456" type="push" id="1015" normalimage="images\reboot_normal_en.png" hotimage="images\reboot_hover_en.png" pushedimage="images\reboot_normal_en.png" focusedimage="images\reboot_normal_en.png" size="99,36" trans="true"/>
+  
+  <Image path="images\login.png" pos="0,0,200,100,231,131" id="1017"/>
+  <String text="LOGIN" font="8" color="#FFFFFF" pos="0,0,245,95,600,135" id="1018"/>
+  
+  <Button pos="0,0,850,150,898,198" type="push" id="1024" normalimage="images\face_login.png" hotimage="images\face_login_hover.png" pushedimage="images\face_login.png" focusedimage="images\face_login.png" size="48,48" trans="true"/>
+  
+  <Button pos="0,0,990,150,1038,198" type="push" id="1025" normalimage="images\VIP_Login.png" hotimage="images\VIP_Login_hover.png" pushedimage="images\VIP_Login_hover.png" focusedimage="images\VIP_Login.png" size="48,48" trans="true"/>
+  <Button pos="0,0,980,130,1052,202" type="push" id="1031" normalimage="images\VAcc_Login.png" hotimage="images\VAcc_Login.png" pushedimage="images\VAcc_Login.png" focusedimage="images\VAcc_Login.png" size="72,72" trans="true"/>
+  
+  <Image path="viplogin.png" pos="0,0,720,195,920,395" id="1032"/>
+  <Image path="images\vipscantologin.png" pos="0,0,625,395,1015,442" id="1033"/>
+  <String text="请使用微信或支付宝扫码上机" font="2" color="#FFFFFF" pos="0,0,600,410,1039,445" id="1034"/>
+  
+  <Image path="images\back.png" pos="0,0,360,160,403,203" id="1026"/>
+  
+  <String text="Account(&A):" font="3" color="#FFFFFF" pos="0,0,180,190,270,220" id="1019"/>
+  <!--Edit id="1020" pos="0,0,280,187,620,223" clientpos="3,3" handcur="true" >
+		<bknormalimg value="images\frameBorderEffect_normal.png" ninepart="2,2,2,2"/>
+		<bkhotimg value="images\frameBorderEffect_mouseDown.png" ninepart="2,2,2,2"/>
+  </Edit-->
+  <Edit pos="0,0,280,187,620,223" bkcolor="#FFFFFF" fontnormalcolor="#000000" id="1020" clientpos="3,3" />
+  
+  <String text="Password(&P):" font="3" color="#FFFFFF" pos="0,0,180,270,270,300" id="1021"/>
+  <!--Edit id="1022" pos="0,0,280,267,620,303" passwordchar="*" clientpos="3,3" handcur="true" >
+		<bknormalimg value="images\frameBorderEffect_normal.png" ninepart="2,2,2,2"/>
+		<bkhotimg value="images\frameBorderEffect_mouseDown.png" ninepart="2,2,2,2"/>
+  </Edit-->
+  <Edit pos="0,0,280,267,620,303" bkcolor="#FFFFFF" fontnormalcolor="#000000" id="1022" clientpos="3,3" passwordchar="*" handcur="true" />
+  
+  <Button pos="0,0,180,350,620,399" type="push" id="1023" normalimage="images\login_normal_en.png" hotimage="images\login_hover_en.png" pushedimage="images\login_normal_en.png" focusedimage="images\login_normal_en.png" size="440,49" trans="true"/>
+</Window>	

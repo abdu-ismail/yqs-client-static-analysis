@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="850,525" clip="true" Resizing="false" bkcolor="#1E1E1E" roundcorner="20,20">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+  
+  <String text="微信/支付宝扫码支付" font="2" color="#FFFFFF" pos="0,0,5,5,300,50" id="1"/>
+  <Button pos="1,1,39,0,0,20" type="push" id="700" normalimage="images\btn_close_normal.png" hotimage="images\btn_close_highlight.png" pushedimage="images\btn_close_down.png" focusedimage="images\btn_close_normal.png" size="39,20" trans="true"/>
+
+  <String id="7001" text="温馨提示：扫码支付过程中如有问题请及时联系工作人员" pos="0,0,10,500,580,525" font="4" color="#FFFFFF"/>
+</Window>	

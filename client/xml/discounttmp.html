@@ -1,0 +1,219 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>鍟嗗搧婊″噺浼樻儬娲诲姩</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Microsoft YaHei", Arial, sans-serif;
+}
+body {
+    background-color: #f5f7fa;
+    padding: 15px;
+}
+.container {
+    width: 100%;
+    max-width: 650px; /* 涓ユ牸鍖归厤MFC绐楀彛瀹藉害 */
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.06);
+    padding: 20px 15px;
+    overflow: hidden; /* 闃叉鍐呭婧㈠嚭瀹瑰櫒 */
+}
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #f03861;
+}
+.header h1 {
+    color: #f03861;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+.header p {
+    color: #666;
+    font-size: 14px;
+}
+/* 鏍稿績锛氭诞鍔ㄥ竷灞€锛堜綆鐗堟湰CEF鍏煎锛?*/
+.discount-list {
+    overflow: hidden; /* 娓呴櫎娴姩锛岄伩鍏嶅鍣ㄩ珮搴﹀闄?*/
+    padding: 0;
+    margin: 0 -6px; /* 鎶垫秷瀛愬厓绱犲乏鍙宠竟璺濓紝纭繚灞呬腑 */
+    list-style: none;
+}
+.discount-item {
+    float: left; /* 妯悜鎺掑垪锛屼綆鐗堟湰CEF绋冲畾鏀寔 */
+    width: 120px; /* 鍥哄畾瀹藉害120px */
+    height: 120px; /* 鍥哄畾楂樺害120px */
+    margin: 0 6px 12px; /* 宸﹀彸闂磋窛12px锛?px*2锛夛紝涓婁笅闂磋窛12px */
+    background: linear-gradient(135deg, #fef7fb 0%, #fcf1f7 100%);
+    border-radius: 8px;
+    padding: 12px 10px 8px; /* 鍑忓皯搴曢儴鍐呰竟璺?*/
+    text-align: center;
+    border: 1px solid #fce4ec;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-sizing: border-box; /* 纭繚padding/border涓嶅崰鐢ㄩ澶栧搴?*/
+}
+.discount-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(240,56,97,0.12);
+}
+.condition {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 3px;
+}
+.price {
+    font-size: 24px;
+    font-weight: bold;
+    color: #f03861;
+    margin: 1px 0;
+    letter-spacing: 0.5px;
+}
+.discount {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2d8cf0;
+   margin: 1px 0 0; /* 纭繚搴曢儴鏃犲浣欓棿璺?*/
+}
+.unit {
+    font-size: 12px;
+    color: #666;
+    margin-left: 3px;
+}
+.empty-tip {
+    text-align: center;
+    padding: 30px 0;
+    color: #999;
+    font-size: 16px;
+    clear: both; /* 娓呴櫎娴姩锛岀‘淇濈┖鎻愮ず鍦ㄦ纭綅缃?*/
+}
+/* 閽堝CEF绐楀彛灏哄鐨勭壒娈婁紭鍖栵紙鍏煎浣庣増鏈級 */
+@media (max-width: 650px) {
+    .container {
+        padding: 15px 10px;
+    }
+    .discount-list {
+        margin: 0 -5px;
+    }
+    .discount-item {
+        margin: 0 5px 10px;
+        width: calc(20% - 10px); /* 650px瀹藉害涓嬪己鍒舵瘡琛?涓紙20%*5锛?*/
+        max-width: 120px; /* 涓婇檺涓嶈秴杩?20px */
+        min-width: 100px; /* 涓嬮檺闃叉杩囩獎 */
+		padding: 10px 8px 6px; /* 閫傞厤灏忓睆骞曠殑鍐呰竟璺?*/
+    }
+    .price {
+        font-size: 22px;
+    }
+    .discount {
+        font-size: 20px;
+    }
+}
+/* 灏忕獥鍙ｉ€傞厤锛堥槻姝㈡尋鍘嬶級 */
+@media (max-width: 500px) {
+    .discount-item {
+        width: calc(33.333% - 10px); /* 姣忚3涓?*/
+    }
+}
+@media (max-width: 350px) {
+    .discount-item {
+        width: calc(50% - 10px); /* 姣忚2涓?*/
+    }
+}
+@media (max-width: 250px) {
+    .discount-item {
+        width: 100%; /* 姣忚1涓?*/
+        margin: 0 0 10px;
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>商品满减优惠活动</h1>
+<p>多买多省，优惠享不停</p>
+
+        </div>
+        <div class="discount-list">
+            <div class="discount-item">
+    <div class="condition">满</div>
+    <div class="price">10<span class="unit">元</span></div>
+    <div class="condition">减</div>
+    <div class="discount">1.5<span class="unit">元</span></div>
+</div>
+<div class="discount-item">
+    <div class="condition">满</div>
+    <div class="price">15<span class="unit">元</span></div>
+    <div class="condition">减</div>
+    <div class="discount">1.88<span class="unit">元</span></div>
+</div>
+<div class="discount-item">
+    <div class="condition">满</div>
+    <div class="price">20<span class="unit">元</span></div>
+    <div class="condition">减</div>
+    <div class="discount">3.33<span class="unit">元</span></div>
+</div>
+<div class="discount-item">
+    <div class="condition">满</div>
+    <div class="price">25<span class="unit">元</span></div>
+    <div class="condition">减</div>
+    <div class="discount">4.66<span class="unit">元</span></div>
+</div>
+<div class="discount-item">
+    <div class="condition">满</div>
+    <div class="price">30<span class="unit">元</span></div>
+    <div class="condition">减</div>
+    <div class="discount">5.55<span class="unit">元</span></div>
+</div>
+<div class="discount-item">
+    <div class="condition">满</div>
+    <div class="price">100<span class="unit">元</span></div>
+    <div class="condition">减</div>
+    <div class="discount">10<span class="unit">元</span></div>
+</div>
+<div class="discount-item">
+    <div class="condition">满</div>
+    <div class="price">200<span class="unit">元</span></div>
+    <div class="condition">减</div>
+    <div class="discount">30<span class="unit">元</span></div>
+</div>
+<div class="discount-item">
+    <div class="condition">满</div>
+    <div class="price">250<span class="unit">元</span></div>
+    <div class="condition">减</div>
+    <div class="discount">40<span class="unit">元</span></div>
+</div>
+<div class="discount-item">
+    <div class="condition">满</div>
+    <div class="price">300<span class="unit">元</span></div>
+    <div class="condition">减</div>
+    <div class="discount">50<span class="unit">元</span></div>
+</div>
+<div class="discount-item">
+    <div class="condition">满</div>
+    <div class="price">500<span class="unit">元</span></div>
+    <div class="condition">减</div>
+    <div class="discount">100<span class="unit">元</span></div>
+</div>
+<div class="discount-item">
+    <div class="condition">满</div>
+    <div class="price">600<span class="unit">元</span></div>
+    <div class="condition">减</div>
+    <div class="discount">120<span class="unit">元</span></div>
+</div>
+
+        </div>
+    </div>
+</body>
+</html>

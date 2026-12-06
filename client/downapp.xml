@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="600,412" clip="true" Resizing="true" bkcolor="#464646" roundcorner="4,4">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+  
+  <Image path="images\setupbk.jpg" pos="0,0,0,35,600,412" id="10"/>
+  
+  <Button pos="1,1,39,0,0,20" type="push" id="700" normalimage="images\btn_close_normal.png" hotimage="images\btn_close_highlight.png" pushedimage="images\btn_close_down.png" focusedimage="iamges\btn_close_normal.png" size="39,20" trans="true"/>
+
+  <!--Image id="7001" path="qr_app.bmp" pos="0,0,207,50,393,236"/>-->
+  <String id="7002" text="会员用户 扫码上机" pos="0,0,225,250,400,275" font="3" color="#000000"/>
+  <String id="7003" text="使用说明: 会员用户扫描下载摇钱树网吧手机客户端，绑定会员账号" pos="0,0,100,300,550,320" font="4" color="#000000" />
+  <String id="7004" text="即可体验快速充值、寻找附近网吧、扫码上机等更多功能" pos="0,0,100,328,550,350" font="4" color="#000000"/>
+</Window>

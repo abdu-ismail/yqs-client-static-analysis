@@ -1,0 +1,150 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商品满赠礼品活动</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", Arial, sans-serif;
+        }
+        body {
+            background-color: #f5f7fa;
+            padding: 15px;
+        }
+        .container {
+            width: 100%;
+            max-width: 650px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.06);
+            padding: 20px 15px;
+            overflow: hidden;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #ff7d00; /* 改为橙色主题（区别满减活动） */
+        }
+        .header h1 {
+            color: #ff7d00; /* 橙色标题 */
+            font-size: 22px;
+            margin-bottom: 5px;
+        }
+        .header p {
+            color: #666;
+            font-size: 14px;
+        }
+        .discount-list {
+            overflow: hidden;
+            padding: 0;
+            margin: 0 -6px;
+            list-style: none;
+        }
+        .discount-item {
+            float: left;
+            width: 120px;
+            height: 120px;
+            margin: 0 6px 12px;
+            background: linear-gradient(135deg, #fff8f0 0%, #fff5e6 100%); /* 橙色渐变背景 */
+            border-radius: 8px;
+            padding: 12px 10px 8px;
+            text-align: center;
+            border: 1px solid #ffd5b3; /* 橙色边框 */
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            box-sizing: border-box;
+            word-break: break-all; /* 礼品名称换行显示 */
+        }
+        .discount-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 15px rgba(255,125,0,0.12); /* 橙色阴影 */
+        }
+        .condition {
+            font-size: 14px;
+            color: #333;
+            margin-bottom: 3px;
+        }
+        .price {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff7d00; /* 橙色金额 */
+            margin: 1px 0;
+            letter-spacing: 0.5px;
+        }
+        .gift {
+            font-size: 16px; /* 适配礼品名称长度 */
+            font-weight: bold;
+            color: #e64a19; /* 深橙色礼品名称 */
+            margin: 3px 0 0;
+            line-height: 1.2; /* 换行时行高适配 */
+        }
+        .unit {
+            font-size: 12px;
+            color: #666;
+            margin-left: 3px;
+        }
+        .empty-tip {
+            text-align: center;
+            padding: 30px 0;
+            color: #999;
+            font-size: 16px;
+            clear: both;
+        }
+        @media (max-width: 650px) {
+            .container {
+                padding: 15px 10px;
+            }
+            .discount-list {
+                margin: 0 -5px;
+            }
+            .discount-item {
+                margin: 0 5px 10px;
+                width: calc(20% - 10px);
+                max-width: 120px;
+                min-width: 100px;
+                padding: 10px 8px 6px;
+            }
+            .price {
+                font-size: 22px;
+            }
+            .gift {
+                font-size: 14px;
+            }
+        }
+        @media (max-width: 500px) {
+            .discount-item {
+                width: calc(33.333% - 10px);
+            }
+        }
+        @media (max-width: 350px) {
+            .discount-item {
+                width: calc(50% - 10px);
+            }
+        }
+        @media (max-width: 250px) {
+            .discount-item {
+                width: 100%;
+                margin: 0 0 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            {DISCOUNT_HEADER}
+        </div>
+        <div class="discount-list">
+            {DISCOUNT_CONTENT}
+        </div>
+    </div>
+</body>
+</html>

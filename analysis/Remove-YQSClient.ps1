@@ -12,7 +12,7 @@ before permanently deleting it.
 #>
 [CmdletBinding(DefaultParameterSetName = 'Client', SupportsShouldProcess, ConfirmImpact = 'Medium')]
 param(
-    [string] $ClientFolder = (Split-Path -Parent $PSScriptRoot),
+    [string] $ClientFolder = (Join-Path (Split-Path -Parent $PSScriptRoot) 'client'),
     [Parameter(ParameterSetName = 'Client')]
     [switch] $Quarantine,
     [Parameter(ParameterSetName = 'Client')]
@@ -69,8 +69,8 @@ if ($PSCmdlet.ParameterSetName -eq 'Purge') {
 }
 
 $folder = Get-Item -LiteralPath $ClientFolder -Force
-if ($folder -isnot [IO.DirectoryInfo] -or $folder.Name -ine 'yqsclient' -or $null -eq $folder.Parent) {
-    throw 'Specify the YQS Client directory named yqsclient.'
+if ($folder -isnot [IO.DirectoryInfo] -or $folder.Name -notin @('client', 'yqsclient') -or $null -eq $folder.Parent) {
+    throw 'Specify the YQS Client directory named client or yqsclient.'
 }
 for ($ancestor = $folder; $null -ne $ancestor; $ancestor = $ancestor.Parent) {
     if ($ancestor.Attributes -band [IO.FileAttributes]::ReparsePoint) {

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="600,450" clip="true" Resizing="false" bkcolor="#1E1E1E" roundcorner="20,20">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+  
+  <String text="会员扫码上机" font="2" color="#FFFFFF" pos="0,0,5,5,300,50" id="1"/>
+  <Image path="images\setupbk.jpg" pos="0,0,0,40,1000,1000" id="10"/>
+  <Button pos="1,1,39,0,0,20" type="push" id="700" normalimage="images\btn_close_normal.png" hotimage="images\btn_close_highlight.png" pushedimage="images\btn_close_down.png" focusedimage="images\btn_close_normal.png" size="39,20" trans="true"/>
+
+  <Image path="viplogin.png" pos="0,0,100,100,320,320" id="1000"/>
+  
+  <Image path="images\viplogintip.png" pos="0,0,100,400,410,445" id="1001"/>
+
+  <String id="7001" text="温馨提示：扫码支付过程中如有问题请及时联系工作人员" pos="0,0,10,500,580,525" font="4" color="#FFFFFF"/>
+</Window>	

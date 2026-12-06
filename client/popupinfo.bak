@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="264,172" clip="true" bkcolor="#FFFFFF" roundcorner="0,0">
+  <Font name="微软雅黑" size="11"/>
+  <Font name="微软雅黑" size="14"/>
+	<Font name="微软雅黑" size="15" bold="true"/>
+	<Font name="微软雅黑" size="22"/>
+  <Font name="微软雅黑" size="30"/>
+	
+	<Button pos="1,1,39,0,0,20" type="push" id="1000" normalimage="images\btn_close_normal.png" hotimage="images\btn_close_highlight.png" pushedimage="images\btn_close_down.png" focusedimage="images\btn_close_normal.png" size="39,20" trans="true"/>
+  <Image path="images\bk.jpg" pos="0,3,0,0,0,0" />
+  <Image id="4001" path="qr_app.bmp" pos="0,0,10,40,103,133" />
+  <String id="4002" text="扫描下载" pos="0,0,110,40,255,60" font="2" color="#FFFFFF" />
+  <String id="4006" text="摇钱树网吧手机客户端" pos="0,0,110,65,260,85" font="3" color="#FFFFFF" />
+  <String id="4007" text="体验快速充值扫码上机" pos="0,0,110,90,260,110" font="2" color="#FFFFFF" />
+  <String id="4008" text="等更多功能" pos="0,0,110,115,260,135" font="2" color="#FFFFFF" />
+  <!--String id="4009" text="支持" pos="0,0,110,118,142,135" font="2" color="#FFFFFF" />
+  <String id="4010" text="充值" pos="0,0,212,118,260,135" font="2" color="#FFFFFF" />
+  <Image id="4004" path="images\Wechat.png" pos="0,0,143,115,175,147" />
+  <Image id="4005" path="images\Alipay.png" pos="0,0,177,115,209,147" /-->
+  <Button id="1001" pos="0,0,85,145,200,165" type="push" text="点击查看详情" url="http://www.u7pk.cn/help/ZDDetail.aspx?ID=653" trans="true" fontnormalcolor="#FFFFFF" fontselcolor="#FF0FFF"/>
+</Window>

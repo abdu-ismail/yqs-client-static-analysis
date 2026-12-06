@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="1075,615" clip="true" Resizing="false" mininfo="1075,615" maxinfo="1075,615" bkcolor="#1E1E1E" roundcorner="20,20">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+	
+  <String text="客户端" font="2" color="#FFFFFF" pos="0,0,15,10,300,50" id="101"/>
+  <Button pos="1,1,39,0,0,20" type="push" id="1000" normalimage="images\btn_close_normal.png" hotimage="images\btn_close_highlight.png" pushedimage="images\btn_close_down.png" focusedimage="images\btn_close_normal.png" size="39,20" trans="true"/>
+  
+  <Button id="201" pos="0,0,500,10,550,60" type="push" normalimage="images\face.png" hotimage="images\face_hover.png" pushedimage="images\face_pressed.png" focusedimage="images\face.png" size="48,48" trans="true"/>
+  <String id="202" text="人脸注册" pos="0,0,500,65,550,90" font="7" color="#FFFFFF"/>
+  <Button id="2001" pos="0,0,580,10,630,60" type="push" normalimage="images\balance_normal.png" hotimage="images\balance_hover.png" pushedimage="images\balance_pressed.png" focusedimage="images\balance_normal.png" size="48,48" trans="true"/>
+  <String id="102" text="余额查询" pos="0,0,580,65,630,90" font="7" color="#FFFFFF"/>
+  <Button id="2002" pos="0,0,660,10,710,60" type="push" normalimage="images\standby_normal.png" hotimage="images\standby_hover.png" pushedimage="images\standby_pressed.png" focusedimage="images\standby_normal.png" size="48,48" trans="true"/>
+  <String id="103" text="  挂  机" pos="0,0,660,65,710,90" font="7" color="#FFFFFF"/>
+  <Button id="2003" pos="0,0,740,10,790,60" type="push" normalimage="images\sendinfo_normal.png" hotimage="images\sendinfo_hover.png" pushedimage="images\sendinfo_pressed.png" focusedimage="images\sendinfo_normal.png" size="48,48" trans="true"/>
+  <String id="104" text="呼叫网管" pos="0,0,740,65,790,90" font="7" color="#FFFFFF"/>
+  <Button id="2004" pos="0,0,820,10,870,60" type="push" normalimage="images\baoshi_normal.png" hotimage="images\baoshi_hover.png" pushedimage="images\baoshi_pressed.png" focusedimage="images\baoshi_normal.png" size="48,48" trans="true"/>
+  <String id="105" text="  包  时" pos="0,0,800,65,890,90" font="7" color="#FFFFFF"/>
+  <Button id="2005" pos="0,0,900,10,950,60" type="push" normalimage="images\logoff_normal.png" hotimage="images\logoff_hover.png" pushedimage="images\logoff_pressed.png" focusedimage="images\logoff_normal.png" size="48,48" trans="true"/>
+  <String id="106" text="  下  机" pos="0,0,900,65,950,90" font="7" color="#FFFFFF"/>
+  <Button id="2008" pos="0,0,970,40,1070,62" text="更多功能" fontnormalcolor="#FFFFFF" type="push" size="100,22" trans="true"/>
+  
+  <Edit id="2007" pos="0,0,150,96,400,115" defaulttext="输入网址">
+    <bknormalimg value="images\frameBorderEffect_normal.png" ninepart="2,2,2,2"/>
+    <bkhotimg value="images\frameBorderEffect_mouseDown.png" ninepart="2,2,2,2"/>
+  </Edit>
+
+  <Button id="2006" pos="0,0,420,94,489,116" normalimage="images\btn_normal.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" text="Go" type="push" size="69,22" trans="true"/>
+  
+  <Button text="本机充值" pos="0,0,10,100,90,120" type="radio" id="701" checkimgnormal="images\radiobtn_normal.png" checkimghot="images\radiobtn_highlight.png" checkimgtickn="images\radiobtn_tick_normal.png" checkimgtickh="images\radiobtn_tick_highlight.png" size="120,20" trans="true" checked="true" fontnormalcolor="#FFFFFF"/>
+
+  <Button text="帐号充值" pos="0,0,110,100,190,120" type="radio" id="702" checkimgnormal="images\radiobtn_normal.png" checkimghot="images\radiobtn_highlight.png" checkimgtickn="images\radiobtn_tick_normal.png" checkimgtickh="images\radiobtn_tick_highlight.png" size="100,15" trans="true" checked="false" fontnormalcolor="#FFFFFF"/>
+  <!--Edit pos="0,0,200,94,310,114" defaulttext="请输入帐号" id="703">
+    <bknormalimg value="images\frameBorderEffect_normal.png" ninepart="2,2,2,2"/>
+    <bkhotimg value="images\frameBorderEffect_mouseDown.png" ninepart="2,2,2,2"/>
+  </Edit-->
+  <Edit pos="0,0,200,95,420,125" defaulttext="请输入帐号(会员/临时)" bkcolor="#FFFFFF" fontnormalcolor="#000000" id="703" clientpos="3,3" />
+  
+  <Button text="确  定" type="push" size="100,32" id="704" pos="0,0,430,94,530,124" normalimage="images\btn_normal.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+  <String text="姓名" font="4" pos="0,0,540,100,800,125" color="#FFFFFF" id="705" />
+  <!-- hotimage="Res\Button\btn_highlight.png" -->
+  
+  <TabCtrl id="3001" trans="true" pos="0,0,550,91,993,116" fontnormalcolor="#FFFFFF">
+    <item text="新闻"/>
+    <item text="彩票"/>
+    <item text="视频"/>
+    <item text="手机App"/>
+    <!--backimage path="Res\TabCtrl\back.png" ninepart="2,2,2,2"/-->
+    <itemimage highlight="images\Hoven.png" down="images\down.png" ninepart="2,2,2,2"/>
+    <itemsize size="110,25"/>
+  </TabCtrl>
+</Window>

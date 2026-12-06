@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="400,320" clip="true" Resizing="false" bkcolor="#1E1E1E" roundcorner="20,20">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+  
+  <Image path="images\setupbk.jpg" pos="0,0,0,40,1200,900" id="10"/>
+  <String text="验证密码" font="2" color="#FFFFFF" pos="0,0,5,5,300,50" id="1"/>
+  <Button pos="1,1,39,0,0,20" type="push" id="700" normalimage="images\btn_close_normal.png" hotimage="images\btn_close_highlight.png" pushedimage="images\btn_close_down.png" focusedimage="images\btn_close_normal.png" size="39,20" trans="true"/>
+  
+  <String text="帐号:" font="3" color="#000000" pos="0,0,50,70,200,95" id="101"/>
+  <!--Edit pos="0,0,120,88,320,117" id="201">
+	<bknormalimg value="images\frameBorderEffect_normal.png" ninepart="2,2,2,2"/>
+    <bkhotimg value="images\frameBorderEffect_mouseDown.png" ninepart="2,2,2,2"/>
+  </Edit-->
+  <Edit pos="0,0,50,100,350,140" bkcolor="#dddddd" fontnormalcolor="#000000" id="201" clientpos="3,3" />
+  
+  <String text="密码:" font="3" color="#000000" pos="0,0,50,160,200,185" id="102"/>
+  <!--Edit pos="0,0,120,133,320,162" passwordchar="*" clientpos="3,3" handcur="true" id="202">
+	<bknormalimg value="images\frameBorderEffect_normal.png" ninepart="2,2,2,2"/>
+    <bkhotimg value="images\frameBorderEffect_mouseDown.png" ninepart="2,2,2,2"/>
+  </Edit-->
+  <Edit pos="0,0,50,190,350,230" bkcolor="#dddddd" fontnormalcolor="#000000" id="202" clientpos="3,3" passwordchar="*" />
+  
+  <String text="*密码不一致" font="4" color="#0000FF" pos="0,0,150,165,400,185" id="303" />
+  
+  <Button text="确  定" type="push" size="100,32" id="107" pos="0,0,80,260,180,292" normalimage="images\btn_down.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+  <Button text="取  消" type="push" size="100,32" id="108" pos="0,0,220,260,320,292" normalimage="images\btn_down.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+</Window>	

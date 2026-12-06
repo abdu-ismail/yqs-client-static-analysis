@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="500,360" clip="true" Resizing="true" bkcolor="#666666" roundcorner="4,4">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+
+  <String id="7002" text="支付宝、微信扫码开机" pos="0,0,160,230,350,275" font="3" color="#FFFFFF"/>
+  
+  <String id="7005" text="超管密码:" pos="0,0,80,297,155,322" font="3" color="#FFFFFF"/>
+  <Edit pos="0,0,160,300,330,322" passwordchar="*" id="7003">
+    <bknormalimg value="images\frameBorderEffect_normalDraw.png" ninepart="2,2,2,2"/>
+    <bkhotimg value="images\frameBorderEffect_mouseDownDraw.png" ninepart="2,2,2,2"/>
+  </Edit>
+  
+  <Button text="登  录" type="push" size="69,30" font="3" id="7004" pos="0,0,340,297,420,327" normalimage="images\btn_down.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+</Window>

@@ -8,9 +8,9 @@ Inspection date · December 6, 2026 · Vancouver
 
 ## 1. File inventory
 
-**Seen.** The inspected folder was `yqsclient`. It contained **491 files totaling 160,346,045 bytes**, including 31 EXEs, 32 DLLs, 46 XML files, 32 HTML/HTM files, and 4 PAK files. The outside file identified by name was `%USERPROFILE%\Downloads\yqsclient.7z`, **90,951,211 bytes**.
+**Seen.** The inspected payload is now in the project's [client folder](../client/). It contains **491 files totaling 160,346,045 bytes**, including 31 EXEs, 32 DLLs, 46 XML files, 32 HTML/HTM files, and 4 PAK files. The outside file identified by name was `%USERPROFILE%\Downloads\yqsclient.7z`, **90,951,211 bytes**. Artifact names in this report are relative to the client folder unless otherwise indicated.
 
-[YQS-file-inventory.csv](YQS-file-inventory.csv) records all **492** files with the full source path, size, UTC creation, modification and access timestamps, Windows attributes, SHA-256, and a purpose inference based on name and location alone. Every file in that inventory copied and hashed successfully.
+[YQS-file-inventory.csv](YQS-file-inventory.csv) records all **492** files with project-relative client paths, file sizes, original UTC creation, modification and access timestamps, Windows attributes, SHA-256, and purpose inferences based on file names and locations. The Downloads archive uses a user-profile placeholder.
 
 | Source file | Bytes | Original modification time, UTC | Name and location inference |
 |---|---:|---|---|

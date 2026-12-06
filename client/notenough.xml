@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="230,120" clip="true" bkcolor="#FFFFFF" roundcorner="0,0">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+	
+<Button pos="1,1,39,0,0,20" type="push" id="1000" normalimage="images\btn_close_normal.png" hotimage="images\btn_close_highlight.png" pushedimage="images\btn_close_down.png" focusedimage="images\btn_close_normal.png" size="39,20" trans="true"/>
+  <Image path="images\bk.jpg" pos="0,3,0,0,0,0" />
+  <String id="4002" text="余额不足" pos="0,0,80,20,155,40" font="5" color="#FFFFFF" />
+  <Image id="4001" path="images\Wechat.png" pos="0,0,70,45,102,77" />
+  <Image id="4003" path="images\Alipay.png" pos="0,0,122,45,154,77" />
+  <Button pos="0,0,64,85,167,115" text="点击扫描充值" type="push" size="103,33" id="4004" normalimage="images\btn_down.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+</Window>

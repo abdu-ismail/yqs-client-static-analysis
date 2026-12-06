@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="380,370" clip="false" Resizing="false" bkcolor="#000000" roundcorner="20,20">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+  
+	<Image path="images\userinfo.jpg" pos="0,0,0,50,1000,1000" id="10"/>
+	<String text="" font="1" color="#FFFFFF" pos="0,0,5,5,250,50" id="1001"/>
+	<String text="" font="4" color="#FFFFFF" pos="0,0,260,30,360,50" id="1000"/>
+	<Button pos="1,1,39,0,0,20" type="push" id="1002" normalimage="images\btn_close_normal.png" hotimage="images\btn_close_highlight.png" pushedimage="images\btn_close_down.png" focusedimage="images\btn_close_normal.png" size="39,20" trans="true"/>
+	
+	<String text="机器名:" font="2" color="#CCCCCC" pos="0,0,50,60,150,90" id="1003"/>
+	<String text="" font="2" color="#DDDDDD" pos="0,0,160,60,380,90" id="1004"/>
+	<String text="本机IP:" font="2" color="#CCCCCC" pos="0,0,50,90,150,120" id="1005"/>
+	<String text="" font="2" color="#DDDDDD" pos="0,0,160,90,380,120" id="1006"/>
+	
+	<String text="帐  号:" font="2" color="#CCCCCC" pos="0,0,50,130,150,160" id="1007"/>
+	<String text="" font="2" color="#DDDDDD" pos="0,0,160,130,380,160" id="1008"/>
+	<String text="登录时余额:" font="2" color="#CCCCCC" pos="0,0,50,160,150,190" id="1009"/>
+	<String text="" font="2" color="#DDDDDD" pos="0,0,160,160,380,190" id="1010"/>
+	
+	<String text="在线时间:" font="2" color="#CCCCCC" pos="0,0,50,200,150,230" id="1011"/>
+	<String text="" font="2" color="#DDDDDD" pos="0,0,160,200,380,230" id="1012"/>
+	<String text="当前费率:" font="2" color="#CCCCCC" pos="0,0,50,230,150,260" id="1013"/>
+	<String text="00.00元" font="2" color="#DDDDDD" pos="0,0,160,230,380,260" id="1014"/>
+
+	
+	<Button pos="0,0,250,310,298,358" type="push" id="1017" normalimage="images\Button\wdeposit_normal.png" hotimage="images\Button\wdeposit_hover.png" pushedimage="images\Button\wdeposit_pressed.png" focusedimage="images\Button\wdeposit_normal.png" size="48,48" trans="true"/>
+	<Button pos="0,0,320,310,368,358" type="push" id="1018" normalimage="images\Button\standby_normal.png" hotimage="images\Button\standby_hover.png" pushedimage="images\Button\standby_pressed.png" focusedimage="images\Button\standby_normal.png" size="48,48" trans="true"/>
+	<Button pos="0,0,250,310,298,358" type="push" id="1019" normalimage="images\Button\buy_normal.png" hotimage="images\Button\buy_hover.png" pushedimage="images\Button\buy_pressed.png" focusedimage="images\Button\buy_normal.png" size="48,48" trans="true"/>
+	<Button pos="0,0,320,310,368,358" type="push" id="1020" normalimage="images\Button\logoff_normal.png" hotimage="images\Button\logoff_hover.png" pushedimage="images\Button\logoff_pressed.png" focusedimage="images\Button\logoff_normal.png" size="48,48" trans="true"/>
+
+<!--
+	<Button pos="0,0,250,310,298,358" type="push" id="1017" normalimage="images\wdeposit_normal.png" hotimage="images\wdeposit_hover.png" pushedimage="images\wdeposit_pressed.png" focusedimage="images\wdeposit_normal.png" size="48,48" trans="true"/>
+	<Button pos="0,0,320,310,368,358" type="push" id="1018" normalimage="images\standby_normal.png" hotimage="images\standby_hover.png" pushedimage="images\standby_pressed.png" focusedimage="images\standby_normal.png" size="48,48" trans="true"/>
+	<Button pos="0,0,250,310,298,358" type="push" id="1019" normalimage="images\buy_normal.png" hotimage="images\buy_hover.png" pushedimage="images\buy_pressed.png" focusedimage="images\buy_normal.png" size="48,48" trans="true"/>
+	<Button pos="0,0,320,310,368,358" type="push" id="1020" normalimage="images\logoff_normal.png" hotimage="images\logoff_hover.png" pushedimage="images\logoff_pressed.png" focusedimage="images\logoff_normal.png" size="48,48" trans="true"/>
+-->
+</Window>

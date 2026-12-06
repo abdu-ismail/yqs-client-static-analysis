@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="540,530" clip="true" Resizing="false" bkcolor="#1E1E1E" roundcorner="20,20">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+  
+  <Image path="images\setupbk.jpg" pos="0,0,0,40,1000,1000" id="10"/>
+  <String text="会员注册" font="2" color="#FFFFFF" pos="0,0,5,5,300,50" id="1"/>
+  <Button pos="1,1,39,0,0,20" type="push" id="700" normalimage="images\btn_close_normal.png" hotimage="images\btn_close_highlight.png" pushedimage="images\btn_close_down.png" focusedimage="images\btn_close_normal.png" size="39,20" trans="true"/>
+  
+  <String text="帐  号：" font="3" color="#000000" pos="0,0,50,80,115,100" id="101"/>
+  <!--Edit pos="0,0,120,70,400,110" id="201">
+	<bknormalimg value="images\frameBorderEffect_normal.png" ninepart="2,2,2,2"/>
+    <bkhotimg value="images\frameBorderEffect_mouseDown.png" ninepart="2,2,2,2"/>
+  </Edit-->
+  <Edit pos="0,0,120,70,400,110" bkcolor="#dddddd" fontnormalcolor="#000000" id="201" clientpos="3,3" />
+  <String text="*最长18位字母、数字" font="6" color="#000000" pos="0,0,410,85,530,100" id="301" />
+  <String text="*最长18位字母、数字" font="6" color="#0000FF" pos="0,0,410,85,530,100" id="401" />
+  
+  <String text="密  码：" font="3" color="#000000" pos="0,0,50,140,115,160" id="102"/>
+  <!--Edit pos="0,0,120,130,400,170" passwordchar="*" clientpos="3,3" handcur="true" id="202">
+	<bknormalimg value="images\frameBorderEffect_normal.png" ninepart="2,2,2,2"/>
+    <bkhotimg value="images\frameBorderEffect_mouseDown.png" ninepart="2,2,2,2"/>
+  </Edit-->
+  <Edit pos="0,0,120,130,400,170" bkcolor="#dddddd" fontnormalcolor="#000000" passwordchar="*" id="202" clientpos="3,3" />
+  <String text="*最长18个字符" font="6" color="#000000" pos="0,0,410,145,530,160" id="302" />
+  <String text="*最长18个字符" font="6" color="#0000FF" pos="0,0,410,145,530,160" id="402" />
+  
+  <String text="确认密码：" font="3" color="#000000" pos="0,0,25,200,115,220" id="103"/>
+  <!--Edit pos="0,0,120,190,400,230" passwordchar="*" clientpos="3,3" handcur="true" id="203">
+	<bknormalimg value="images\frameBorderEffect_normal.png" ninepart="2,2,2,2"/>
+    <bkhotimg value="images\frameBorderEffect_mouseDown.png" ninepart="2,2,2,2"/>
+  </Edit-->
+  <Edit pos="0,0,120,190,400,230" bkcolor="#dddddd" fontnormalcolor="#000000" passwordchar="*" id="203" clientpos="3,3" />
+  <String text="*密码不一致" font="6" color="#000000" pos="0,0,410,205,530,220" id="303" />
+  <String text="*密码不一致" font="6" color="#0000FF" pos="0,0,410,205,530,220" id="403" />
+  
+  <String text="姓  名：" font="3" color="#000000" pos="0,0,50,260,115,280" id="104"/>
+  <!--Edit pos="0,0,120,250,400,290" id="204">
+	<bknormalimg value="images\frameBorderEffect_normal.png" ninepart="2,2,2,2"/>
+    <bkhotimg value="images\frameBorderEffect_mouseDown.png" ninepart="2,2,2,2"/>
+  </Edit-->
+  <Edit pos="0,0,120,250,400,290" bkcolor="#dddddd" fontnormalcolor="#000000" id="204" clientpos="3,3" />
+  
+  <String text="证件类别：" font="3" color="#000000" pos="0,0,25,320,115,340" id="105"/>
+  <ComBox pos="0,0,120,315,400,450" id="205" bkcolor="#dddddd" droplist="true" arrownormalimg="images\ComboBox\login_inputbtn_normal.png" arrowhotimg="images\ComboBox\login_inputbtn_highlight.png" arrowpushimg="images\ComboBox\login_inputbtn_down.png" arrowwidth="23" boxheight="50" trans="true">
+		<normalimage value="images\ComboBox\frameBorderEffect_normalDraw.png" ninepart="3,3,3,3"/>
+		<hotimage value="images\ComboBox\frameBorderEffect_mouseDownDraw.png" ninepart="3,3,3,3"/>
+		<ListBox selectimage="images\ComboBox\listitem_select.png" ninepart="3,3,3,3" framecolor="#dddddd"/>
+	</ComBox>
+	<!--ComBox pos="0,0,120,310,350,450" id="205" format="0" droplist="true" arrownormalimg="images\ComboBox\login_inputbtn_normal.png" arrowhotimg="images\ComboBox\login_inputbtn_highlight.png" arrowpushimg="images\ComboBox\login_inputbtn_down.png" arrowwidth="23" boxheight="40" textcolor="#000000" trans="true">
+		<normalimage value="images\ComboBox\edit_normal.png" ninepart="3,3,3,3"/>
+		<hotimage value="images\ComboBox\edit_hover.png" ninepart="3,3,3,3"/>
+		<ListBox selectimage="images\ComboBox\listitem_select.png" ninepart="1,1,1,1" framecolor="#C08D37"/>
+	</ComBox-->
+	
+  <String text="证件号码：" font="3" color="#000000" pos="0,0,25,380,115,400" id="106"/>
+  <!--Edit pos="0,0,120,370,400,410" id="206">
+    <bknormalimg value="images\frameBorderEffect_normal.png" ninepart="2,2,2,2"/>
+    <bkhotimg value="images\frameBorderEffect_mouseDown.png" ninepart="2,2,2,2"/>
+  </Edit-->
+  <Edit pos="0,0,120,370,400,410" bkcolor="#dddddd" fontnormalcolor="#000000" id="206" clientpos="3,3" />
+  <String text="*最长18个字符" font="6" color="#000000" pos="0,0,410,385,530,400" id="306" />
+  <String text="*最长18个字符" font="6" color="#0000FF" pos="0,0,410,385,530,400" id="406" />
+  
+  <Button text="注  册" type="push" size="100,32" id="107" pos="0,0,100,460,200,492" normalimage="images\btn_normal.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+  <Button text="取  消" type="push" size="100,32" id="108" pos="0,0,340,460,440,492" normalimage="images\btn_normal.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+</Window>	

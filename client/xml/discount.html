@@ -1,0 +1,151 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商品满减优惠活动</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Microsoft YaHei", Arial, sans-serif;
+}
+body {
+    background-color: #f5f7fa;
+    padding: 15px;
+}
+.container {
+    width: 100%;
+    max-width: 650px; /* 严格匹配MFC窗口宽度 */
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.06);
+    padding: 20px 15px;
+    overflow: hidden; /* 防止内容溢出容器 */
+}
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #f03861;
+}
+.header h1 {
+    color: #f03861;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+.header p {
+    color: #666;
+    font-size: 14px;
+}
+/* 核心：浮动布局（低版本CEF兼容） */
+.discount-list {
+    overflow: hidden; /* 清除浮动，避免容器高度塌陷 */
+    padding: 0;
+    margin: 0 -6px; /* 抵消子元素左右边距，确保居中 */
+    list-style: none;
+}
+.discount-item {
+    float: left; /* 横向排列，低版本CEF稳定支持 */
+    width: 120px; /* 固定宽度120px */
+    height: 120px; /* 固定高度120px */
+    margin: 0 6px 12px; /* 左右间距12px（6px*2），上下间距12px */
+    background: linear-gradient(135deg, #fef7fb 0%, #fcf1f7 100%);
+    border-radius: 8px;
+    padding: 12px 10px 8px; /* 减少底部内边距 */
+    text-align: center;
+    border: 1px solid #fce4ec;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-sizing: border-box; /* 确保padding/border不占用额外宽度 */
+}
+.discount-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(240,56,97,0.12);
+}
+.condition {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 3px;
+}
+.price {
+    font-size: 24px;
+    font-weight: bold;
+    color: #f03861;
+    margin: 1px 0;
+    letter-spacing: 0.5px;
+}
+.discount {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2d8cf0;
+   margin: 1px 0 0; /* 确保底部无多余间距 */
+}
+.unit {
+    font-size: 12px;
+    color: #666;
+    margin-left: 3px;
+}
+.empty-tip {
+    text-align: center;
+    padding: 30px 0;
+    color: #999;
+    font-size: 16px;
+    clear: both; /* 清除浮动，确保空提示在正确位置 */
+}
+/* 针对CEF窗口尺寸的特殊优化（兼容低版本） */
+@media (max-width: 650px) {
+    .container {
+        padding: 15px 10px;
+    }
+    .discount-list {
+        margin: 0 -5px;
+    }
+    .discount-item {
+        margin: 0 5px 10px;
+        width: calc(20% - 10px); /* 650px宽度下强制每行5个（20%*5） */
+        max-width: 120px; /* 上限不超过120px */
+        min-width: 100px; /* 下限防止过窄 */
+		padding: 10px 8px 6px; /* 适配小屏幕的内边距 */
+    }
+    .price {
+        font-size: 22px;
+    }
+    .discount {
+        font-size: 20px;
+    }
+}
+/* 小窗口适配（防止挤压） */
+@media (max-width: 500px) {
+    .discount-item {
+        width: calc(33.333% - 10px); /* 每行3个 */
+    }
+}
+@media (max-width: 350px) {
+    .discount-item {
+        width: calc(50% - 10px); /* 每行2个 */
+    }
+}
+@media (max-width: 250px) {
+    .discount-item {
+        width: 100%; /* 每行1个 */
+        margin: 0 0 10px;
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            {DISCOUNT_HEADER}
+        </div>
+        <div class="discount-list">
+            {DISCOUNT_CONTENT}
+        </div>
+    </div>
+</body>
+</html>

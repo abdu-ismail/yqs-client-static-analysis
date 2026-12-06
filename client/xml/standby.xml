@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="1920,1080" clip="true" Resizing="false" bkcolor="#000000" roundcorner="0,0">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+ 
+	<Edit pos="0,0,200,320,650,365" bkcolor="#FFFFFF" fontnormalcolor="#000000" id="1002" clientpos="3,3" passwordchar="*" />
+</Window>
