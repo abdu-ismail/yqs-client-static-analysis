@@ -1,0 +1,384 @@
+Object Report
+	Version='4.0'
+	Title='你的标题'
+	Object Font
+		Name='宋体'
+		Size=105000,0
+		Weight=400
+		Charset=134
+	End
+	Object Printer
+		Oriention=Landscape
+		LeftMargin=0.5
+		TopMargin=0.5
+		RightMargin=0.5
+		BottomMargin=0.5
+	End
+	Object DetailGrid
+		Object Recordset
+			Items Field
+				Item
+					Name='Field1'
+				End
+				Item
+					Name='Field2'
+				End
+				Item
+					Name='Field3'
+				End
+				Item
+					Name='Field4'
+				End
+				Item
+					Name='Field5'
+				End
+				Item
+					Name='Field6'
+				End
+				Item
+					Name='Field7'
+				End
+				Item
+					Name='Field8'
+				End
+				Item
+					Name='Field9'
+				End
+				Item
+					Name='Field10'
+				End
+				Item
+					Name='Field11'
+				End
+			End
+		End
+		Items Column
+			Item
+				Name='Column1'
+				Width=2.56646
+			End
+			Item
+				Name='Column2'
+				Width=3.88938
+			End
+			Item
+				Name='Column3'
+				Width=3.78354
+			End
+			Item
+				Name='Column4'
+				Width=2.11667
+			End
+			Item
+				Name='Column5'
+				Width=2.40771
+			End
+			Item
+				Name='Column6'
+				Width=1.61396
+			End
+			Item
+				Name='Column7'
+				Width=1.5875
+			End
+			Item
+				Name='Column8'
+				Width=1.61396
+			End
+			Item
+				Name='Column9'
+				Width=2.38125
+			End
+			Item
+				Name='Column10'
+				Width=4.02167
+			End
+			Item
+				Name='Column11'
+				Width=2.38125
+			End
+		End
+		Object ColumnContent
+			Height=0.608542
+			Items ColumnContentCell
+				Item
+					Column='Column1'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field1'
+				End
+				Item
+					Column='Column2'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field2'
+				End
+				Item
+					Column='Column3'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field3'
+				End
+				Item
+					Column='Column4'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field4'
+				End
+				Item
+					Column='Column5'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field5'
+				End
+				Item
+					Column='Column6'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field6'
+				End
+				Item
+					Column='Column7'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field7'
+				End
+				Item
+					Column='Column8'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field8'
+				End
+				Item
+					Column='Column9'
+					CanGrow=T
+					WordWrap=T
+					DataField='Field9'
+				End
+				Item
+					Column='Column10'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field10'
+				End
+				Item
+					Column='Column11'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					DataField='Field11'
+				End
+			End
+		End
+		Object ColumnTitle
+			Height=0.79375
+			Items ColumnTitleCell
+				Item
+					GroupTitle=F
+					Column='Column1'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					Text='Operator'
+				End
+				Item
+					GroupTitle=F
+					Column='Column2'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					Text='Start time'
+				End
+				Item
+					GroupTitle=F
+					Column='Column3'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					Text='End time'
+				End
+				Item
+					GroupTitle=F
+					Column='Column4'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='total charge'
+				End
+				Item
+					GroupTitle=F
+					Column='Column5'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='This income'
+				End
+				Item
+					GroupTitle=F
+					Column='Column6'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					Text='last shift reserved'
+				End
+				Item
+					GroupTitle=F
+					Column='Column7'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					Text='this shift reserved'
+				End
+				Item
+					GroupTitle=F
+					Column='Column8'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					Text='Hand in'
+				End
+				Item
+					GroupTitle=F
+					Column='Column9'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					Text='Next operator'
+				End
+				Item
+					GroupTitle=F
+					Column='Column10'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					Text='Remark'
+				End
+				Item
+					GroupTitle=F
+					Column='Column11'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					Text='WeChat payment'
+				End
+			End
+		End
+	End
+	Items Section
+		Item
+			Type=ReportHeader
+			Name='ReportHeader1'
+			Height=1.19063
+			Items Control
+				Item
+					Type=StaticBox
+					Name='StaticBox1'
+					Object Font
+						Name='宋体'
+						Size=142500,0
+						Bold=T
+						Charset=134
+					End
+					Center=Horizontal
+					Left=12.0385
+					Top=0.211667
+					Width=4.63021
+					Height=0.79375
+					Text='Shift record'
+				End
+			End
+		End
+	End
+End

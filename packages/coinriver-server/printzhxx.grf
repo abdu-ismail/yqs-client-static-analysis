@@ -1,0 +1,680 @@
+Object Report
+	Version='4.0'
+	Title='你的标题'
+	Object Font
+		Name='宋体'
+		Size=105000,0
+		Weight=400
+		Charset=134
+	End
+	Object Printer
+		Oriention=Landscape
+		LeftMargin=0.1
+		TopMargin=0.5
+		RightMargin=0.1
+		BottomMargin=0.5
+	End
+	Object DetailGrid
+		Object Recordset
+			Items Field
+				Item
+					Name='Field1'
+				End
+				Item
+					Name='Field2'
+				End
+				Item
+					Name='Field3'
+				End
+				Item
+					Name='Field4'
+				End
+				Item
+					Name='Field5'
+				End
+				Item
+					Name='Field6'
+				End
+				Item
+					Name='Field7'
+				End
+				Item
+					Name='Field8'
+				End
+				Item
+					Name='Field9'
+				End
+				Item
+					Name='Field10'
+				End
+				Item
+					Name='Field11'
+				End
+				Item
+					Name='Field12'
+				End
+				Item
+					Name='Field13'
+				End
+				Item
+					Name='Field14'
+				End
+				Item
+					Name='Field15'
+				End
+				Item
+					Name='Field16'
+				End
+				Item
+					Name='Field17'
+				End
+				Item
+					Name='Field18'
+				End
+				Item
+					Name='Field19'
+				End
+				Item
+					Name='Field20'
+				End
+			End
+		End
+		Items Column
+			Item
+				Name='Column1'
+				Width=1.37583
+			End
+			Item
+				Name='Column2'
+				Width=1.79917
+			End
+			Item
+				Name='Column3'
+				Width=1.40229
+			End
+			Item
+				Name='Column4'
+				Width=1.40229
+			End
+			Item
+				Name='Column5'
+				Width=1.40229
+			End
+			Item
+				Name='Column6'
+				Width=1.40229
+			End
+			Item
+				Name='Column7'
+				Width=1.40229
+			End
+			Item
+				Name='Column8'
+				Width=1.37583
+			End
+			Item
+				Name='Column9'
+				Width=1.40229
+			End
+			Item
+				Name='Column10'
+				Width=1.21708
+			End
+			Item
+				Name='Column11'
+				Width=1.40229
+			End
+			Item
+				Name='Column12'
+				Width=1.40229
+			End
+			Item
+				Name='Column13'
+				Width=1.37583
+			End
+			Item
+				Name='Column14'
+				Width=3.20146
+			End
+			Item
+				Name='Column15'
+				Width=1.21708
+			End
+			Item
+				Name='Column16'
+				Width=1.24354
+			End
+			Item
+				Name='Column17'
+				Width=1.19063
+			End
+			Item
+				Name='Column18'
+				Width=1.40229
+			End
+			Item
+				Name='Column19'
+				Width=1.56104
+			End
+			Item
+				Name='Column20'
+				Width=1.40229
+			End
+		End
+		Object ColumnContent
+			Height=0.608542
+			Items ColumnContentCell
+				Item
+					Column='Column1'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field1'
+				End
+				Item
+					Column='Column2'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field2'
+				End
+				Item
+					Column='Column3'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field3'
+				End
+				Item
+					Column='Column4'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field4'
+				End
+				Item
+					Column='Column5'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field5'
+				End
+				Item
+					Column='Column6'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field6'
+				End
+				Item
+					Column='Column7'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field7'
+				End
+				Item
+					Column='Column8'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field8'
+				End
+				Item
+					Column='Column9'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field9'
+				End
+				Item
+					Column='Column10'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field10'
+				End
+				Item
+					Column='Column11'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field11'
+				End
+				Item
+					Column='Column12'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field12'
+				End
+				Item
+					Column='Column13'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field13'
+				End
+				Item
+					Column='Column14'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field14'
+				End
+				Item
+					Column='Column15'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field15'
+				End
+				Item
+					Column='Column16'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field16'
+				End
+				Item
+					Column='Column17'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field17'
+				End
+				Item
+					Column='Column18'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field18'
+				End
+				Item
+					Column='Column19'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field19'
+				End
+				Item
+					Column='Column20'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field20'
+				End
+			End
+		End
+		Object ColumnTitle
+			Height=1.19063
+			Items ColumnTitleCell
+				Item
+					GroupTitle=F
+					Column='Column1'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='Number'
+				End
+				Item
+					GroupTitle=F
+					Column='Column2'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='Account'
+				End
+				Item
+					GroupTitle=F
+					Column='Column3'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='User type'
+				End
+				Item
+					GroupTitle=F
+					Column='Column4'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='VIP points'
+				End
+				Item
+					GroupTitle=F
+					Column='Column5'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='Name'
+				End
+				Item
+					GroupTitle=F
+					Column='Column6'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='certificate'
+				End
+				Item
+					GroupTitle=F
+					Column='Column7'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='Identification Number'
+				End
+				Item
+					GroupTitle=F
+					Column='Column8'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='balance'
+				End
+				Item
+					GroupTitle=F
+					Column='Column9'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='Actual balance'
+				End
+				Item
+					GroupTitle=F
+					Column='Column10'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='open Money'
+				End
+				Item
+					GroupTitle=F
+					Column='Column11'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='Open New Account - Bonus Gift'
+				End
+				Item
+					GroupTitle=F
+					Column='Column12'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='cumulative prepaid'
+				End
+				Item
+					GroupTitle=F
+					Column='Column13'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='cumulative top up'
+				End
+				Item
+					GroupTitle=F
+					Column='Column14'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='Account opening time'
+				End
+				Item
+					GroupTitle=F
+					Column='Column15'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='Validity'
+				End
+				Item
+					GroupTitle=F
+					Column='Column16'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='Operator'
+				End
+				Item
+					GroupTitle=F
+					Column='Column17'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='Remark'
+				End
+				Item
+					GroupTitle=F
+					Column='Column18'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='Account type'
+				End
+				Item
+					GroupTitle=F
+					Column='Column19'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='Start time the validity'
+				End
+				Item
+					GroupTitle=F
+					Column='Column20'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='End time the validity'
+				End
+			End
+		End
+	End
+	Items Section
+		Item
+			Type=ReportHeader
+			Name='ReportHeader1'
+			Height=1.19063
+			Items Control
+				Item
+					Type=StaticBox
+					Name='StaticBox1'
+					Object Font
+						Name='宋体'
+						Size=142500,0
+						Bold=T
+						Charset=134
+					End
+					Center=Horizontal
+					Left=11.3771
+					Top=0.211667
+					Width=6.72042
+					Height=0.79375
+					Text='Account information'
+				End
+			End
+		End
+	End
+End

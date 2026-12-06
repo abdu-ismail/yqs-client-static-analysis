@@ -12,6 +12,8 @@ The [first-run comparison](vm/YQS-First-Run-Comparison.md) connects the three sn
 
 The collector recorded selected processes, ports, file metadata, Windows startup entry names, services, and tasks at three moments. It did not collect packet contents, passwords, or registry value data. The public snapshots replace guest IP addresses, account identifiers, and personal paths with placeholders. The same identifier has the same placeholder across all three snapshots. Local wildcard and loopback addresses are preserved.
 
+The later [restart investigation](../YQS-Five-Minute-Restart-Investigation.md) summarizes the guest shutdown events, VMware log, incomplete boot capture, six Prefetch records, and driver query. The [driver analysis](../YQS-P2PRT-Driver-Analysis.md) records the hash that ties the recovered driver to both packages. Raw restart evidence is stored locally.
+
 ## Files and signatures
 
 - The [online-download inventory](YQS-online-download-inventory.csv) records the package-relative paths, byte sizes, and SHA-256 hashes for all 570 files reviewed in the two downloads. [Offline follow-up](../YQS-Offline-Follow-Up.md)

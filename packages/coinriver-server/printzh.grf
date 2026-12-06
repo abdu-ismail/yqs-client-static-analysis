@@ -1,0 +1,138 @@
+Object Report
+	Version='4.0'
+	Title='你的标题'
+	Object Font
+		Name='宋体'
+		Size=105000,0
+		Weight=400
+		Charset=134
+	End
+	Object Printer
+		Size=256
+		Width=12
+		Height=2.7
+		LeftMargin=0
+		TopMargin=0
+		RightMargin=0
+		BottomMargin=0
+	End
+	Object DetailGrid
+		Object Recordset
+			Items Field
+				Item
+					Name='Field1'
+				End
+				Item
+					Name='Field2'
+				End
+				Item
+					Name='Field3'
+				End
+				Item
+					Name='Field4'
+				End
+			End
+		End
+		Items Column
+			Item
+				Name='Column1'
+				Width=15.9808
+			End
+		End
+		Object ColumnContent
+			Height=2.40771
+			Items ColumnContentCell
+				Item
+					Column='Column1'
+					FreeCell=T
+					CanGrow=T
+					Items Control
+						Item
+							Type=FieldBox
+							Name='FieldBox1'
+							Left=-0.185208
+							Width=15.9808
+							Height=2.40771
+						End
+						Item
+							Type=StaticBox
+							Name='StaticBox1'
+							Left=0.423333
+							Top=0.396875
+							Width=1.79917
+							Height=0.582083
+							Text='欢迎光临'
+						End
+						Item
+							Type=StaticBox
+							Name='StaticBox2'
+							Left=0.423333
+							Top=1.00542
+							Width=1.79917
+							Height=0.582083
+							Text='您的帐号：'
+						End
+						Item
+							Type=StaticBox
+							Name='StaticBox3'
+							Left=0.423333
+							Top=1.5875
+							Width=1.79917
+							Height=0.608542
+							Text='您的密码：'
+						End
+						Item
+							Type=StaticBox
+							Name='StaticBox11'
+							Left=2.2225
+							Top=0.396875
+							Width=4.57729
+							Height=0.582083
+							Text='StaticBox11'
+							Parameter='title'
+						End
+						Item
+							Type=FieldBox
+							Name='FieldBox2'
+							Left=2.2225
+							Top=1.00542
+							Width=4.57729
+							Height=0.582083
+							DataField='Field1'
+						End
+						Item
+							Type=FieldBox
+							Name='FieldBox3'
+							Left=2.2225
+							Top=1.5875
+							Width=4.57729
+							Height=0.608542
+							DataField='Field2'
+						End
+					End
+				End
+			End
+		End
+		Object ColumnTitle
+			Height=0
+			Items ColumnTitleCell
+				Item
+					GroupTitle=F
+					Column='Column1'
+					Text='Column1'
+				End
+			End
+		End
+	End
+	Items Parameter
+		Item
+			Name='title'
+		End
+		Item
+			Name='phone'
+		End
+		Item
+			Name='time'
+		End
+	End
+End

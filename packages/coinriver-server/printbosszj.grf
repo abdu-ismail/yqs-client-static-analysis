@@ -1,0 +1,137 @@
+Object Report
+	Version='4.0'
+	Title='你的标题'
+	Object Font
+		Name='宋体'
+		Size=105000,0
+		Weight=400
+		Charset=134
+	End
+	Object Printer
+		Oriention=Landscape
+		LeftMargin=0.1
+		TopMargin=0.5
+		RightMargin=0.1
+		BottomMargin=0.5
+	End
+	Object DetailGrid
+		Object Recordset
+			Items Field
+				Item
+					Name='Field1'
+				End
+				Item
+					Name='Field2'
+				End
+			End
+		End
+		Items Column
+			Item
+				Name='Column1'
+				Width=5.58271
+			End
+			Item
+				Name='Column2'
+				Width=7.38188
+			End
+		End
+		Object ColumnContent
+			Height=0.608542
+			Items ColumnContentCell
+				Item
+					Column='Column1'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field1'
+				End
+				Item
+					Column='Column2'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field2'
+				End
+			End
+		End
+		Object ColumnTitle
+			Height=0.608542
+			Items ColumnTitleCell
+				Item
+					GroupTitle=F
+					Column='Column1'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='Operator'
+				End
+				Item
+					GroupTitle=F
+					Column='Column2'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='Total charge'
+				End
+			End
+		End
+	End
+	Items Parameter
+		Item
+			Name='rq'
+		End
+	End
+	Items Section
+		Item
+			Type=ReportHeader
+			Name='ReportHeader1'
+			Height=1.5875
+			Items Control
+				Item
+					Type=StaticBox
+					Name='StaticBox1'
+					Object Font
+						Name='宋体'
+						Size=142500,0
+						Bold=T
+						Charset=134
+					End
+					Center=Horizontal
+					Left=9.26042
+					Top=0.211667
+					Width=10.9538
+					Height=0.79375
+					Text='The boss makes a total of the charge'
+				End
+				Item
+					Type=StaticBox
+					Name='StaticBox2'
+					Left=9.39271
+					Top=1.00542
+					Width=9.18104
+					Height=0.582083
+					Text='StaticBox2'
+					Parameter='rq'
+				End
+			End
+		End
+	End
+End

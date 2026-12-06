@@ -1,5 +1,7 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 
-# Preserve the original bytes and line endings of the client payload.
+# Preserve the original bytes and line endings of the vendor files.
 client/** -text
+packages/coinriver-server/** -text
+packages/yqs-client-25.9.25.1030/** -text

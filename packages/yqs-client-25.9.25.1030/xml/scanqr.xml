@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="850,525" clip="true" Resizing="false" bkcolor="#1E1E1E" roundcorner="20,20">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+  
+  <String text="自助支付上机" font="2" color="#FFFFFF" pos="0,0,5,5,300,50" id="1"/>
+  <Button pos="1,1,39,0,0,20" type="push" id="700" normalimage="images\btn_close_normal.png" hotimage="images\btn_close_highlight.png" pushedimage="images\btn_close_down.png" focusedimage="images\btn_close_normal.png" size="39,20" trans="true"/>
+
+  <Button text="我是临时用户" pos="0,0,20,50,120,65" type="radio" id="701" checkimgnormal="images\radiobtn_normal.png" checkimghot="images\radiobtn_highlight.png" checkimgtickn="images\radiobtn_tick_normal.png" checkimgtickh="images\radiobtn_tick_highlight.png" size="120,20" trans="true" checked="false" fontnormalcolor="#FFFFFF"/>
+
+  <Button text="我是帐号用户" pos="0,0,140,50,240,65" type="radio" id="702" checkimgnormal="images\radiobtn_normal.png" checkimghot="images\radiobtn_highlight.png" checkimgtickn="images\radiobtn_tick_normal.png" checkimgtickh="images\radiobtn_tick_highlight.png" size="100,15" trans="true" checked="false" fontnormalcolor="#FFFFFF"/>
+  <Edit pos="0,0,240,44,400,71" defaulttext="请输入帐号" id="703">
+    <bknormalimg value="images\frameBorderEffect_normal.png" ninepart="2,2,2,2"/>
+    <bkhotimg value="images\frameBorderEffect_mouseDown.png" ninepart="2,2,2,2"/>
+  </Edit>
+
+  <Button text="确定" type="push" size="69,25" id="704" pos="0,0,410,45,480,70" normalimage="images\btn_down.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+  <String text="姓名" font="4" pos="0,0,500,47,720,68" color="#FFFFFF" id="705" />
+  <String text="余额" font="4" pos="0,0,380,47,720,68" color="#FFFFFF" id="706" />
+
+  <String id="7001" text="温馨提示：自助支付过程中如有问题请及时联系工作人员" pos="0,0,10,500,580,525" font="4" color="#FFFFFF"/>
+</Window>	

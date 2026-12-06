@@ -1,0 +1,215 @@
+Object Report
+	Version='4.0'
+	Title='你的标题'
+	Object Font
+		Name='宋体'
+		Size=105000,0
+		Weight=400
+		Charset=134
+	End
+	Object Printer
+		Height=29.7
+		LeftMargin=0.1
+		TopMargin=0.1
+		RightMargin=0.1
+		BottomMargin=0.1
+	End
+	Object DetailGrid
+		Object Recordset
+			Items Field
+				Item
+					Name='Field1'
+				End
+				Item
+					Name='Field2'
+				End
+				Item
+					Name='Field3'
+				End
+				Item
+					Name='Field4'
+				End
+				Item
+					Name='Field5'
+				End
+			End
+		End
+		Items Column
+			Item
+				Name='Column1'
+				Width=3.38667
+			End
+			Item
+				Name='Column2'
+				Width=3.175
+			End
+			Item
+				Name='Column3'
+				Width=4.20688
+			End
+			Item
+				Name='Column4'
+				Width=5.00063
+			End
+			Item
+				Name='Column5'
+				Width=4.20688
+			End
+		End
+		Object ColumnContent
+			Height=0.608542
+			Items ColumnContentCell
+				Item
+					Column='Column1'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field1'
+				End
+				Item
+					Column='Column2'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field2'
+				End
+				Item
+					Column='Column3'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field3'
+				End
+				Item
+					Column='Column4'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field4'
+				End
+				Item
+					Column='Column5'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					DataField='Field5'
+				End
+			End
+		End
+		Object ColumnTitle
+			Height=1.19063
+			Items ColumnTitleCell
+				Item
+					GroupTitle=F
+					Column='Column1'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='帐号'
+				End
+				Item
+					GroupTitle=F
+					Column='Column2'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='姓名'
+				End
+				Item
+					GroupTitle=F
+					Column='Column3'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='证件号码'
+				End
+				Item
+					GroupTitle=F
+					Column='Column4'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='上机时长'
+				End
+				Item
+					GroupTitle=F
+					Column='Column5'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					WordWrap=T
+					Text='上机费用'
+				End
+			End
+		End
+	End
+	Items Section
+		Item
+			Type=ReportHeader
+			Name='ReportHeader1'
+			Height=1.19063
+			Items Control
+				Item
+					Type=StaticBox
+					Name='StaticBox1'
+					Object Font
+						Name='宋体'
+						Size=142500,0
+						Bold=T
+						Charset=134
+					End
+					Center=Horizontal
+					Left=7.03792
+					Top=0.211667
+					Width=6.72042
+					Height=0.79375
+					Text='帐号总计上机时长和费用'
+				End
+			End
+		End
+	End
+End

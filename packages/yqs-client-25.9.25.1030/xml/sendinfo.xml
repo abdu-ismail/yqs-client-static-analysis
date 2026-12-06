@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="500,390" clip="true" Resizing="false" bkcolor="#1E1E1E" roundcorner="20,20">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+  
+	<Image path="images\setupbk.jpg" pos="0,0,0,40,1000,1000" id="10"/>
+	<String text="发送消息" font="2" color="#FFFFFF" pos="0,0,5,5,300,50" id="1001"/>
+	<Button pos="1,1,39,0,0,20" type="push" id="1002" normalimage="images\btn_close_normal.png" hotimage="images\btn_close_highlight.png" pushedimage="images\btn_close_down.png" focusedimage="images\btn_close_normal.png" size="39,20" trans="true"/>
+	
+	<String text="过往呼叫" font="3" color="#000000" pos="0,0,50,70,200,95" id="1003"/>
+	<ComBox pos="0,0,50,100,450,300" id="1004" bkcolor="#dddddd" droplist="true" arrownormalimg="images\ComboBox\login_inputbtn_normal.png" arrowhotimg="images\ComboBox\login_inputbtn_highlight.png" arrowpushimg="images\ComboBox\login_inputbtn_down.png" arrowwidth="23" boxheight="35" textcolor="#000000" trans="true">
+		<normalimage value="images\ComboBox\frameBorderEffect_normalDraw.png" ninepart="3,3,3,3"/>
+		<hotimage value="images\ComboBox\frameBorderEffect_mouseDownDraw.png" ninepart="3,3,3,3"/>
+		<ListBox selectimage="images\ComboBox\listitem_select.png" ninepart="3,3,3,3" framecolor="#dddddd"/>
+    </ComBox>
+	
+	<String text="呼叫内容" font="3" color="#000000" pos="0,0,50,160,200,185" id="1005"/>
+	<MulitiEdit text="" pos="0,0,50,190,450,300"  multiline="true" id="1006" bkcolor="#dddddd" fontnormalcolor="#000000" clientpos="3,3" > 
+    </MulitiEdit>
+  
+	<Button text="呼  叫" type="push" size="100,32" id="2001" pos="0,0,100,330,200,362" normalimage="images\btn_normal.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+    <Button text="取  消" type="push" size="100,32" id="2002" pos="0,0,300,330,400,362" normalimage="images\btn_normal.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+	
+</Window>

@@ -1,11 +1,17 @@
 # YQS Client and CoinRiver Server research
 
-YQS is a Windows system for running an internet café. Customers use the client to sign in, check their balance, and manage a session. Café staff use CoinRiver Server to manage accounts, prices, payments, and connected workstations. This project compares two client builds and one server download, using the packages, the vendor's 131-page manual, and three snapshots from an earlier Windows VM run.
+YQS is a Windows system for running an internet café. Customers use the client to sign in, check their balance, and manage a session. Café staff use CoinRiver Server to manage accounts, prices, payments, and connected workstations. This project compares two client builds and one server download using the program files, the vendor's 131-page manual, and evidence from a Windows 11 test VM.
+
+**The five-minute restart loop was resolved on the test VM.** Deleting the program folder left `p2prt.sys` loaded from the Windows driver directory. Both clients ship the same driver, and its code can restart Windows after a 300-second countdown. The operator confirmed the resets stopped after removal. [Investigation and recovery](analysis/YQS-Five-Minute-Restart-Investigation.md) · [Driver analysis](analysis/YQS-P2PRT-Driver-Analysis.md)
+
+> This is an independent research archive of third-party software. Both clients include a driver that can restart Windows. Use an isolated test VM you administer if you choose to run any of the files. See the [package disclaimer and inventory](packages/README.md).
 
 ## Start here
 
 | If you want to know… | Read |
 |---|---|
+| What caused the five-minute Windows restarts and how we traced it | [Restart investigation](analysis/YQS-Five-Minute-Restart-Investigation.md) and [driver analysis](analysis/YQS-P2PRT-Driver-Analysis.md) |
+| Where to find both clients and the server | [Package downloads and disclaimer](packages/README.md) |
 | What the server contains and what staff can do from it | [Server static review](analysis/YQS-Server-Static-Review.md) |
 | Which files and versions differ between the downloads | [Package comparison](analysis/YQS-Online-Download-Comparison.md) |
 | Why YQS keeps starting with Windows | [VM comparison](analysis/evidence/vm/YQS-First-Run-Comparison.md) and [startup recovery](analysis/lab/README.md#recover-if-yqs-starts-at-windows-sign-in) |
@@ -18,10 +24,10 @@ YQS is a Windows system for running an internet café. Customers use the client 
 | Package | Version evidence | Contents |
 |---|---|---|
 | Original workstation client | `yqsclient.exe` reports **26.5.8.0**. | **491 files** in the [client folder](client/). Every file matched the original 7z archive by SHA-256. [Inventory](analysis/YQS-file-inventory.csv) · [Archive manifest](analysis/YQS-archive-manifest.csv) |
-| Second workstation client | `yqsclient.exe` reports **25.9.25.1030**, an older-numbered build. | **309 files**. Of the paths shared with the original client, **174 files are identical** and **88 differ**, including the main executable and launcher. The embedded browser is identical. [Package comparison](analysis/YQS-Online-Download-Comparison.md#what-differs) |
-| CoinRiver Server | `coinserver.exe` reports **1.00**. The bundled SQL installer reports **9.00.1399.06**. | **261 files**. A 32-bit staff console, SQL Server installer, database and log files, SQL scripts, and separate workstation and device helpers. Compatibility with either client build remains unverified. [Server architecture](analysis/YQS-Server-Static-Review.md#how-the-server-is-put-together) |
+| Second workstation client | `yqsclient.exe` reports **25.9.25.1030**, an older-numbered build. | **309 files** in the [versioned client folder](packages/yqs-client-25.9.25.1030/). Of the paths shared with the original client, **174 files are identical** and **88 differ**, including the main executable and launcher. The embedded browser is identical. [Package comparison](analysis/YQS-Online-Download-Comparison.md#what-differs) |
+| CoinRiver Server | `coinserver.exe` reports **1.00**. The bundled SQL installer reports **9.00.1399.06**. | **251 of 261 reviewed files** are in the [server folder](packages/coinriver-server/). It includes the 32-bit staff console, SQL Server installer, SQL scripts, and workstation and device helpers. The original database, setup logs, and selected settings and license files were excluded. [Package contents and exclusions](packages/README.md) |
 
-The second client and server were examined without running them. The earlier VM snapshots cover the original client before launch, while it was open, and after exit. The vendor manual describes product workflows and may cover features or settings that differ between builds. [VM evidence](analysis/evidence/README.md#windows-test-machine) · [Manual summary](analysis/YQS-Customer-Guide-Summary.md)
+The package comparison uses static inspection. The earlier VM snapshots cover the original client before launch, while it was open, and after exit. The restart investigation also draws on guest boot and launch records and VMware logs. The vendor manual describes product workflows that may differ between builds. [VM evidence](analysis/evidence/README.md#windows-test-machine) · [Manual summary](analysis/YQS-Customer-Guide-Summary.md)
 
 ## How the client and server work together
 
@@ -36,6 +42,7 @@ The client is configured to use the café's front-desk server. A separate server
 
 | Finding | What we verified and why it matters |
 |---|---|
+| **Both clients ship a driver that can force a Windows restart.** | The lab copy matched the driver in both packages. Its 300-second countdown fits the restart interval seen after deleting the program folder. Windows was still loading it from the system driver directory. [Driver analysis](analysis/YQS-P2PRT-Driver-Analysis.md) |
 | **The original client set itself to start with Windows.** | Two machine-wide startup entries appeared on launch and stayed after exit. One can run even in Safe Mode. [Before-and-after evidence](analysis/evidence/vm/YQS-First-Run-Comparison.md#startup-finding) |
 | **The original client asks for administrator rights and includes old libraries.** | The signed main client and browser request administrator rights. The browser is based on a 2013-era Chromium build, and the bundled network library has published security issues. Administrator rights increase what a flaw in the app could affect. [Client findings](analysis/YQS-Security-Review.md#confirmed-and-conditional-findings) |
 | **The server ships an unsupported database installer.** | The bundled SQL Server 2005 Express installer belongs to a product whose support ended in 2016. The package also includes a .NET 2.0 installer and an Internet Explorer 8 library. Which components a deployed server actually uses remains open. [Server findings](analysis/YQS-Server-Static-Review.md#security-and-reliability-findings) |
@@ -53,5 +60,6 @@ The available evidence documents staff screen viewing and workstation management
 - [Evidence index](analysis/evidence/README.md) links all three VM snapshots, the static archive, and offline signature checks. Windows verified signatures for the original client, launcher, browser helper, and an embedded executable. The VM snapshots mask machine identifiers. [Signature notes](analysis/YQS-Security-Review.md#evidence-notes-and-next-validation)
 - [Chinese manual PDF](analysis/evidence/YQS-Customer-Guide-public.pdf) retains all 131 pages, with two passages masked. The [English translation](analysis/YQS-Customer-Guide-Translation.md) follows the original page numbers.
 - [Startup recovery](analysis/lab/README.md#recover-if-yqs-starts-at-windows-sign-in) explains how to identify the startup entries seen on the test machine. Check the executable path before changing an entry, especially on a different client build.
+- [Five-minute restart investigation](analysis/YQS-Five-Minute-Restart-Investigation.md) documents a separate driver startup entry and the operator-confirmed recovery.
 - [Local removal script](analysis/Remove-YQSClient.ps1) previews file removal by default. Its `-Quarantine` option moves matching files from the original, inventoried client package to a reversible quarantine folder.
 - [Progress log](PROGRESS.md) records the sources examined, checks completed, and questions still open.

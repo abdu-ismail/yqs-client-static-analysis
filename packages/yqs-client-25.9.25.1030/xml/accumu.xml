@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="400,260" clip="true" Resizing="false" bkcolor="#1E1E1E" roundcorner="20,20">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+  
+	<Image path="images\setupbk.jpg" pos="0,0,0,40,1000,1000" id="10"/>
+	<String text="积分" font="2" color="#FFFFFF" pos="0,0,5,5,250,50" id="1001"/>
+	<Button pos="1,1,39,0,0,20" type="push" id="1002" normalimage="images\btn_close_normal.png" hotimage="images\btn_close_highlight.png" pushedimage="images\btn_close_down.png" focusedimage="images\btn_close_normal.png" size="39,20" trans="true"/>
+
+	<String text="会员等级" font="3" color="#000000" pos="0,0,50,70,200,95" id="1003"/>
+	<Edit pos="0,0,50,100,350,140" bkcolor="#dddddd" fontnormalcolor="#000000" id="1004" clientpos="3,3" />
+	
+	<String text="当前积分" font="3" color="#000000" pos="0,0,50,160,200,185" id="1005"/>
+	<Edit pos="0,0,50,190,350,230" bkcolor="#dddddd" fontnormalcolor="#000000" id="1006" clientpos="3,3" />
+</Window>

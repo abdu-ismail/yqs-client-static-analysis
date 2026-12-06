@@ -1,0 +1,81 @@
+Object Report
+	Version='4.0'
+	Title='你的标题'
+	Object Font
+		Name='宋体'
+		Size=105000,0
+		Weight=400
+		Charset=134
+	End
+	Object Printer
+		Height=29.7
+		LeftMargin=0
+		TopMargin=0
+		RightMargin=0
+		BottomMargin=0
+	End
+	Items Parameter
+		Item
+			Name='title'
+		End
+		Item
+			Name='tip'
+		End
+	End
+	Items Section
+		Item
+			Type=ReportHeader
+			Name='ReportHeader1'
+			Height=25.4
+			Items Control
+				Item
+					Type=StaticBox
+					Name='StaticBox11'
+					Object Font
+						Name='黑体'
+						Size=142500,0
+						Bold=T
+						Charset=134
+					End
+					Center=Horizontal
+					Left=0.529167
+					Top=0.555625
+					Width=19.9496
+					Height=0.582083
+					CanGrow=T
+					WordWrap=T
+					Text='StaticBox11'
+					Parameter='title'
+				End
+				Item
+					Type=StaticBox
+					Name='StaticBox14'
+					Object Font
+						Name='黑体'
+						Size=142500,0
+						Bold=T
+						Charset=134
+					End
+					Center=Horizontal
+					Left=0.529167
+					Top=13.1498
+					Width=19.9496
+					Height=0.79375
+					CanGrow=T
+					WordWrap=T
+					Text='StaticBox14'
+					Parameter='tip'
+				End
+				Item
+					Type=PictureBox
+					Name='picCode'
+					Left=2.40771
+					Top=1.45521
+					Width=16.51
+					Height=11.4035
+					SizeMode=EnsureFullView
+				End
+			End
+		End
+	End
+End

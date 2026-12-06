@@ -1,0 +1,285 @@
+Object Report
+	Version='4.0'
+	Title='你的标题'
+	Object Font
+		Name='宋体'
+		Size=105000,0
+		Weight=400
+		Charset=134
+	End
+	Object Printer
+		LeftMargin=0.5
+		TopMargin=1.5
+		RightMargin=0.5
+		BottomMargin=1.5
+	End
+	Object DetailGrid
+		Object Recordset
+			Items Field
+				Item
+					Name='Field1'
+				End
+				Item
+					Name='Field2'
+				End
+				Item
+					Name='Field3'
+				End
+				Item
+					Name='Field4'
+				End
+				Item
+					Name='Field5'
+				End
+				Item
+					Name='Field6'
+				End
+			End
+		End
+		Items Column
+			Item
+				Name='Column1'
+				Width=3.78354
+			End
+			Item
+				Name='Column2'
+				Width=2.98979
+			End
+			Item
+				Name='Column3'
+				Width=2.98979
+			End
+			Item
+				Name='Column4'
+				Width=3.01625
+			End
+			Item
+				Name='Column5'
+				Width=2.98979
+			End
+			Item
+				Name='Column6'
+				Width=3.99521
+			End
+		End
+		Object ColumnContent
+			Height=0.608542
+			Items ColumnContentCell
+				Item
+					Column='Column1'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+					End
+					CanGrow=T
+					WordWrap=T
+					TextAlign=MiddleCenter
+					DataField='Field1'
+				End
+				Item
+					Column='Column2'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+					End
+					CanGrow=T
+					WordWrap=T
+					TextAlign=MiddleCenter
+					DataField='Field2'
+				End
+				Item
+					Column='Column3'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+					End
+					CanGrow=T
+					WordWrap=T
+					TextAlign=MiddleCenter
+					DataField='Field3'
+				End
+				Item
+					Column='Column4'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+					End
+					CanGrow=T
+					WordWrap=T
+					TextAlign=MiddleCenter
+					DataField='Field4'
+				End
+				Item
+					Column='Column5'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					TextAlign=MiddleCenter
+					DataField='Field5'
+				End
+				Item
+					Column='Column6'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+						Charset=134
+					End
+					CanGrow=T
+					WordWrap=T
+					TextAlign=MiddleCenter
+					DataField='Field6'
+				End
+			End
+		End
+		Object ColumnTitle
+			Height=0.79375
+			Items ColumnTitleCell
+				Item
+					GroupTitle=F
+					Column='Column1'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+					End
+					TextAlign=MiddleCenter
+					Text='Date'
+				End
+				Item
+					GroupTitle=F
+					Column='Column2'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+					End
+					WordWrap=T
+					TextAlign=MiddleCenter
+					Text='VIP income'
+				End
+				Item
+					GroupTitle=F
+					Column='Column3'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+					End
+					WordWrap=T
+					TextAlign=MiddleCenter
+					Text='Temporary income'
+				End
+				Item
+					GroupTitle=F
+					Column='Column4'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+					End
+					WordWrap=T
+					TextAlign=MiddleCenter
+					Text='Commodity income'
+				End
+				Item
+					GroupTitle=F
+					Column='Column5'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+					End
+					WordWrap=T
+					TextAlign=MiddleCenter
+					Text='Else income'
+				End
+				Item
+					GroupTitle=F
+					Column='Column6'
+					Object Font
+						Name='宋体'
+						Size=90000,0
+						Weight=400
+					End
+					TextAlign=MiddleCenter
+					Text='Total income'
+				End
+			End
+		End
+	End
+	Items Parameter
+		Item
+			Name='czy'
+		End
+		Item
+			Name='sj'
+		End
+	End
+	Items Section
+		Item
+			Type=ReportHeader
+			Name='ReportHeader1'
+			Height=1.40229
+			Items Control
+				Item
+					Type=StaticBox
+					Name='StaticBox1'
+					Center=Horizontal
+					Left=7.77875
+					Top=0.105833
+					Width=4.41854
+					Height=0.582083
+					Text='Detailed income'
+				End
+				Item
+					Type=StaticBox
+					Name='StaticBox2'
+					Left=0.211667
+					Top=0.79375
+					Width=2.09021
+					Height=0.396875
+					Text='Operator:'
+				End
+				Item
+					Type=StaticBox
+					Name='StaticBox3'
+					Left=2.38125
+					Top=0.79375
+					Width=6.19125
+					Height=0.396875
+					Text='StaticBox3'
+					Parameter='czy'
+				End
+				Item
+					Type=StaticBox
+					Name='StaticBox4'
+					Left=11.0331
+					Top=0.79375
+					Width=2.11667
+					Height=0.396875
+					Text='Print time:'
+				End
+				Item
+					Type=StaticBox
+					Name='StaticBox5'
+					Left=13.1233
+					Top=0.79375
+					Width=6.40292
+					Height=0.396875
+					Text='StaticBox5'
+					Parameter='sj'
+				End
+			End
+		End
+	End
+End

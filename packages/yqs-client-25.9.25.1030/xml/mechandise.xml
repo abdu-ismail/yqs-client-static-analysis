@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window size="700,850" clip="true" Resizing="false" bkcolor="#1E1E1E" roundcorner="20,20">
+  <Font name="微软雅黑" size="30" bold="true" />
+  <Font name="微软雅黑" size="20" bold="true" />
+  <Font name="微软雅黑" size="18" />
+  <Font name="微软雅黑" size="14" />
+  <Font name="微软雅黑" size="16" />
+  <Font name="微软雅黑" size="11" />
+  <Font name="微软雅黑" size="12" />
+  <Font name="微软雅黑" size="30" />
+  <Font name="微软雅黑" size="20" />
+  
+	<Image path="images\setupbk.jpg" pos="0,0,0,40,1000,1000" id="10"/>
+	<String text="购买商品" font="2" color="#FFFFFF" pos="0,0,5,5,250,50" id="1001"/>
+	<Button pos="1,1,39,0,0,20" type="push" id="1002" normalimage="images\btn_close_normal.png" hotimage="images\btn_close_highlight.png" pushedimage="images\btn_close_down.png" focusedimage="images\btn_close_normal.png" size="39,20" trans="true"/>
+	
+	<Button text="Add" type="push" size="200,30" id="1013" pos="0,0,400,900,600,930" normalimage="images\btn_normal.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+
+	<Button text="单个删除" type="push" size="100,30" id="1008" pos="0,0,520,650,620,680" normalimage="images\btn_normal.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+    <Button text="全部清空" type="push" size="100,30" id="1009" pos="0,0,520,700,620,730" normalimage="images\btn_normal.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+   
+	<Button text="帐号代扣" type="push" size="100,30" id="1010" pos="0,0,100,900,200,930" normalimage="images\btn_normal.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+    <Button text="扫码支付" type="push" size="100,30" id="1011" pos="0,0,250,900,350,930" normalimage="images\btn_normal.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+	<Button text="刷新列表" type="push" size="100,30" id="1012" pos="0,0,400,800,500,830" normalimage="images\btn_normal.png" hotimage="images\btn_highlight.png" pushedimage="images\btn_down.png" focusedimage="images\btn_focus.png" trans="true"/>
+
+</Window>

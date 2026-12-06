@@ -9,10 +9,12 @@
 /*.sqlite
 /*.sqlite3
 /YQS-Quarantine-*/
+/online-download/
 Thumbs.db
 Desktop.ini
 
 # Machine-specific inspection records and temporary copies
+/installers/p2prt.sys
 /analysis/local/
 /analysis/snapshot/
 /analysis/unpacked/

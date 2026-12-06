@@ -2,6 +2,8 @@
 
 This follow-up covers the two folder downloads under `online-download/`. I hashed all **570 files**, read the headers of **120 Windows executables and libraries**, and checked **48 text and script files**. URL searches covered executables, readable settings and scripts, and selected binary resource formats. I inspected copies on disk and did not run the programs or query the destinations found in them. [Download comparison](YQS-Online-Download-Comparison.md) · [File and hash inventory](evidence/YQS-online-download-inventory.csv)
 
+The [client restart trace](YQS-Client-Restart-Trace.md) follows the Safe Mode uninstall and forced restart code in both client builds. The [driver analysis](YQS-P2PRT-Driver-Analysis.md) traces the separate five-minute countdown, and the [VM investigation](YQS-Five-Minute-Restart-Investigation.md) records the recovery.
+
 ## Scripts and executable provenance
 
 | File | What the file shows | Why it matters |
