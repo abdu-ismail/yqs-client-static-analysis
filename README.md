@@ -1,69 +1,92 @@
-# YQS Client and CoinRiver Server research
+<h1 align="center">YQS Client &amp; CoinRiver Server</h1>
 
-YQS is a Windows system for running an internet café. Customers use the client to sign in, check their balance, and manage a session. Café staff use CoinRiver Server to manage accounts, prices, payments, and connected workstations. This project compares two client builds and one server download using the program files, the vendor's 131-page manual, and evidence from a Windows 11 test VM.
+<p align="center"><strong>An independent look at the Windows software behind an internet café.</strong></p>
 
-**The five-minute restart loop was resolved on the test VM.** Deleting the program folder left `p2prt.sys` loaded from the Windows driver directory. Both clients ship the same driver, and its code can restart Windows after a 300-second countdown. The operator confirmed the resets stopped after removal. [Investigation and recovery](analysis/YQS-Five-Minute-Restart-Investigation.md) · [Driver analysis](analysis/YQS-P2PRT-Driver-Analysis.md)
+<p align="center">
+  <a href="#what-yqs-does">What YQS does</a> ·
+  <a href="#main-findings">Findings</a> ·
+  <a href="#packages">Packages</a> ·
+  <a href="#windows-lab">Windows lab</a> ·
+  <a href="#research-library">Research library</a> ·
+  <a href="#contributing">Contributing</a>
+</p>
 
-> This is an independent research archive of third-party software. Both clients include a driver that can restart Windows. Use an isolated test VM you administer if you choose to run any of the files. See the [package disclaimer and inventory](packages/README.md).
+---
 
-## Start here
+YQS (摇钱树网吧管理软件) manages internet café computers. Customers use **YQS Client** to sign in, check their balance and manage a session. Staff use **CoinRiver Server** to handle accounts, rates, payments and workstations.
 
-| If you want to know… | Read |
-|---|---|
-| What caused the five-minute Windows restarts and how we traced it | [Restart investigation](analysis/YQS-Five-Minute-Restart-Investigation.md) and [driver analysis](analysis/YQS-P2PRT-Driver-Analysis.md) |
-| Where to find both clients and the server | [Package downloads and disclaimer](packages/README.md) |
-| What the server contains and what staff can do from it | [Server static review](analysis/YQS-Server-Static-Review.md) |
-| How CoinRiver got past the recurring database setup screen | [Working SQL setup on the Windows 11 VM](analysis/YQS-Server-SQL-Setup-Troubleshooting.md) |
-| What each CoinRiver database table holds | [English table directory and column map](analysis/coinriver-table-catalog/README.md) |
-| Which files and versions differ between the downloads | [Package comparison](analysis/YQS-Online-Download-Comparison.md) |
-| Why YQS keeps starting with Windows | [VM comparison](analysis/evidence/vm/YQS-First-Run-Comparison.md) and [startup recovery](analysis/lab/README.md#recover-if-yqs-starts-at-windows-sign-in) |
-| How a customer, cashier, or owner uses the system | [Manual summary](analysis/YQS-Customer-Guide-Summary.md) and [English translation](analysis/YQS-Customer-Guide-Translation.md) |
-| What the security findings mean | [Client security review](analysis/YQS-Security-Review.md) and [server findings](analysis/YQS-Server-Static-Review.md#security-and-reliability-findings) |
-| Which scripts run administrative tasks and what external services the files reference | [Offline follow-up](analysis/YQS-Offline-Follow-Up.md) and [download hash inventory](analysis/evidence/YQS-online-download-inventory.csv) |
+This project compares **two client builds and one server package**, translates the **131-page vendor guide**, and records what happened in a Windows 11 lab. It includes a [directory of all 130 application database tables](analysis/coinriver-table-catalog/README.md) with English descriptions and column maps.
 
-## Packages reviewed
+> **If Windows restarts about every five minutes after you delete YQS**, start with the [restart investigation and recovery](analysis/YQS-Five-Minute-Restart-Investigation.md#recovery-and-limits). On the test VM, a YQS driver remained loaded after the program folder was deleted. The operator reported that the restarts stopped after removal.
 
-| Package | Version evidence | Contents |
-|---|---|---|
-| Original workstation client | `yqsclient.exe` reports **26.5.8.0**. | **491 files** in the [client folder](client/). Every file matched the original 7z archive by SHA-256. [Inventory](analysis/YQS-file-inventory.csv) · [Archive manifest](analysis/YQS-archive-manifest.csv) |
-| Second workstation client | `yqsclient.exe` reports **25.9.25.1030**, an older-numbered build. | **309 files** in the [versioned client folder](packages/yqs-client-25.9.25.1030/). Of the paths shared with the original client, **174 files are identical** and **88 differ**, including the main executable and launcher. The embedded browser is identical. [Package comparison](analysis/YQS-Online-Download-Comparison.md#what-differs) |
-| CoinRiver Server | `coinserver.exe` reports **1.00**. The bundled SQL installer reports **9.00.1399.06**. | **251 of 261 reviewed files** are in the [server folder](packages/coinriver-server/). It includes the 32-bit staff console, SQL Server installer, SQL scripts, and workstation and device helpers. The original database, setup logs, and selected settings and license files were excluded. [Package contents and exclusions](packages/README.md) |
+## What YQS does
 
-The package comparison uses static inspection. The earlier VM snapshots cover the original client before launch, while it was open, and after exit. The restart investigation also draws on guest boot and launch records and VMware logs. The vendor manual describes product workflows that may differ between builds. [VM evidence](analysis/evidence/README.md#windows-test-machine) · [Manual summary](analysis/YQS-Customer-Guide-Summary.md)
+| Area | What the guide and files show |
+| --- | --- |
+| Customer sessions | Sign in, check time and balance, put a session on standby, change workstations, request help and check out. |
+| Front-desk billing | Create temporary or member accounts, top up balances, set rates by zone or time, and reconcile payments at shift handover. |
+| Workstation management | See which stations are online, send notices, deploy client updates and restart workstations. The guide also describes screen viewing by staff and an option for authorized interaction. |
+| Shop and reports | Manage merchandise and rentals, record inventory changes, print receipts and review sales and shift reports. |
+| Optional integrations | The manual describes QR payments, face sign-in and cloud reporting. The files also contain components for device and speaker integrations. |
 
-**CoinRiver opened on the Windows 11 lab VM** with SQL Server 2005 Express SP4, the attached `wbgl2015` database, and a 32-bit alias routing the VM's computer name to `127.0.0.1:14330`. CoinRiver's Windows Authentication branch uses the computer name, which explains why an INI edit alone did not select the named SQL instance. [Reproduction steps and evidence](analysis/YQS-Server-SQL-Setup-Troubleshooting.md)
+[Customer guide summary](analysis/YQS-Customer-Guide-Summary.md) · [English translation](analysis/YQS-Customer-Guide-Translation.md) · [Original Chinese guide, public copy](analysis/evidence/YQS-Customer-Guide-public.pdf)
 
-## How the client and server work together
+<details>
+<summary>See the CoinRiver balance top-up screen</summary>
 
-- **Customer workstation.** The client presents member sign-in, balance, session controls, purchases, and help requests. The files include Windows programs, an embedded browser, and XML layouts for customer screens. [Client static analysis](analysis/YQS-Client-Static-Analysis.md) · [Manual, pages 126–131](analysis/YQS-Customer-Guide-Translation.md#customer-workstation-client)
-- **Front desk.** The server console handles member records, rates, billing, and workstation status. The main executable imports the Visual Basic 6 runtime and references SQL Server. The package includes a database and transaction log, and the manual describes local and optional cloud backup. [Server architecture](analysis/YQS-Server-Static-Review.md#how-the-server-is-put-together) · [Manual summary](analysis/YQS-Customer-Guide-Summary.md)
-- **Staff tools.** The manual describes viewing a connected workstation's screen, turning on interaction when permitted, sending notices, restarting workstations, and deploying updates. The package includes a VNC viewer and a separate remote administration utility. The permission checks behind those features remain unverified. [Workstation actions](analysis/YQS-Server-Static-Review.md#what-staff-can-do-to-workstations)
-- **Network and devices.** Two server helpers import Windows functions for accepting network connections. MQTT components suggest optional messaging or device integrations. The files leave open which helpers start, what addresses they listen on, and how connections are authenticated. [Server architecture](analysis/YQS-Server-Static-Review.md#how-the-server-is-put-together)
+![CoinRiver balance top-up dialog with account, balance and payment fields](images/Screenshot%202026-12-06%20171234.png)
 
-The client is configured to use the café's front-desk server. A separate server installation has its own database and workstation setup. Café accounts and balances belong to the existing server's database. [Sign-in storage](analysis/YQS-Login-Storage.md) · [Café-server requests](analysis/YQS-Cafe-Server-Requests.md)
+</details>
 
-## Findings
+## Main findings
 
-| Finding | What we verified and why it matters |
-|---|---|
-| **Both clients ship a driver that can force a Windows restart.** | The lab copy matched the driver in both packages. Its 300-second countdown fits the restart interval seen after deleting the program folder. Windows was still loading it from the system driver directory. [Driver analysis](analysis/YQS-P2PRT-Driver-Analysis.md) |
-| **The original client set itself to start with Windows.** | Two machine-wide startup entries appeared on launch and stayed after exit. One can run even in Safe Mode. [Before-and-after evidence](analysis/evidence/vm/YQS-First-Run-Comparison.md#startup-finding) |
-| **The original client asks for administrator rights and includes old libraries.** | The signed main client and browser request administrator rights. The browser is based on a 2013-era Chromium build, and the bundled network library has published security issues. Administrator rights increase what a flaw in the app could affect. [Client findings](analysis/YQS-Security-Review.md#confirmed-and-conditional-findings) |
-| **The server ships an unsupported database installer.** | The bundled SQL Server 2005 Express installer belongs to a product whose support ended in 2016. The package also includes a .NET 2.0 installer and an Internet Explorer 8 library. Which components a deployed server actually uses remains open. [Server findings](analysis/YQS-Server-Static-Review.md#security-and-reliability-findings) |
-| **Several core server programs omit Windows protection flags.** | The main console and several helpers lack build flags for address randomization and marking data memory as non-executable. Windows policy may add protections at runtime. [Server findings](analysis/YQS-Server-Static-Review.md#security-and-reliability-findings) |
-| **The documentation describes a shared initial operator login.** | Two server settings files have blank login fields. The files reviewed leave open whether this release accepts a shared login on first setup. [Default sign-in check](analysis/YQS-Online-Download-Comparison.md#default-sign-in-check) |
-| **Some client web references use plain HTTP.** | The strings point to settings and QR-related features. The VM snapshots recorded brief views of local network state. Which requests were sent and whether they carried private data remain unknown. [Traffic evidence](analysis/YQS-Cafe-Server-Requests.md) |
-| **A Windows settings file appeared after the client closed.** | The VM recorded a new 19-byte `barclient.ini`. The original client contains code that saves a workstation administrator setting. The snapshot leaves the file's contents and protections unknown. [Sign-in storage](analysis/YQS-Login-Storage.md) |
-| **The server contains the date-format warning shown at startup.** | The exact warning and example are embedded in `coinserver.exe`. The example uses a numeric date and 24-hour time in the form `yyyy-MM-dd HH:mm:ss`. [Server findings](analysis/YQS-Server-Static-Review.md#security-and-reliability-findings) |
-| **A helper in both client builds has code to download an executable over plain HTTP.** | The code passes the URL to the Windows download API. The conditions that trigger it and whether the downloaded file is verified or executed remain unknown. [External references](analysis/YQS-Offline-Follow-Up.md#external-references-worth-checking) |
+| Finding | What the evidence shows |
+| --- | --- |
+| **Windows restarted every five minutes after folder deletion.** | Windows was still loading `p2prt.sys` from the system driver directory. The copy from the VM matches the driver in both client packages, and the driver's code can request a restart after 300 seconds. The operator reported that the loop ended after removal. [Investigation](analysis/YQS-Five-Minute-Restart-Investigation.md) · [Driver analysis](analysis/YQS-P2PRT-Driver-Analysis.md) |
+| **The original client set itself to start with Windows.** | Two Windows startup entries appeared during the first launch and remained after exit. One is marked to run even in Safe Mode. The five-minute restart involved a separate driver entry. [Before-and-after evidence](analysis/evidence/vm/YQS-First-Run-Comparison.md#startup-finding) · [Startup recovery](analysis/lab/README.md#recover-if-yqs-starts-at-windows-sign-in) |
+| **Core programs rely on old Windows components.** | The client requests administrator rights and includes a Chromium browser from the 2013 era. The server ships a SQL Server 2005 installer and other legacy components. Several server programs were built without standard Windows memory protections enabled in their files. [Client findings](analysis/YQS-Security-Review.md#confirmed-and-conditional-findings) · [Server findings](analysis/YQS-Server-Static-Review.md#security-and-reliability-findings) |
+| **One helper can download a program over unencrypted HTTP.** | The same helper in both client builds contains a download call. When it runs, whether it checks the downloaded file and what it does next remain open. The packages also reference external services for possible payments, settings and face processing. [Scripts and external references](analysis/YQS-Offline-Follow-Up.md#external-references-worth-checking) |
+| **Accounts and settings live in different places.** | CoinRiver stores membership, billing and operator records in its database. The manual describes an initial operator login. The client's code saves a workstation administrator setting, and a settings file appeared on the VM after exit. Its contents were outside the capture. [Sign-in storage](analysis/YQS-Login-Storage.md) · [Initial sign-in check](analysis/YQS-Online-Download-Comparison.md#default-sign-in-check) · [Account table fields](analysis/coinriver-table-catalog/README.md#customer-account-and-operator-fields) |
+| **The client packages have a server IP setting.** | Both builds contain a `ServerIP` label. The supplied copies had no saved site address that could be recovered from the available files. The lab used a private address chosen during setup. [Server address and traffic evidence](analysis/YQS-Cafe-Server-Requests.md) |
+| **Two startup prompts are documented.** | The date-format warning in the server executable shows a numeric date and a 24-hour clock. The recurring database chooser on the lab VM cleared after the database was attached and the old console was pointed at the running SQL instance. [Date-format finding](analysis/YQS-Server-Static-Review.md#security-and-reliability-findings) · [Working database setup](analysis/YQS-Server-SQL-Setup-Troubleshooting.md) |
 
-The available evidence documents staff screen viewing and workstation management. Whether a customer can view someone else's screen, bypass billing, issue arbitrary commands, or gain staff access remains unverified. In particular, finding network and program-launch functions in the same file does not establish a path between them. [Server permission questions](analysis/YQS-Server-Static-Review.md#what-further-static-evidence-could-settle)
+**What remains open.** The files show staff management features and possible connections. The checks have yet to establish whether a customer can perform staff actions, what the optional services actually send, or how every client/server version combination behaves. [Permissions review](analysis/YQS-Server-Static-Review.md#what-further-static-evidence-could-settle) · [Defensive patch plan](analysis/YQS-Security-Review.md#confirmed-and-conditional-findings)
 
-## Evidence and recovery
+## Packages
 
-- [Evidence index](analysis/evidence/README.md) links all three VM snapshots, the static archive, and offline signature checks. Windows verified signatures for the original client, launcher, browser helper, and an embedded executable. The VM snapshots mask machine identifiers. [Signature notes](analysis/YQS-Security-Review.md#evidence-notes-and-next-validation)
-- [Chinese manual PDF](analysis/evidence/YQS-Customer-Guide-public.pdf) retains all 131 pages, with two passages masked. The [English translation](analysis/YQS-Customer-Guide-Translation.md) follows the original page numbers.
-- [Startup recovery](analysis/lab/README.md#recover-if-yqs-starts-at-windows-sign-in) explains how to identify the startup entries seen on the test machine. Check the executable path before changing an entry, especially on a different client build.
-- [Five-minute restart investigation](analysis/YQS-Five-Minute-Restart-Investigation.md) documents a separate driver startup entry and the operator-confirmed recovery.
-- [Local removal script](analysis/Remove-YQSClient.ps1) previews file removal by default. Its `-Quarantine` option moves matching files from the original, inventoried client package to a reversible quarantine folder.
-- [Progress log](PROGRESS.md) records the sources examined, checks completed, and questions still open.
+| Package | What is included |
+| --- | --- |
+| [YQS Client 26.5.8.0](client/) | **491 files**, matched byte for byte against the original 7z archive. This is the client used in the first-run VM snapshots. |
+| [YQS Client 25.9.25.1030](packages/yqs-client-25.9.25.1030/) | **309 files** from the second download. The main program and launcher differ from 26.5.8.0, and the embedded browser matches. |
+| [CoinRiver Server](packages/coinriver-server/) | **251 of 261 reviewed files**, including the staff console, installer components, SQL scripts and workstation helpers. The identity of the 10 excluded files, including the original database and some settings, is in the package index. |
+
+[Package index and disclaimer](packages/README.md) · [Version comparison](analysis/YQS-Online-Download-Comparison.md) · [Original client archive hashes](analysis/YQS-archive-manifest.csv) · [Second client and server inventory](analysis/evidence/YQS-online-download-inventory.csv)
+
+## Windows lab
+
+The lab operator reported a working CoinRiver console and a second VM connected as a client. The exact client build used for that pairing was not recorded. Use disposable Windows VMs you administer, take snapshots and connect them on a private network.
+
+1. **Start the server.** The working lab used SQL Server 2005 Express SP4 with the `wbgl2015` database attached. A local connection setting routed the old console to the SQL instance on the same VM. The original database files are outside the published package. [Working setup and troubleshooting](analysis/YQS-Server-SQL-Setup-Troubleshooting.md)
+2. **Connect a client.** Put both VMs on the same private VMware LAN segment. The lab used `192.168.77.20` for CoinRiver and `192.168.77.10` for the workstation. Set CoinRiver's LAN address and enter the server IP in the client's **Advanced Settings**, then check the workstation list. The run sheet explains the client administrator sign-in and a test notice. [Two-VM pairing](analysis/lab/README.md#pair-a-client-vm-with-coinriver)
+3. **Collect evidence.** Use the state collector for before-and-after observations and Wireshark on the lab adapter for traffic. The guide includes filters for the client/server pair and how to match connections to a Windows process. [VM run sheet](analysis/lab/README.md) · [Wireshark filters](analysis/lab/README.md#wireshark-inside-the-guest)
+4. **Recover the VM if needed.** The [startup notes](analysis/lab/README.md#recover-if-yqs-starts-at-windows-sign-in) cover automatic launch. The [restart investigation](analysis/YQS-Five-Minute-Restart-Investigation.md#recovery-and-limits) covers the separate driver problem. The [PowerShell removal helper](analysis/Remove-YQSClient.ps1) previews matching client files by default and can move them to a reversible quarantine.
+
+## Research library
+
+| Topic | Where to look |
+| --- | --- |
+| **What the software is made of** | The client includes Windows programs, an embedded browser and screen layouts stored in XML files. CoinRiver uses a Visual Basic 6 console and a SQL Server database. [Client files](analysis/YQS-Client-Static-Analysis.md) · [Server components](analysis/YQS-Server-Static-Review.md) · [File inventory](analysis/YQS-file-inventory.csv) |
+| **What the database stores** | [All 130 table descriptions and column maps](analysis/coinriver-table-catalog/README.md). The catalog draws 85 table layouts from the database and reconstructs 45 from SQL embedded in the programs. |
+| **Restart and recovery evidence** | [Five-minute restart investigation](analysis/YQS-Five-Minute-Restart-Investigation.md) · [Client restart and Safe Mode analysis](analysis/YQS-Client-Restart-Trace.md) · [Driver analysis](analysis/YQS-P2PRT-Driver-Analysis.md) |
+| **Traffic, scripts and permissions** | [What the client files suggest about server requests](analysis/YQS-Cafe-Server-Requests.md) · [Script and external-service review](analysis/YQS-Offline-Follow-Up.md) · [Client security review and patch plan](analysis/YQS-Security-Review.md) |
+| **Raw material behind the reports** | [Evidence index](analysis/evidence/README.md) · [Three VM snapshots](analysis/evidence/README.md#windows-test-machine) · [Signature checks and static evidence archive](analysis/evidence/README.md#files-and-signatures) · [Progress log](PROGRESS.md) |
+
+The public evidence contains the vendor guide with two passages masked, offline signature checks and VM snapshots with machine-specific details masked. The reports identify which findings came from files on disk, the manual or an actual lab run.
+
+## Contributing
+
+[Open an issue](https://github.com/abdu-ismail/yqs-client-static-analysis/issues/new) with the build, Windows version, what you observed and the file or log that supports it. Remove account details, private paths and credentials from screenshots and logs before posting.
+
+## Third-party software
+
+This is an independent research archive. YQS and CoinRiver belong to their respective publishers, and the archived files are provided as-is. See the [package disclaimer](packages/README.md) before running any of the software.

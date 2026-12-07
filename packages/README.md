@@ -8,7 +8,7 @@
 | [YQS Client 25.9.25.1030](yqs-client-25.9.25.1030/) | 309 | `yqsclient.exe` file version. The folder contains the whole inventoried download. |
 | [CoinRiver Server](coinriver-server/) | 251 | `coinserver.exe` reports `1.00`. The SQL Server installer reports `9.00.1399.06`. The folder includes the console, helpers, resources, installer components, and SQL scripts. |
 
-SHA-256 hashes and byte counts for the second client and server are in the [download inventory](../analysis/evidence/YQS-online-download-inventory.csv). Every published package file was checked against its inventory. The server's 10 excluded files are listed below. Setting up a working server may require a clean database and fresh configuration. Compatibility with either client remains unverified.
+SHA-256 hashes and byte counts for the second client and server are in the [download inventory](../analysis/evidence/YQS-online-download-inventory.csv). Every published package file was checked against its inventory. The server's 10 excluded files are listed below. Setting up a working server may require a clean database and fresh configuration. The operator reported [a working two-VM setup](../analysis/lab/README.md#pair-a-client-vm-with-coinriver). Compatibility of each archived build with a fresh server install remains unverified.
 
 | Excluded server files | Basis |
 |---|---|

@@ -6,6 +6,8 @@ Static product analysis of `yqsclient.exe` **26.5.8.0** and companion files. Eac
 
 `yqsclient.exe` contains a `ServerIP` setting, Windows socket imports for connecting, sending, and receiving, and a group of account, workstation, and billing labels. It also imports browser and URL transfer functions. These are independent clues that the client can use a configured local server and make separate web requests. The downloaded archive contains neither a deployed `barclient.ini` nor a café-server address. Sources · `yqsclient.exe` decompressed import table and settings strings, `yqsclient.7z` member list.
 
+The `ServerIP` label is visible in the unpacked 26.5.8.0 `yqsclient.exe` at file offset `0xE9110` and the 25.9.25.1030 `yqsclient.exe` at `0x11EA9E`. An ASCII and UTF-16LE scan found no literal private IPv4 address in either inspected executable. The supplied client folders contain no deployed `barclient.ini`. The [VM after-exit snapshot](evidence/vm/yqs-after-exit-20261206T100941Z-3e0dd39e.json) records `C:\Windows\barclient.ini` by path and size only. These artifacts do not identify a previously configured server address. The [lab address](lab/README.md#pair-a-client-vm-with-coinriver) was chosen during the separate two-VM setup.
+
 ## Activity indicated by the client files
 
 | Possible activity | File evidence | What the evidence supports |

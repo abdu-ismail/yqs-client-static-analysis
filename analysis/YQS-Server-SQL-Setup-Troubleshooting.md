@@ -56,7 +56,7 @@ Start with the original CoinRiver server download and a running `MSSQL$SQLEXPRES
 
 `coinserver.exe` was 33,447,936 bytes. The SHA-256 of the inspected copy is `51428f5aceefc5d159ea1cc9aa9fc0f5e06f857b740e3d8cec8e8b18b608f1e7`. Its Windows Authentication branch starts at preferred image address `0x1021029` and calls the computer-name routine at `0x10434A0`. [Download inventory](evidence/YQS-online-download-inventory.csv)
 
-The successful run confirms that this console opened on the lab VM with the configuration above. Pairing either YQS client with this server, a clean install from the public archive, and support for newer SQL Server versions remain unverified.
+The successful run confirms that this console opened on the lab VM with the configuration above. The operator later reported a [successful connection from a separate client VM](lab/README.md#pair-a-client-vm-with-coinriver). The exact client build used for that pairing, a clean install from the public archive, and support for newer SQL Server versions remain unverified.
 
 ## SQL administrator access on the lab VM
 
