@@ -1,6 +1,6 @@
 # YQS Client analysis progress
 
-Last updated December 6, 2026.
+Last updated December 7, 2026.
 
 ## Completed
 
@@ -26,6 +26,8 @@ Last updated December 6, 2026.
 | VM restart investigation | Compared Windows and VMware logs, recovered the boot capture, and read six Prefetch files. Guest queries confirmed a system-start driver survived folder deletion. The operator reported that the resets stopped after removal. [Investigation and recovery](analysis/YQS-Five-Minute-Restart-Investigation.md) |
 | Package archive | Organized the existing 491-file client, the additional 309-file client, and 251 server files under an indexed package listing with a disclaimer. Checked the published copies against the source inventories and listed 10 server file exclusions. [Package index](packages/README.md) |
 | CoinRiver SQL setup | Attached `wbgl2015` on the lab VM's SQL Server 2005 SP4 instance and restored database access. Traced Windows Authentication to the bare computer name, verified the 32-bit alias through `127.0.0.1:14330`, and received confirmation that the operator reached the console. [Working setup and evidence](analysis/YQS-Server-SQL-Setup-Troubleshooting.md) |
+| CoinRiver table directory | Matched all 130 visible application tables. Read 85 table schemas from the original database catalog and reconstructed the other 45 from application SQL. Recorded 860 base columns and 27 schema-change references, with confidence labels on table purposes. [English table and column maps](analysis/coinriver-table-catalog/README.md) |
+| CoinRiver account and installer findings | Recorded the lab operator row and its permission and status codes, checked customer account field types, and verified the bundled SQL helper's authentication and network setup flags. Credential validity and the operator code-to-role mapping remain unverified. [Account fields](analysis/coinriver-table-catalog/README.md#customer-account-and-operator-fields) · [Server findings](analysis/YQS-Server-Static-Review.md#security-and-reliability-findings) |
 
 The reports use project-relative file references where possible. The [published evidence](analysis/evidence/) includes the static inspection records, a redacted copy of the vendor manual, the three VM snapshots with machine-specific details masked, and the offline signature checks.
 

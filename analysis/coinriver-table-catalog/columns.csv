@@ -1,0 +1,888 @@
+﻿table,column,sql_type,schema_evidence,source
+appglyfy,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+appglyfy,zh,varchar(20),Application CREATE,coinserver.exe @ 0x1B9764
+appglyfy,fy,money,Application CREATE,coinserver.exe @ 0x1BA064
+appglyfy,lb,int,Application CREATE,coinserver.exe @ 0x1B9334
+appglyfy,czydh,varchar(16),Application CREATE,coinserver.exe @ 0x1BA43C
+appglyfy,sj,datetime,Application CREATE,coinserver.exe @ 0x1BA478
+bdsjch,ch,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x34C"
+bdsjch,zh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x388"
+bfgq,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+bfgq,gsm,varchar(50),Application CREATE,coinserver.exe @ 0x1BB900
+bfgq,gqm,varchar(50),Application CREATE,coinserver.exe @ 0x1BB940
+bfgq,hz,varchar(20),Application CREATE,coinserver.exe @ 0x1BB184
+bfgq,jqm,varchar(20),Application CREATE,coinserver.exe @ 0x1BB78C
+bgbkhjcx,jcm,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x3C4"
+bgbkhjcx,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x404"
+bgbkhjcx,sj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x448"
+bscdzh,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+bscdzh,zh,varchar(20),Application CREATE,coinserver.exe @ 0x1B9764
+bscdzh,qydm,varchar(50),Application CREATE,coinserver.exe @ 0x1BADA8
+bscdzh,fy,money,Application CREATE,coinserver.exe @ 0x1BA064
+bscdzh,kssj,datetime,Application CREATE,coinserver.exe @ 0x1BADE4
+bscdzh,jssj,datetime,Application CREATE,coinserver.exe @ 0x1BAE18
+bscdzh,sj,datetime,Application CREATE,coinserver.exe @ 0x1BAC3C
+bscdzh,czydh,varchar(16),Application CREATE,coinserver.exe @ 0x1BAE4C
+bsdl,zh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x484"
+bsdl,fy,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x4C0"
+bsdl,qydm,varchar(2),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x4FC"
+bsdl,qydm,varchar(20),Application ALTER COLUMN,coinserver.exe @ 0x1B8840
+bsxj,zh,varchar(20),Application CREATE,coinserver.exe @ 0x1B9764
+bsxj,fy,money,Application CREATE,coinserver.exe @ 0x1BA064
+bsxj,kssj,datetime,Application CREATE,coinserver.exe @ 0x1BA094
+bsxj,jssj,datetime,Application CREATE,coinserver.exe @ 0x1BA0C8
+buka,xh,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x53C"
+buka,ykh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x588"
+buka,xkh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x5C8"
+buka,fy,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x608"
+buka,sj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x644"
+buka,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x680"
+bysz,bybh,varchar(10),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x6C4"
+bysz,bygs,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x704"
+bysz,xssc,float,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x744"
+bysz,byfy,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x784"
+bysz,byfs,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x7C4"
+bysz,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x804"
+cjjl,jpmc,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x848"
+cjjl,lb,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x888"
+cjjl,sj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x8C4"
+cjjl,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x900"
+cjjl,bz,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x944"
+cjjp,jpmc,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x980"
+cjjp,lb,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x9C0"
+cjjp,gs,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0x9FC"
+ckdxwz,ckhight,float,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xA38"
+ckdxwz,ckwidth,float,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xA80"
+ckdxwz,ckleft,float,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xAC8"
+ckdxwz,cktop,float,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xB0C"
+ckdxwz,ckstate,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xB50"
+csfd,bh,varchar(10),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xB98"
+csfd,ip,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xBD4"
+csffy,bh,varchar(10),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xC10"
+csffy,zh,varchar(30),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xC4C"
+csffy,khe,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xC88"
+csffy,zse,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xCC8"
+csffy,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xD08"
+csffy,sj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xD4C"
+csffy,lb,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xD88"
+czkcz,kh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xDC4"
+czkcz,zh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xE00"
+czkcz,cze,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xE3C"
+czkcz,jg,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xE7C"
+czkcz,czsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xEB8"
+czkcz,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 23, record 0xEF8"
+czkh,kh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 74, record 0x1EC8"
+czkh,kl,varchar(32),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0xEF8"
+czkh,cze,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0xF34"
+czkh,jg,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0xF74"
+czkh,zt,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0xFB0"
+czkh,khsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0xFEC"
+czkh,cssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x102C"
+czkh,khczy,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x106C"
+czkh,csczy,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x10B0"
+czkh,cssy,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x10F4"
+czkh,sysj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1134"
+czkh,syzh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1174"
+czkxsmx,kh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x11B4"
+czkxsmx,lx,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x11F0"
+czkxsmx,cze,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x122C"
+czkxsmx,jg,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x126C"
+czkxsmx,sj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x12A8"
+czkxsmx,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x12E4"
+czmx,bh,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1328"
+czmx,ph,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1374"
+czmx,yhbh,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x13B0"
+czmx,djdm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x13F0"
+czmx,zh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1430"
+czmx,xm,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x146C"
+czmx,bccz,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x14A8"
+czmx,bczs,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x14E8"
+czmx,czsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1528"
+czmx,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1568"
+czmx,jqm,varchar(30),Application ADD,coinserver.exe @ 0x1B8C60
+czyqx,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x15AC"
+czyqx,xm,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x15F0"
+czyqx,mm,varchar(32),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x162C"
+czyqx,qx,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1668"
+czyqx,zx,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x16A4"
+czyqx,kssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x16E0"
+czyrz,xh,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1720"
+czyrz,zh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x176C"
+czyrz,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x17A8"
+czyrz,sj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x17EC"
+czyrz,bz,varchar(500),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1828"
+czysjch,sjch,varchar(50),Application CREATE,coinserver.exe @ 0x1B9AB8
+czysjch,zt,int,Application CREATE,coinserver.exe @ 0x1B9548
+czysjch,czy,varchar(16),Application CREATE,coinserver.exe @ 0x1B9AF8
+czysjch,token,varchar(50),Application CREATE,coinserver.exe @ 0x1B9B68
+czysjch,czy,varchar(16),Application ADD,coinserver.exe @ 0x1B9BD8
+czysjch,token,varchar(50),Application ADD,coinserver.exe @ 0x1B9BD8
+dksb,sbm,varchar(50),Application CREATE,coinserver.exe @ 0x1BE28C
+dksb,sbip,varchar(50),Application CREATE,coinserver.exe @ 0x1BE0EC
+dksb,kgs,int,Application CREATE,coinserver.exe @ 0x1BE2C8
+dqczy,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1864"
+dyjbxx,xx,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x18A8"
+dyjbxx,xs,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x18E4"
+dyxx,xx,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1920"
+dyxx,xs,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x195C"
+fjfjl,zh,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1998"
+fjfjl,mc,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x19D4"
+fjfjl,jg,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1A10"
+fjfjl,sl,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1A4C"
+fjfjl,hj,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1A88"
+fjfjl,sj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1AC4"
+fjfjl,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1B00"
+flsz,qydm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1B44"
+flsz,djdm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1B84"
+flsz,mc,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1BC4"
+flsz,xq,varchar(10),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1C00"
+flsz,kssj,varchar(10),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1C3C"
+flsz,jssj,varchar(10),Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1C7C"
+flsz,kssy,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1CBC"
+flsz,jssy,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1CFC"
+flsz,dj,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1D3C"
+flsz,dw,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1D78"
+flsz,bsd,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1DB4"
+flsz,gxsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 28, record 0x1DF4"
+flsz,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x60"
+fqip,mc,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0xA4"
+fqip,ip,varchar(32),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0xE0"
+fqmc,mc,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0xFB4"
+fqmc,baojian,int,Application ADD,coinserver.exe @ 0x1B8B60
+fqqbj,djdm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0xFF0"
+fqqbj,fq,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1030"
+fqqbj,qbj,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x106C"
+fqszl,oid,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x10AC"
+fqszl,fqmc,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x10EC"
+fqszl,rq,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x112C"
+fqszl,h1,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1168"
+fqszl,h2,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x11A4"
+fqszl,h3,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x11E0"
+fqszl,h4,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x121C"
+fqszl,h5,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1258"
+fqszl,h6,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1294"
+fqszl,h7,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x12D0"
+fqszl,h8,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x130C"
+fqszl,h9,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1348"
+fqszl,h10,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1384"
+fqszl,h11,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x13C4"
+fqszl,h12,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1404"
+fqszl,h13,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1444"
+fqszl,h14,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1484"
+fqszl,h15,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x14C4"
+fqszl,h16,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1504"
+fqszl,h17,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1544"
+fqszl,h18,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1584"
+fqszl,h19,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x15C4"
+fqszl,h20,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1604"
+fqszl,h21,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1644"
+fqszl,h22,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1684"
+fqszl,h23,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x16C4"
+fqszl,h24,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1704"
+fqzxsf,fqmc,varchar(50),Application CREATE,coinserver.exe @ 0x1BA9E8
+fqzxsf,yhlx,int,Application CREATE,coinserver.exe @ 0x1BAA28
+fqzxsf,zxsf,money,Application CREATE,coinserver.exe @ 0x1BAA58
+fwdipdk,oid,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1744"
+fwdipdk,nwip,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1784"
+fwdipdk,nwport,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x17C4"
+fwdipdk,wwip,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1808"
+fwdipdk,wwport,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1848"
+gbkhjcx,jcm,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x188C"
+gbkhjcx,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x18CC"
+gbkhjcx,sj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1910"
+ghczy,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x194C"
+ghczy,zcd,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1990"
+ghczy,ccd,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x19D0"
+ghczy,xs,int,Application ADD,coinserver.exe @ 0x1B8988
+gjhy,hymc,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1A10"
+gjhy,jf,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1A50"
+gjhy,sjzs,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1A8C"
+gjhy,zk,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1ACC"
+gjhy,zkl,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1B08"
+gjhyzs,lb,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1B48"
+gjhyzs,cz,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1B84"
+gjhyzs,zs,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1BC0"
+gjhyzs,yxx,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1BFC"
+gqlb,gsm,varchar(50),Application CREATE,coinserver.exe @ 0x1BB714
+gqlb,gqm,varchar(50),Application CREATE,coinserver.exe @ 0x1BB750
+gqlb,hz,varchar(20),Application CREATE,coinserver.exe @ 0x1BB184
+gqlb,zt,money,Application CREATE,coinserver.exe @ 0x1BB1C4
+gszjm,gsm,varchar(50),Application CREATE,coinserver.exe @ 0x1BB528
+guajizh,zh,varchar(20),Application CREATE,coinserver.exe @ 0x1B8F6C
+guajizh,gjmm,varchar(200),Application CREATE,coinserver.exe @ 0x1B8FA8
+guajizh,gjts,varchar(240),Application CREATE,coinserver.exe @ 0x1B8D60
+guajizh,gjsj,datetime,Application CREATE,coinserver.exe @ 0x1B8DA0
+gyssz,gysmc,varchar(100),Application CREATE,coinserver.exe @ 0x1BBAEC
+gyssz,lxdh,varchar(50),Application CREATE,coinserver.exe @ 0x1BBB30
+gyssz,lxr,varchar(100),Application CREATE,coinserver.exe @ 0x1BB564
+gyssz,lxdz,varchar(100),Application CREATE,coinserver.exe @ 0x1BBBA0
+gyssz,bz,varchar(100),Application CREATE,coinserver.exe @ 0x1BBBE4
+huanji,khzjm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1C3C"
+huanji,yzjm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1C80"
+huanji,mdzjm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1CC0"
+huanji,yj,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1D04"
+huanji,khsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1D40"
+huanji,jzsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1D80"
+huanji,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1DC0"
+hybsks,zh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 30, record 0x1E04"
+hybsks,kssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x60"
+hybssc,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+hybssc,zh,varchar(20),Application CREATE,coinserver.exe @ 0x1B8F6C
+hybssc,sc,int,Application CREATE,coinserver.exe @ 0x1BA620
+hybssc,jssj,datetime,Application CREATE,coinserver.exe @ 0x1BA64C
+hydkjz,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+hydkjz,tzm,varchar(50),Application CREATE,coinserver.exe @ 0x1BE848
+hydkjz,hyzh,varchar(50),Application CREATE,coinserver.exe @ 0x1BE888
+hydkjz,dkje,money,Application CREATE,coinserver.exe @ 0x1BE6D4
+hydkjz,sj,datetime,Application CREATE,coinserver.exe @ 0x1BE4E0
+hydkjz,czydh,varchar(16),Application CREATE,coinserver.exe @ 0x1BE2F4
+hysjjl,zh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0xA0"
+hysjjl,jf,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0xDC"
+hysjjl,zs,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0xFB0"
+hysjjl,bz,varchar(30),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0xFEC"
+hysjjl,sj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1028"
+hysjjl,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1064"
+hyxxjl,xh,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x10A8"
+hyxxjl,zh,varchar(18),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x10F4"
+hyxxjl,zjm,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1130"
+hyxxjl,kssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1170"
+hyxxjl,dlsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x11B0"
+hyxxjl,jssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x11F0"
+hyxxjl,js,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1230"
+hyxxjl,fy,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x126C"
+hyxxjl,dj,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x12A8"
+hyxxjl,dw,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x12E4"
+hyxxjl,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1320"
+hyzjfy,zh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1364"
+hyzjfy,kssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x13A0"
+hyzjfy,jssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x13E0"
+hyzjfy,fy,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1420"
+hyzjfy,jz,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x145C"
+hyzzmx,szh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1498"
+hyzzmx,dzh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x14D8"
+hyzzmx,je,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1518"
+hyzzmx,zzsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1554"
+hyzzmx,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1594"
+hyzzmx,lb,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x15D8"
+jfdhbz,jf,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1614"
+jfdhbz,je,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1650"
+jfdhbz,wp,varchar(100),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x168C"
+jfdhbz,lb,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x16C8"
+jfdhjl,zh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1704"
+jfdhjl,jf,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1740"
+jfdhjl,je,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x177C"
+jfdhjl,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x17B8"
+jfdhjl,sj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x17FC"
+jfdhjl,bz,varchar(200),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1838"
+jfdhjl,lb,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1874"
+jffbsz,lb,int,Application CREATE,coinserver.exe @ 0x1B9334
+jffbsz,rq,varchar(50),Application CREATE,coinserver.exe @ 0x1B9360
+jffbsz,bs,int,Application CREATE,coinserver.exe @ 0x1B9398
+jjdj,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x18B0"
+jjdj,jjsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x18F4"
+jjdj,scsr,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1934"
+jykhjcx,jcm,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1974"
+jykhjcx,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x19B4"
+jykhjcx,sj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x19F8"
+kafei,fy,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1A34"
+khdxx,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+khdxx,jqm,varchar(40),Application CREATE,coinserver.exe @ 0x1BF398
+khdxx,sj,datetime,Application CREATE,coinserver.exe @ 0x1B98F8
+khdxx,lb,int,Application CREATE,coinserver.exe @ 0x1BF3D4
+khdxx,nr,varchar(200),Application CREATE,coinserver.exe @ 0x1BF400
+khdyjxx,jqm,varchar(200),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1A70"
+khdyjxx,cpu,varchar(200),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1AB0"
+khdyjxx,nc,varchar(200),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1AF0"
+khdyjxx,yp,varchar(200),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1B2C"
+khdyjxx,xk,varchar(200),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1B68"
+khdyjxx,xsq,varchar(200),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1BA4"
+khdyjxx,wk,varchar(200),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1BE4"
+khdyjxx,sk,varchar(200),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1C20"
+khdyjxx,jp,varchar(200),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1C5C"
+khdyjxx,sb,varchar(200),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1C98"
+khdyjxx,sxt,varchar(200),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1CD4"
+khjtx,zjm,varchar(50),Application CREATE,coinserver.exe @ 0x1B950C
+khjtx,zt,int,Application CREATE,coinserver.exe @ 0x1B9548
+khjtx,bz,varchar(200),Application CREATE,coinserver.exe @ 0x1B9578
+khjxgmm,zh,varchar(20),Application CREATE,coinserver.exe @ 0x1BC0DC
+khjxgmm,cs,int,Application CREATE,coinserver.exe @ 0x1BBF2C
+khjxgmm,sj,datetime,Application CREATE,coinserver.exe @ 0x1BC144
+khzj,zjm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1D14"
+khzj,zjip,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1D54"
+khzj,zjx,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1D94"
+khzj,zjy,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1DD4"
+khzj,bz,varchar(100),Template catalog,"wbgl2015_Data.MDF syscolumns page 33, record 0x1E14"
+khzj,mac,varchar(30),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x60"
+khzj,tblx,int,Application ADD,coinserver.exe @ 0x1BDD18
+khzj,msbh,varchar(50),Application ADD,coinserver.exe @ 0x1BEB34
+khzj,fjzt,int,Application ADD,coinserver.exe @ 0x1BEB90
+kjaj,xh,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0xA0"
+kjaj,aj,varchar(2),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0xDC"
+kjaj,kcode,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0xFB0"
+kjaj,zt,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0xFF4"
+kqhjsf,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+kqhjsf,zh,varchar(20),Application CREATE,coinserver.exe @ 0x1B9764
+kqhjsf,djdm,varchar(20),Application CREATE,coinserver.exe @ 0x1BABC8
+kqhjsf,fy,money,Application CREATE,coinserver.exe @ 0x1BA064
+kqhjsf,zjm,varchar(20),Application CREATE,coinserver.exe @ 0x1BAC04
+kqhjsf,czydh,varchar(16),Application CREATE,coinserver.exe @ 0x1BA43C
+kqhjsf,sj,datetime,Application CREATE,coinserver.exe @ 0x1BAC3C
+kqhjsf,bz,varchar(200),Application CREATE,coinserver.exe @ 0x1BA4A8
+kxwxdksb,sbip,varchar(20),Application CREATE,coinserver.exe @ 0x1BDEDC
+kxwxdksb,sbport,varchar(10),Application CREATE,coinserver.exe @ 0x1BDF1C
+kxwxdksb,kgsl,int,Application CREATE,coinserver.exe @ 0x1BDCE8
+lbkd,col1,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1030"
+lbkd,col2,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1070"
+lbkd,col3,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x10B0"
+lbkd,col4,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x10F0"
+lbkd,col5,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1130"
+lbkd,col6,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1170"
+lbkd,col7,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x11B0"
+lbkd,col8,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x11F0"
+lbkd,col9,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1230"
+lbkd,col10,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1270"
+liuyan,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x12B4"
+liuyan,sj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x12F8"
+liuyan,nr,varchar(240),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1334"
+liuyan,lb,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1370"
+lstxzbh,zbtxz,varchar(50),Application CREATE,coinserver.exe @ 0x1B9154
+lstxzbh,wbbh,varchar(50),Application CREATE,coinserver.exe @ 0x1B9198
+lstxzbh,sj,datetime,Application CREATE,coinserver.exe @ 0x1B8DD8
+lszd,yhbh,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x13AC"
+lszd,djdm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x13EC"
+lszd,zh,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x142C"
+lszd,xm,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1468"
+lszd,dlsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x14A4"
+lszd,jssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x14E4"
+lszd,js,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1524"
+lszd,zjm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1560"
+lszd,zjip,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x15A0"
+lszd,dlip,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x15E0"
+lszd,dj,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1620"
+lszd,dw,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x165C"
+lszd,lxyh,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1698"
+lszd,zs,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x16D8"
+lszd,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1714"
+lszd,zctc,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1758"
+lszd,yhkssj,varchar(10),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1798"
+lszd,yhjssj,varchar(10),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x17DC"
+lszd,yhfy,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1820"
+lszd,yh,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1860"
+lszd,ptfy,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x189C"
+lszd,bsfy,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x18DC"
+lszd,yhksjfsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x191C"
+lszd,kssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1964"
+lszd,yhksqfy,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x19A4"
+lszd,qssj,varchar(10),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x19EC"
+lszd,jzsj,varchar(10),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1A2C"
+lszd,ysfl,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1A6C"
+lszd,dw,money,Application ALTER COLUMN,coinserver.exe @ 0x1B8A84
+lszd,dlip,varchar(20),Application ALTER COLUMN,coinserver.exe @ 0x1B8AE0
+lxtk,xh,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1AAC"
+lxtk,zh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1AF8"
+lxtk,xm,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1B34"
+lxtk,tk,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1B70"
+lxtk,tksj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1BAC"
+lxtk,czydh,varchar(8),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1BEC"
+lxtk,yj,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1C30"
+lxtk,ss,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1C6C"
+lxtk,khsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1CA8"
+lxtk,hjjl,varchar(200),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1CE8"
+lxtk,czydh,varchar(16),Application ALTER COLUMN,coinserver.exe @ 0x1B87A4
+lxtk,lb,int,Application ADD,coinserver.exe @ 0x1B8BB0
+mfsjd,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+mfsjd,zh,varchar(20),Application CREATE,coinserver.exe @ 0x1B9764
+mfsjd,sjd,varchar(120),Application CREATE,coinserver.exe @ 0x1BDB08
+mfxzjq,zh,varchar(20),Application CREATE,coinserver.exe @ 0x1BC0DC
+mfxzjq,jqm,varchar(20),Application CREATE,coinserver.exe @ 0x1BC2BC
+mjjl,jpmc,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1D28"
+mjjl,sj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1D68"
+mjjl,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1DA4"
+mjjl,bz,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1DE8"
+mjjp,jpmc,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 35, record 0x1E24"
+mjjp,lb,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x60"
+notebook,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x9C"
+notebook,nr,varchar(240),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0xF78"
+notebook,sj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0xFB4"
+openorderid,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+openorderid,ddh,varchar(50),Application CREATE,coinserver.exe @ 0x1BCA14
+openorderid,jqm,varchar(50),Application CREATE,coinserver.exe @ 0x1BCDEC
+openorderid,jqip,varchar(50),Application CREATE,coinserver.exe @ 0x1BCE2C
+openorderid,qydm,varchar(50),Application CREATE,coinserver.exe @ 0x1BCE8C
+openorderid,qssj,varchar(20),Application CREATE,coinserver.exe @ 0x1BCED0
+openorderid,jzsj,varchar(20),Application CREATE,coinserver.exe @ 0x1BCF14
+openorderid,dj,money,Application CREATE,coinserver.exe @ 0x1BCF58
+openorderid,dw,money,Application CREATE,coinserver.exe @ 0x1BCF8C
+openorderid,ysfl,money,Application CREATE,coinserver.exe @ 0x1BCFC0
+openorderid,bsqssj,varchar(20),Application CREATE,coinserver.exe @ 0x1BCFF8
+openorderid,bsjzsj,varchar(20),Application CREATE,coinserver.exe @ 0x1BD060
+openorderid,bsdj,money,Application CREATE,coinserver.exe @ 0x1BD0A4
+openorderid,bsdw,money,Application CREATE,coinserver.exe @ 0x1BD0DC
+openorderid,bsysfl,money,Application CREATE,coinserver.exe @ 0x1BD114
+openorderid,tqbs,int,Application CREATE,coinserver.exe @ 0x1BD14C
+openorderid,lb,int,Application CREATE,coinserver.exe @ 0x1BAFE8
+openorderid,djkj,int,Application CREATE,coinserver.exe @ 0x1BD180
+openorderid,zdzbs,int,Application CREATE,coinserver.exe @ 0x1BD1B4
+openorderid,sj,datetime,Application CREATE,coinserver.exe @ 0x1BB3BC
+paidui,dh,int,Application CREATE,coinserver.exe @ 0x1BE470
+paidui,gkmc,varchar(50),Application CREATE,coinserver.exe @ 0x1BE4A0
+paidui,sj,datetime,Application CREATE,coinserver.exe @ 0x1BE4E0
+paidui,czydh,varchar(16),Application CREATE,coinserver.exe @ 0x1BE2F4
+payorderid,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+payorderid,ddh,varchar(50),Application CREATE,coinserver.exe @ 0x1BC47C
+payorderid,zh,varchar(50),Application CREATE,coinserver.exe @ 0x1BC4BC
+payorderid,xm,varchar(50),Application CREATE,coinserver.exe @ 0x1BC518
+payorderid,djdm,varchar(50),Application CREATE,coinserver.exe @ 0x1BC558
+payorderid,qydm,varchar(50),Application CREATE,coinserver.exe @ 0x1BC598
+payorderid,bccz,money,Application CREATE,coinserver.exe @ 0x1B9890
+payorderid,bczs,money,Application CREATE,coinserver.exe @ 0x1BC5D8
+payorderid,zjmc,varchar(20),Application CREATE,coinserver.exe @ 0x1BC60C
+payorderid,zjh,varchar(20),Application CREATE,coinserver.exe @ 0x1BC64C
+payorderid,kl,varchar(30),Application CREATE,coinserver.exe @ 0x1BC68C
+payorderid,bz,varchar(250),Application CREATE,coinserver.exe @ 0x1BC6F4
+payorderid,zhlb,int,Application CREATE,coinserver.exe @ 0x1BC734
+payorderid,firstday,datetime,Application CREATE,coinserver.exe @ 0x1BC768
+payorderid,lastday,datetime,Application CREATE,coinserver.exe @ 0x1BC7A0
+payorderid,bybh,varchar(30),Application CREATE,coinserver.exe @ 0x1BC7D8
+payorderid,xssc,float,Application CREATE,coinserver.exe @ 0x1BC818
+payorderid,bygs,int,Application CREATE,coinserver.exe @ 0x1BC84C
+payorderid,kssj,datetime,Application CREATE,coinserver.exe @ 0x1BC87C
+payorderid,jssj,datetime,Application CREATE,coinserver.exe @ 0x1BB5A8
+payorderid,lx,int,Application CREATE,coinserver.exe @ 0x1BAFB8
+payorderid,dg,int,Application CREATE,coinserver.exe @ 0x1BC2FC
+payorderid,zflx,int,Application CREATE,coinserver.exe @ 0x1BB980
+payorderid,sj,datetime,Application CREATE,coinserver.exe @ 0x1BB3BC
+pcyhbs,tzm,varchar(50),Application CREATE,coinserver.exe @ 0x1BE848
+pcyhbs,yhbs,varchar(50),Application CREATE,coinserver.exe @ 0x1BEA30
+pcyhbs,sj,datetime,Application CREATE,coinserver.exe @ 0x1BE4E0
+pcyhbs,czydh,varchar(16),Application CREATE,coinserver.exe @ 0x1BE2F4
+pdjl,splb,varchar(50),Application CREATE,coinserver.exe @ 0x1BBD7C
+pdjl,spmc,varchar(50),Application CREATE,coinserver.exe @ 0x1BBDC0
+pdjl,sptm,varchar(50),Application CREATE,coinserver.exe @ 0x1BBE04
+pdjl,kcsl,money,Application CREATE,coinserver.exe @ 0x1BBE48
+pdjl,pdsl,money,Application CREATE,coinserver.exe @ 0x1BBE80
+pdjl,sysl,money,Application CREATE,coinserver.exe @ 0x1BBEB8
+pdjl,sj,datetime,Application CREATE,coinserver.exe @ 0x1BBEF0
+pdjl,czydh,varchar(16),Application CREATE,coinserver.exe @ 0x1BBF5C
+qydm,qydm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0xFF0"
+qydm,qszj,varchar(24),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1030"
+qydm,jzzj,varchar(24),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1070"
+qydm,fwyxx,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x10B0"
+qydm,ifip,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x10F4"
+qydm,yxj,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1134"
+qydm,ms,varchar(30),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1174"
+qydm,gxrq,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x11B0"
+qydm,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x11F0"
+qzgl,xm,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1234"
+qzgl,dh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1270"
+qzgl,zh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x12AC"
+qzgl,qzje,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x12E8"
+qzgl,dbr,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1328"
+qzgl,sj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1368"
+qzgl,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x13A4"
+qzgl,bz,varchar(70),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x13E8"
+roomname,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+roomname,room,varchar(50),Application CREATE,coinserver.exe @ 0x1BD374
+roomname,sj,datetime,Application CREATE,coinserver.exe @ 0x1BB3BC
+roompc,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+roompc,room,varchar(50),Application CREATE,coinserver.exe @ 0x1BD374
+roompc,pc,varchar(50),Application CREATE,coinserver.exe @ 0x1BD558
+roompc,zt,int,Application CREATE,coinserver.exe @ 0x1BD594
+roompc,sc,money,Application CREATE,coinserver.exe @ 0x1BD5C0
+roompc,dj,money,Application CREATE,coinserver.exe @ 0x1BCF58
+roompc,sj,datetime,Application CREATE,coinserver.exe @ 0x1BB3BC
+roompc,lb,int,Application ADD,coinserver.exe @ 0x1BDBB0
+roompc,zh,varchar(20),Application ADD,coinserver.exe @ 0x1BDBB0
+roomrate,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+roomrate,room,varchar(50),Application CREATE,coinserver.exe @ 0x1BD374
+roomrate,sc,money,Application CREATE,coinserver.exe @ 0x1BD5C0
+roomrate,dj,money,Application CREATE,coinserver.exe @ 0x1BCF58
+roomrate,sj,datetime,Application CREATE,coinserver.exe @ 0x1BB3BC
+sbczjl,xh,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1424"
+sbczjl,lxmc,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1470"
+sbczjl,sbbh,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x14B0"
+sbczjl,sbmc,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x14F0"
+sbczjl,kssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1530"
+sbczjl,jssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1570"
+sbczjl,lx,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x15B0"
+sbczjl,sc,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x15EC"
+sbczjl,yj,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1628"
+sbczjl,zl,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1664"
+sbczjl,zk,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x16A0"
+sbczjl,zt,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x16DC"
+sbczjl,xm,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1718"
+sbczjl,xb,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1754"
+sbczjl,zjmc,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1790"
+sbczjl,zjhm,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x17D0"
+sbczjl,lxdh,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1810"
+sbczjl,czczydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1850"
+sbczjl,ghczydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1898"
+sbczjl,bz,varchar(240),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x18E0"
+sblx,lxmc,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x191C"
+sblx,tb,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x195C"
+sbxx,lxmc,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1998"
+sbxx,sbbh,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x19D8"
+sbxx,sbmc,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1A18"
+sbxx,kssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1A58"
+sbxx,jssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1A98"
+sbxx,zt,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1AD8"
+sbxx,lx,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1B14"
+sbxx,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1B50"
+sbxx,bz,varchar(240),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1B94"
+sjsz,xzdz,varchar(100),Application CREATE,coinserver.exe @ 0x1B9E78
+sjsz,bbh,varchar(50),Application CREATE,coinserver.exe @ 0x1B9EB8
+sjsz,wjm,varchar(500),Application CREATE,coinserver.exe @ 0x1B9C64
+sjsz,wjdx,varchar(50),Application CREATE,coinserver.exe @ 0x1B9CA4
+sjsz,gxnr,varchar(1000),Application CREATE,coinserver.exe @ 0x1B9CDC
+sjsz,qzbb,varchar(50),Application CREATE,coinserver.exe @ 0x1B9EF4
+smspxd,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+smspxd,ddh,varchar(30),Application CREATE,coinserver.exe @ 0x1BD924
+smspxd,jqm,varchar(20),Application CREATE,coinserver.exe @ 0x1BD960
+smspxd,spmc,varchar(50),Application CREATE,coinserver.exe @ 0x1BD3B4
+smspxd,spsl,int,Application CREATE,coinserver.exe @ 0x1BD3F0
+smspxd,zh,varchar(20),Application CREATE,coinserver.exe @ 0x1B9764
+smspxd,zhdk,smallint,Application CREATE,coinserver.exe @ 0x1BD99C
+smspxd,czydh,varchar(16),Application CREATE,coinserver.exe @ 0x1BA43C
+smspxd,zf,smallint,Application CREATE,coinserver.exe @ 0x1BD1E8
+smspxd,sj,datetime,Application CREATE,coinserver.exe @ 0x1BC144
+spcs,xh,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1BD0"
+spcs,zh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1C1C"
+spcs,spdm,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1C58"
+spcs,spmc,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1C98"
+spcs,spdj,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1CD8"
+spcs,spsl,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1D18"
+spcs,fyhj,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1D58"
+spcs,zhdk,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1D98"
+spcs,cssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1DD8"
+spcs,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 36, record 0x1E18"
+spjhjl,xh,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x60"
+spjhjl,splb,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0xAC"
+spjhjl,spmc,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0xF84"
+spjhjl,spjg,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0xFC4"
+spjhjl,spsl,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1004"
+spjhjl,lb,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1044"
+spjhjl,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1080"
+spjhjl,sj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x10C4"
+spkc,spmc,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1100"
+spkc,spjg,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1140"
+spkc,spsl,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1180"
+spkc,splb,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x11C0"
+spkc,gxsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1200"
+spkc,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1240"
+spkc,sptm,varchar(50),Application ADD,coinserver.exe @ 0x1BB128
+spkc,yj,money,Application ADD,coinserver.exe @ 0x1BECBC
+spkc,lx,int,Application ADD,coinserver.exe @ 0x1BECBC
+spkc,jglx,int,Application ADD,coinserver.exe @ 0x1BECBC
+spkc,jg,money,Application ADD,coinserver.exe @ 0x1BECBC
+spkc,xsjg,money,Application ADD,coinserver.exe @ 0x1BF810
+splb,mc,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1284"
+sporderid,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+sporderid,ddh,varchar(50),Application CREATE,coinserver.exe @ 0x1BCA14
+sporderid,splx,varchar(50),Application CREATE,coinserver.exe @ 0x1BCBFC
+sporderid,spmc,varchar(50),Application CREATE,coinserver.exe @ 0x1BBDC0
+sporderid,spjg,money,Application CREATE,coinserver.exe @ 0x1BCC40
+sporderid,spsl,int,Application CREATE,coinserver.exe @ 0x1BCA50
+sporderid,zh,varchar(50),Application CREATE,coinserver.exe @ 0x1BC4BC
+sporderid,sj,datetime,Application CREATE,coinserver.exe @ 0x1BB3BC
+spzlfy,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+spzlfy,zh,varchar(40),Application CREATE,coinserver.exe @ 0x1BEFD4
+spzlfy,mc,varchar(50),Application CREATE,coinserver.exe @ 0x1BEDCC
+spzlfy,xdfs,int,Application CREATE,coinserver.exe @ 0x1BEE08
+spzlfy,je,money,Application CREATE,coinserver.exe @ 0x1BF220
+spzlfy,zflx,int,Application CREATE,coinserver.exe @ 0x1BEA9C
+spzlfy,ddh,varchar(50),Application CREATE,coinserver.exe @ 0x1BCA14
+spzlfy,lb,int,Application CREATE,coinserver.exe @ 0x1B9334
+spzlfy,sj,datetime,Application CREATE,coinserver.exe @ 0x1B98F8
+spzlfy,czydh,varchar(16),Application CREATE,coinserver.exe @ 0x1B9930
+spzljl,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+spzljl,zh,varchar(40),Application CREATE,coinserver.exe @ 0x1BEFD4
+spzljl,khj,varchar(40),Application CREATE,coinserver.exe @ 0x1BF010
+spzljl,mc,varchar(50),Application CREATE,coinserver.exe @ 0x1BEDCC
+spzljl,xdfs,int,Application CREATE,coinserver.exe @ 0x1BEE08
+spzljl,jglx,int,Application CREATE,coinserver.exe @ 0x1BEE38
+spzljl,jg,money,Application CREATE,coinserver.exe @ 0x1BEE68
+spzljl,sl,money,Application CREATE,coinserver.exe @ 0x1BF04C
+spzljl,yj,money,Application CREATE,coinserver.exe @ 0x1BEC40
+spzljl,fy,money,Application CREATE,coinserver.exe @ 0x1BEC70
+spzljl,tyj,money,Application CREATE,coinserver.exe @ 0x1BDD64
+spzljl,zflx,int,Application CREATE,coinserver.exe @ 0x1BEA9C
+spzljl,ddh,varchar(50),Application CREATE,coinserver.exe @ 0x1BCA14
+spzljl,czsj,datetime,Application CREATE,coinserver.exe @ 0x1BDB74
+spzljl,jssj,datetime,Application CREATE,coinserver.exe @ 0x1BF07C
+spzljl,zt,int,Application CREATE,coinserver.exe @ 0x1BF0B8
+spzljl,czydh,varchar(16),Application CREATE,coinserver.exe @ 0x1B9930
+ssbz,zh,varchar(18),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x12C0"
+ssbz,xm,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x12FC"
+ssbz,ysfy,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1338"
+ssbz,ssfy,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1378"
+ssbz,jzsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x13B8"
+ssbz,bz,varchar(150),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x13F8"
+ssbz,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1434"
+tzkg,tzm,varchar(50),Application CREATE,coinserver.exe @ 0x1BE0B0
+tzkg,sbip,varchar(50),Application CREATE,coinserver.exe @ 0x1BE0EC
+tzkg,kgls,int,Application CREATE,coinserver.exe @ 0x1BE128
+tzlbxx,tzm,varchar(20),Application CREATE,coinserver.exe @ 0x1BE65C
+tzlbxx,lbid,varchar(50),Application CREATE,coinserver.exe @ 0x1BE698
+weixincharge,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+weixincharge,zh,varchar(20),Application CREATE,coinserver.exe @ 0x1B9764
+weixincharge,xm,varchar(50),Application CREATE,coinserver.exe @ 0x1B8C24
+weixincharge,djdm,varchar(20),Application CREATE,coinserver.exe @ 0x1B97A0
+weixincharge,czddh,varchar(50),Application CREATE,coinserver.exe @ 0x1B97E0
+weixincharge,wxddh,varchar(50),Application CREATE,coinserver.exe @ 0x1B981C
+weixincharge,yhbs,varchar(50),Application CREATE,coinserver.exe @ 0x1B9858
+weixincharge,bccz,money,Application CREATE,coinserver.exe @ 0x1B9890
+weixincharge,bczs,money,Application CREATE,coinserver.exe @ 0x1B98C4
+weixincharge,sj,datetime,Application CREATE,coinserver.exe @ 0x1B98F8
+weixincharge,czydh,varchar(16),Application CREATE,coinserver.exe @ 0x1B9930
+wifizh,zh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1478"
+wifizh,xm,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x14B4"
+wifizh,zjh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x14F0"
+wifizh,je,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1530"
+wifizh,sc,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x156C"
+wifizh,khsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x15A8"
+wifizh,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x15E8"
+wifizh,lb,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x162C"
+xiaoxi,xx,varchar(400),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1668"
+xiaoxi,sj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x16A4"
+xzjq,jqm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x16E0"
+xzjq,rq,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1720"
+xzjq,cs,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x175C"
+yajin,zjm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1798"
+yajin,yj,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x17D8"
+yajin,khsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1814"
+yajin,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1854"
+yajin,lb,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1898"
+yajin,zs,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x18D4"
+youxi,zjm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1910"
+youxi,jcm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1950"
+youxi,yxm,varchar(30),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1990"
+youxi,cjsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x19D0"
+youxi,yxsj,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1A10"
+youxi,dllname,varchar(30),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1A50"
+youxi,xk,varchar(30),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1A98"
+youxi,path,varchar(200),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1AD4"
+yxm,jcm,varchar(30),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1B14"
+yxm,yxm,varchar(40),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1B54"
+yybb,bbsj,varchar(10),Application CREATE,coinserver.exe @ 0x1BB33C
+yybb,bbmc,varchar(50),Application CREATE,coinserver.exe @ 0x1BB37C
+yybb,hz,varchar(20),Application CREATE,coinserver.exe @ 0x1BB184
+yybb,zt,money,Application CREATE,coinserver.exe @ 0x1BB1C4
+yyyjb,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1B94"
+yyyjb,kssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1BD8"
+yyyjb,jbsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1C18"
+yyyjb,sr,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1C58"
+yyyjb,ss,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1C94"
+yyyjb,yl,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1CD0"
+yyyjb,jbczydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1D0C"
+yyyjb,bz,varchar(100),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1D54"
+yyyjb,ce,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1D90"
+yyyjb,sbyl,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1DCC"
+yyyjbmx,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 18, record 0x1E0C"
+yyyjbmx,jbsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x60"
+yyyjbmx,jjsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0xA0"
+yyyjbmx,hykh,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0xF78"
+yyyjbmx,hycz,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0xFB8"
+yyyjbmx,lskh,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0xFF8"
+yyyjbmx,lscz,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1038"
+yyyjbmx,kjyj,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1078"
+yyyjbmx,spcs,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x10B8"
+yyyjbmx,lstk,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x10F8"
+yyyjbmx,cfz,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1138"
+yyyjbmx,csczk,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1178"
+yyyjbmx,tczk,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x11BC"
+yyyjbmx,qz,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x11FC"
+yyyjbmx,hz,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1238"
+yyyjbmx,sbyl,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1274"
+yyyjbmx,bbzj,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x12B4"
+yyyjbmx,zcfy,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x12F4"
+yyyjbmx,hffss,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1334"
+yyyjbmx,khzs,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1378"
+yyyjbmx,czsz,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x13B8"
+yyyjbmx,sjzs,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x13F8"
+yztxz,txz,varchar(100),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1438"
+yztxz,mm,varchar(100),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1478"
+yztxz,sj,varchar(100),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x14B4"
+yztxz,zt,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x14F0"
+zcfy,xh,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x152C"
+zcfy,fy,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1578"
+zcfy,bz,varchar(200),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x15B4"
+zcfy,sj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x15F0"
+zcfy,czydh,varchar(8),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x162C"
+zcxx,firstday,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1670"
+zcxx,dlsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x16B8"
+zcxx,zcm,varchar(100),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x16F8"
+zcxx,jssj,varchar(70),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1738"
+zcxx,lb,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1778"
+zcxx,kssj,varchar(70),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x17B4"
+zcxx,yzsj,varchar(70),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x17F4"
+zddlczy,dh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1834"
+zddlczy,kl,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1870"
+zdmx,bh,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x18AC"
+zdmx,yhbh,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x18F8"
+zdmx,djdm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1938"
+zdmx,zh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1978"
+zdmx,xm,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x19B4"
+zdmx,dlsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x19F0"
+zdmx,jssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1A30"
+zdmx,js,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1A70"
+zdmx,zjm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1AAC"
+zdmx,zjip,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1AEC"
+zdmx,dlip,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1B2C"
+zdmx,dj,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1B6C"
+zdmx,dw,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1BA8"
+zdmx,fy,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1BE4"
+zdmx,scye,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1C20"
+zdmx,lxyh,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1C60"
+zdmx,zs,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1CA0"
+zdmx,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1CDC"
+zdmx,zjh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1D20"
+zdmx,dw,money,Application ALTER COLUMN,coinserver.exe @ 0x1B89FC
+zdzh,djdm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1D60"
+zdzh,zt,varchar(8),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1DA0"
+zdzh,xh,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1DDC"
+zhfjf,mc,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 19, record 0x1E18"
+zhfjf,jg,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x60"
+zhfjf,sl,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x9C"
+zhhjjl,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+zhhjjl,zh,varchar(20),Application CREATE,coinserver.exe @ 0x1B8F6C
+zhhjjl,kssj,datetime,Application CREATE,coinserver.exe @ 0x1BA7FC
+zhhjjl,hjsj,datetime,Application CREATE,coinserver.exe @ 0x1BA834
+zhhjjl,jqmc,varchar(20),Application CREATE,coinserver.exe @ 0x1BA86C
+zhhjjl,hjjl,varchar(20),Application CREATE,coinserver.exe @ 0x1BA684
+zhhjjl,hjsj,datetime,Application ADD,coinserver.exe @ 0x1BD778
+zhorderid,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+zhorderid,ddh,varchar(50),Application CREATE,coinserver.exe @ 0x1BCA14
+zhorderid,zh,varchar(50),Application CREATE,coinserver.exe @ 0x1BC4BC
+zhorderid,sj,datetime,Application CREATE,coinserver.exe @ 0x1BB3BC
+zhsx,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+zhsx,zh,varchar(20),Application CREATE,coinserver.exe @ 0x1B9764
+zhsx,sx,varchar(20),Application CREATE,coinserver.exe @ 0x1BF580
+zhsx,sj,datetime,Application CREATE,coinserver.exe @ 0x1BF5BC
+zhsx,czydh,varchar(16),Application CREATE,coinserver.exe @ 0x1BBF5C
+zhsxzsjl,xh,int,Application CREATE,coinserver.exe @ 0x1B9710
+zhsxzsjl,zh,varchar(20),Application CREATE,coinserver.exe @ 0x1B9764
+zhsxzsjl,sx,varchar(20),Application CREATE,coinserver.exe @ 0x1BF580
+zhsxzsjl,cz,money,Application CREATE,coinserver.exe @ 0x1BF76C
+zhsxzsjl,bl,money,Application CREATE,coinserver.exe @ 0x1BF79C
+zhsxzsjl,zs,money,Application CREATE,coinserver.exe @ 0x1BF7CC
+zhsxzsjl,sj,datetime,Application CREATE,coinserver.exe @ 0x1BF5BC
+zhsxzsjl,czydh,varchar(16),Application CREATE,coinserver.exe @ 0x1BBF5C
+zhxx,bh,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0xF70"
+zhxx,qydm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0xFBC"
+zhxx,djdm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0xFFC"
+zhxx,xm,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x103C"
+zhxx,zh,varchar(18),Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1078"
+zhxx,zjmc,varchar(10),Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x10B4"
+zhxx,zjh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x10F4"
+zhxx,kl,varchar(30),Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1134"
+zhxx,ljyfe,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1170"
+zhxx,ye,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x11B4"
+zhxx,zse,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x11F0"
+zhxx,ljzse,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1230"
+zhxx,khe,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1274"
+zhxx,khsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x12B4"
+zhxx,yxx,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x12F4"
+zhxx,zxzt,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1334"
+zhxx,zhdlsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1374"
+zhxx,jysj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x13B8"
+zhxx,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x13F8"
+zhxx,bz,varchar(250),Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x143C"
+zhxx,lb,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1478"
+zhxx,czjf,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x14B4"
+zhxx,gjhy,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x14F4"
+zhxx,firstday,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1534"
+zhxx,lastday,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x157C"
+zhxx,js,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x15C4"
+zhxx,bybh,nvarchar(10),Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1600"
+zhxx,xssc,float,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1640"
+zhxx,bygs,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1680"
+zhxx,sjje,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x16C0"
+zhxx,kssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1700"
+zhxx,jssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1740"
+zhxx,bybh,varchar(30),Application ALTER COLUMN,coinserver.exe @ 0x1B870C
+zhxx,lianxifs,varchar(30),Application ADD,coinserver.exe @ 0x1BF8D0
+zhyajin,xh,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1780"
+zhyajin,zh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x17CC"
+zhyajin,yj,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1808"
+zhyajin,zs,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1844"
+zhyajin,khsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1880"
+zhyajin,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x18C0"
+zhyajin,lb,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1904"
+zhzx,zh,varchar(18),Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1940"
+zhzx,xm,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x197C"
+zhzx,yue,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x19B8"
+zhzx,zxsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x19F8"
+zhzx,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1A38"
+zjmzh,zjm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1A7C"
+zjmzh,yj,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1ABC"
+zjmzh,ye,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1AF8"
+zjmzh,js,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1B34"
+zjmzh,khsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1B70"
+zjmzh,jzsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1BB0"
+zjmzh,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1BF0"
+zjmzh,jz,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1C34"
+zjmzh,bs,smallint,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1C70"
+zjmzh,zs,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1CAC"
+zjmzh,tcfs,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1CE8"
+zjmzh,mfkj,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1D28"
+zjmzh,mfjs,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1D68"
+zjmzh,mfjssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1DA8"
+zjmzh,djkj,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1DEC"
+zjmzh,djjssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 20, record 0x1E2C"
+zjmzh,sjje,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x60"
+zjmzh,xm,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0xA0"
+zjmzh,zjh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0xF74"
+zjmzh,sjfs,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0xFB4"
+zjmzh,zysc,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0xFF4"
+zjmzh,zyje,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x1034"
+zshyr,djdm,varchar(20),Application CREATE,coinserver.exe @ 0x1B97A0
+zshyr,lx,int,Application CREATE,coinserver.exe @ 0x1BAFB8
+zshyr,lb,int,Application CREATE,coinserver.exe @ 0x1BAFE8
+zshyr,xqrq,varchar(20),Application CREATE,coinserver.exe @ 0x1BB02C
+zshyr,ksje,money,Application CREATE,coinserver.exe @ 0x1BB06C
+zshyr,jsje,money,Application CREATE,coinserver.exe @ 0x1BB09C
+zshyr,zs,money,Application CREATE,coinserver.exe @ 0x1BB0CC
+zssz,djdm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x1074"
+zssz,lx,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x10B4"
+zssz,ksje,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x10F0"
+zssz,jsje,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x1130"
+zssz,zs,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x1170"
+zxjq,oid,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x11AC"
+zxjq,fqmc,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x11EC"
+zxjq,jqmc,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x122C"
+zxjq,jqip,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x126C"
+zxjq,yhlx,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x12AC"
+zxrs,oid,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x12EC"
+zxrs,zjrs,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x132C"
+zxrs,hyrs,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x136C"
+zxrs,hybsrs,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x13AC"
+zxrs,lsrs,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x13F0"
+zxrs,lsbsrs,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x1430"
+zxrs,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x1474"
+zxrs,dbsr,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x14B8"
+zxrs,hyzj,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x14F8"
+zxrs,jqzj,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x1538"
+zybsfl,qydm,varchar(10),Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x1578"
+zybsfl,djdm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x15B8"
+zybsfl,sc,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x15F8"
+zybsfl,dj,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x1634"
+zybsfl,kssj,varchar(10),Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x1670"
+zybsfl,jssj,varchar(10),Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x16B0"
+zybsfl,qydm,varchar(20),Application ALTER COLUMN,coinserver.exe @ 0x1B88DC
+zybsfl,xq,varchar(20),Application ADD,coinserver.exe @ 0x1BDC8C
+zybsxj,zh,varchar(20),Application CREATE,coinserver.exe @ 0x1B9764
+zybsxj,qydm,varchar(50),Application CREATE,coinserver.exe @ 0x1BA24C
+zybsxj,sc,money,Application CREATE,coinserver.exe @ 0x1BA288
+zybsxj,dj,money,Application CREATE,coinserver.exe @ 0x1BA2B8
+zybsxj,sy,int,Application CREATE,coinserver.exe @ 0x1B9D18
+zybsxj,kssj,datetime,Application CREATE,coinserver.exe @ 0x1BA094
+zybsxj,jssj,datetime,Application CREATE,coinserver.exe @ 0x1BA0C8
+zydejl,zjm,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x16F0"
+zydejl,xm,varchar(50),Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x1730"
+zydejl,zjh,varchar(20),Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x176C"
+zydejl,lb,int,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x17AC"
+zydejl,yj,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x17E8"
+zydejl,zs,money,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x1824"
+zydejl,jssj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x1860"
+zydejl,kjsj,datetime,Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x18A0"
+zydejl,czydh,varchar(16),Template catalog,"wbgl2015_Data.MDF syscolumns page 21, record 0x18E0"

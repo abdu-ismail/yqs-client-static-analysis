@@ -14,6 +14,7 @@ YQS is a Windows system for running an internet café. Customers use the client 
 | Where to find both clients and the server | [Package downloads and disclaimer](packages/README.md) |
 | What the server contains and what staff can do from it | [Server static review](analysis/YQS-Server-Static-Review.md) |
 | How CoinRiver got past the recurring database setup screen | [Working SQL setup on the Windows 11 VM](analysis/YQS-Server-SQL-Setup-Troubleshooting.md) |
+| What each CoinRiver database table holds | [English table directory and column map](analysis/coinriver-table-catalog/README.md) |
 | Which files and versions differ between the downloads | [Package comparison](analysis/YQS-Online-Download-Comparison.md) |
 | Why YQS keeps starting with Windows | [VM comparison](analysis/evidence/vm/YQS-First-Run-Comparison.md) and [startup recovery](analysis/lab/README.md#recover-if-yqs-starts-at-windows-sign-in) |
 | How a customer, cashier, or owner uses the system | [Manual summary](analysis/YQS-Customer-Guide-Summary.md) and [English translation](analysis/YQS-Customer-Guide-Translation.md) |
