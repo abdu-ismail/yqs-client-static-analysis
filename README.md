@@ -13,6 +13,7 @@ YQS is a Windows system for running an internet café. Customers use the client 
 | What caused the five-minute Windows restarts and how we traced it | [Restart investigation](analysis/YQS-Five-Minute-Restart-Investigation.md) and [driver analysis](analysis/YQS-P2PRT-Driver-Analysis.md) |
 | Where to find both clients and the server | [Package downloads and disclaimer](packages/README.md) |
 | What the server contains and what staff can do from it | [Server static review](analysis/YQS-Server-Static-Review.md) |
+| How CoinRiver got past the recurring database setup screen | [Working SQL setup on the Windows 11 VM](analysis/YQS-Server-SQL-Setup-Troubleshooting.md) |
 | Which files and versions differ between the downloads | [Package comparison](analysis/YQS-Online-Download-Comparison.md) |
 | Why YQS keeps starting with Windows | [VM comparison](analysis/evidence/vm/YQS-First-Run-Comparison.md) and [startup recovery](analysis/lab/README.md#recover-if-yqs-starts-at-windows-sign-in) |
 | How a customer, cashier, or owner uses the system | [Manual summary](analysis/YQS-Customer-Guide-Summary.md) and [English translation](analysis/YQS-Customer-Guide-Translation.md) |
@@ -28,6 +29,8 @@ YQS is a Windows system for running an internet café. Customers use the client 
 | CoinRiver Server | `coinserver.exe` reports **1.00**. The bundled SQL installer reports **9.00.1399.06**. | **251 of 261 reviewed files** are in the [server folder](packages/coinriver-server/). It includes the 32-bit staff console, SQL Server installer, SQL scripts, and workstation and device helpers. The original database, setup logs, and selected settings and license files were excluded. [Package contents and exclusions](packages/README.md) |
 
 The package comparison uses static inspection. The earlier VM snapshots cover the original client before launch, while it was open, and after exit. The restart investigation also draws on guest boot and launch records and VMware logs. The vendor manual describes product workflows that may differ between builds. [VM evidence](analysis/evidence/README.md#windows-test-machine) · [Manual summary](analysis/YQS-Customer-Guide-Summary.md)
+
+**CoinRiver opened on the Windows 11 lab VM** with SQL Server 2005 Express SP4, the attached `wbgl2015` database, and a 32-bit alias routing the VM's computer name to `127.0.0.1:14330`. CoinRiver's Windows Authentication branch uses the computer name, which explains why an INI edit alone did not select the named SQL instance. [Reproduction steps and evidence](analysis/YQS-Server-SQL-Setup-Troubleshooting.md)
 
 ## How the client and server work together
 

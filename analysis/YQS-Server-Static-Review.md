@@ -2,6 +2,8 @@
 
 Reviewed the downloaded server under `online-download/coinserver/`. The package contains 261 files. I inspected file names, versions, Windows executable headers and imports, selected embedded text, settings field names, and the five SQL scripts. No YQS program, installer, batch file, or SQL script was run. The database files were identified by name and extension. Their records were outside this review.
 
+The operator later verified the console on a Windows 11 lab VM with SQL Server 2005 Express SP4. [Working SQL setup and evidence](YQS-Server-SQL-Setup-Troubleshooting.md)
+
 ## How the server is put together
 
 | Component | What the files show | What that suggests |
